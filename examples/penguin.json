@@ -1,0 +1,13 @@
+{
+  "palette": {"K": 0, "W": 15, "O": 25},
+  "layers": [
+    ["..OO.OO..", "..OO.OO..", "..KKKKK..", "...KKK..."],
+    [".........", "..KWWWK..", "..KKKKK..", "..KKKKK.."],
+    [".........", ".KKWWWKK.", ".KKWWWKK.", "..KKKKK.."],
+    [".........", ".KKWWWKK.", ".KKWWWKK.", "..KKKKK.."],
+    [".........", "..KWWWK..", "..KKKKK..", "..KKKKK.."],
+    ["....O....", "..WOOOW..", "..KKKKK..", "..KKKKK.."],
+    [".........", "..WKWKW..", "..KKKKK..", "..KKKKK.."],
+    [".........", "...KKK...", "..KKKKK..", "...KKK..."]
+  ]
+}

@@ -1,0 +1,14 @@
+annotated-types==0.8.0
+bm25s==0.3.16
+bricklayer-sdk==0.1.0
+Cython==3.3.2
+DracoPy==2.2.0
+numpy==1.26.4
+pillow==12.1.1
+pydantic==2.14.4
+pydantic_core==2.50.5
+python-fcl==0.7.0.11
+scipy==1.17.1
+typing_extensions==4.16.0
+typing-inspection==0.4.5
+zstandard==0.25.0

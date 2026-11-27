@@ -1,0 +1,71 @@
+{
+  "url": "https://prices.azure.com/api/retail/prices?%24filter=armRegionName+eq+%27swedencentral%27+and+contains%28meterName%2C+%276.2-sol%27%29+and+contains%28meterName%2C+%27Std+Gl%27%29",
+  "sku": "GlobalStandard",
+  "currency": "USD",
+  "meters": [
+    {
+      "meterName": "6.2-sol ShCo Inp Std Gl 1M Tokens",
+      "retailPrice": 2.0,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "421afe2d-9e80-5469-83f2-53a1da245911",
+      "productName": "Azure OpenAI GPT6"
+    },
+    {
+      "meterName": "6.2-sol LoCo Opt Std Gl 1M Tokens",
+      "retailPrice": 15.0,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "6e58e6d2-a413-5c8e-9298-45d7a3bcf2be",
+      "productName": "Azure OpenAI GPT6"
+    },
+    {
+      "meterName": "6.2-sol ShCo Opt Std Gl 1M Tokens",
+      "retailPrice": 10.0,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "9aa71c2b-d400-59f6-b374-61a2db33b948",
+      "productName": "Azure OpenAI GPT6"
+    },
+    {
+      "meterName": "6.2-sol LoCo Cd Wr Std Gl 1M Tokens",
+      "retailPrice": 5.0,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "a1a9bec7-de0b-5f12-a3d2-a5f3ffdd1c8a",
+      "productName": "Azure OpenAI GPT6"
+    },
+    {
+      "meterName": "6.2-sol LoCo Cd Inp Std Gl 1M Tokens",
+      "retailPrice": 0.2,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "c5a1b5a5-3e9d-53d4-93cc-aedaf04e4d07",
+      "productName": "Azure OpenAI GPT6"
+    },
+    {
+      "meterName": "6.2-sol ShCo Cd Inp Std Gl 1M Tokens",
+      "retailPrice": 0.1,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "d2bf9bd3-b655-5c34-8b26-58a222243df2",
+      "productName": "Azure OpenAI GPT6"
+    },
+    {
+      "meterName": "6.2-sol ShCo Cd Wr Std Gl 1M Tokens",
+      "retailPrice": 2.5,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "d9eff4f2-facd-50d6-a295-84a06a63665a",
+      "productName": "Azure OpenAI GPT6"
+    },
+    {
+      "meterName": "6.2-sol LoCo Inp Std Gl 1M Tokens",
+      "retailPrice": 4.0,
+      "unitOfMeasure": "1M",
+      "effectiveStartDate": "2026-11-01T00:00:00Z",
+      "meterId": "f27efccf-e3f2-5fae-b448-503b95be5fbd",
+      "productName": "Azure OpenAI GPT6"
+    }
+  ]
+}

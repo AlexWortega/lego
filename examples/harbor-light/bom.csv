@@ -1,0 +1,23 @@
+ldraw_id,ldraw_color,part_num,name,color_id,color,used,available,missing
+3001,4,3001,Brick  2 x  4,4,Red,2,2,0
+3001,15,3001,Brick  2 x  4,15,White,2,2,0
+3002,70,3002,Brick  2 x  3,70,Reddish Brown,2,2,0
+3004,15,3004,Brick  1 x  2,15,White,4,4,0
+3004,226,3004,Brick  1 x  2,226,Bright Light Yellow,2,4,0
+3004,484,3004,Brick  1 x  2,484,Dark Orange,8,8,0
+3020,0,3020,Plate  2 x  4,0,Black,2,2,0
+3020,71,3020,Plate  2 x  4,71,Light Bluish Gray,2,2,0
+3031,1,3031,Plate  4 x  4,1,Blue,2,2,0
+3036,72,3036,Plate  6 x  8,72,Dark Bluish Gray,1,1,0
+3039,25,3039,Slope Brick 45  2 x  2,25,Orange,2,2,0
+3040b,484,3040b,Slope Brick 45  2 x  1,484,Dark Orange,4,4,0
+3065,46,3065,Brick  1 x  2 without Centre Stud,46,Trans-Yellow,2,2,0
+3623,19,3623,Plate  1 x  3,19,Tan,3,4,0
+3941,4,3941,Brick  2 x  2 Round without Reinforcement,4,Red,3,3,0
+54200,288,54200,Slope Brick 31  1 x  1 x  0.667,288,Dark Green,2,4,0
+60032,19,60032,Window  1 x  2 x  2 Plane with Single Hole Top and Bottom for Glass,19,Tan,1,1,0
+6141,15,6141,Plate  1 x  1 Round,15,White,3,6,0
+6141,36,6141,Plate  1 x  1 Round,36,Trans-Red,1,3,0
+75937,15,75937,Plate  2 x  2 with Rod Frame Octagonal Reinforced,15,White,1,1,0
+92438,10,92438,Plate  8 x 16,10,Bright Green,1,1,0
+98100,0,98100,Cone  2 x  2 Truncated,0,Black,1,1,0

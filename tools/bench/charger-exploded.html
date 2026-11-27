@@ -1,0 +1,729 @@
+<!doctype html>
+<html lang="ru">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Dodge Charger · механизмы</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      color: #1e3030;
+      background: #f7f7f3;
+      font:
+        16px/1.45 "Helvetica Neue",
+        Arial,
+        sans-serif;
+    }
+    main {
+      max-width: 1500px;
+      margin: auto;
+      padding: 24px clamp(14px, 3vw, 52px) 32px;
+    }
+    a {
+      color: #135853;
+    }
+    header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+    h1 {
+      font-size: clamp(28px, 4vw, 56px);
+      letter-spacing: -0.055em;
+      margin: 12px 0 20px;
+      line-height: 1;
+    }
+    h2 {
+      font-size: 22px;
+      margin: 0 0 10px;
+    }
+    .tabs,
+    .toolbar {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    button {
+      font: inherit;
+      cursor: pointer;
+      padding: 8px 12px;
+      border: 1px solid #b6c3bd;
+      border-radius: 7px;
+      background: transparent;
+      color: inherit;
+    }
+    button[aria-pressed="true"] {
+      background: #184943;
+      color: white;
+      border-color: #184943;
+    }
+    .layout {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(240px, 290px);
+      gap: 20px;
+      align-items: start;
+    }
+    .stage {
+      position: relative;
+      border-radius: 12px;
+      overflow: hidden;
+      background: #e4eae6;
+    }
+    canvas {
+      display: block;
+      width: 100%;
+      height: clamp(350px, 61vh, 680px);
+      touch-action: none;
+      cursor: grab;
+    }
+    canvas:active {
+      cursor: grabbing;
+    }
+    .fallback {
+      width: 100%;
+      display: block;
+    }
+    .bar {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 10px 14px;
+      background: #eef1ec;
+      flex-wrap: wrap;
+    }
+    .bar input {
+      flex: 1;
+      min-width: 100px;
+      accent-color: #167465;
+    }
+    .bar output {
+      font-variant-numeric: tabular-nums;
+      width: 40px;
+    }
+    .hint {
+      color: #465c55;
+      font-size: 14px;
+      margin: 9px 1px;
+    }
+    .side {
+      border-top: 2px solid #2f5951;
+      padding: 14px 0;
+    }
+    .side p {
+      margin: 7px 0 14px;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      margin: 3px 10px 3px 0;
+      font-size: 14px;
+    }
+    .dot {
+      height: 11px;
+      width: 11px;
+      margin-right: 5px;
+      border-radius: 3px;
+    }
+    #selection {
+      margin-top: 16px;
+      border-top: 1px solid #c7d0c8;
+      padding-top: 12px;
+    }
+    .small {
+      font-size: 14px;
+    }
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible {
+      outline: 3px solid #bd6b29;
+    }
+    .foot {
+      margin-top: 22px;
+      color: #3e554e;
+      font-size: 14px;
+    }
+    .off {
+      display: none !important;
+    }
+    @media (max-width: 800px) {
+      .layout {
+        grid-template-columns: 1fr;
+      }
+      .side {
+        margin-top: 0;
+      }
+      main {
+        padding-top: 12px;
+      }
+      .tabs button {
+        padding: 6px 9px;
+      }
+      canvas {
+        height: 48vh;
+        min-height: 300px;
+      }
+      .bar {
+        gap: 6px;
+      }
+      .bar button {
+        padding: 4px 8px;
+      }
+    }
+  </style>
+  <main>
+    <header>
+      <h1>Dodge Charger · механизмы</h1>
+      <a href="comparison.html">К сравнению кузовов</a>
+    </header>
+    <div class="tabs" id="modes" aria-label="Показать узел"></div>
+    <div class="layout">
+      <div>
+        <div class="stage">
+          <canvas id="canvas" aria-label="Интерактивная модель Charger"></canvas
+          ><img
+            src="exploded-preview.png"
+            alt="Шасси Charger с разнесёнными колёсами, цилиндрами и задним приводом"
+            class="fallback off"
+            id="fallback"
+          />
+          <div class="bar">
+            <label for="spread">Разнести детали</label
+            ><input
+              id="spread"
+              type="range"
+              min="0"
+              max="100"
+              value="65"
+            /><output id="percent">65%</output
+            ><button id="reset">Сбросить вид</button
+            ><button id="isolates" aria-pressed="false">Без крепления</button>
+          </div>
+        </div>
+        <p class="hint" id="hint">
+          Потяните для вращения, колесо — масштаб. Щелчок по детали покажет её
+          крепления.
+        </p>
+      </div>
+      <aside class="side">
+        <h2 id="title">Трансмиссия</h2>
+        <p id="description"></p>
+        <div id="legend"></div>
+        <div id="selection" aria-live="polite"></div>
+      </aside>
+    </div>
+    <div class="foot">
+      <a href="connections.json">Проверка соединений</a> ·
+      <a href="mechanics.json">Расчёт V8 и дифференциала</a> ·
+      <a href="exploded-preview.png">Разнесённый вид PNG</a> ·
+      <a href="model.ldr">Исходная модель</a>
+    </div>
+  </main>
+  <script id="payload" type="application/octet-stream">
+    __PAYLOAD__
+  </script>
+  <script>
+    const by = (id) => document.getElementById(id);
+    const colorKey = {
+      crank: "#49657e",
+      rod: "#d67d50",
+      piston: "#e9b94f",
+      cylinder: "#789caa",
+      enginepin: "#51585d",
+      shaft: "#386e82",
+      halfshaft: "#386e82",
+      pinion: "#cf753a",
+      carrier: "#327b73",
+      sidegear: "#e8b75c",
+      spider: "#b75e55",
+    };
+    const colorNames = {
+      crank: "Коленвал",
+      rod: "Шатуны",
+      piston: "Поршни",
+      cylinder: "Цилиндры",
+      shaft: "Валы",
+      pinion: "Ведущая шестерня",
+      carrier: "Корпус",
+      sidegear: "Шестерни полуосей",
+      spider: "Сателлит",
+    };
+    const modes = {
+      drive: "Трансмиссия",
+      v8: "Двигатель V8",
+      diff: "Дифференциал",
+      frame: "Без кузова",
+      all: "Весь Charger",
+    };
+    const engine = ["crank", "rod", "piston", "cylinder", "enginepin"],
+      rear = ["carrier", "sidegear", "pinion", "spider"],
+      body = ["top_skin", "fascia", "greenhouse", "intake", "shoulders"];
+    let state = {
+        mode: "drive",
+        spread: 0.65,
+        yaw: 1.03,
+        pitch: 0.5,
+        zoom: 1,
+        selected: 0,
+        showIsolated: false,
+      },
+      isolatedIds,
+      data,
+      gl,
+      program,
+      meshes = {},
+      uniform = {},
+      attr,
+      visible = [],
+      corners = [],
+      center,
+      radius,
+      selectedMates = new Set();
+    const rgb = (hex) =>
+      [0, 2, 4].map(
+        (i) => parseInt(hex.replace("#", "").slice(i, i + 2), 16) / 255,
+      );
+    function inMode(group) {
+      if (state.mode === "all") return true;
+      if (state.mode === "frame") return !body.includes(group);
+      if (state.mode === "v8") return engine.includes(group);
+      if (state.mode === "diff")
+        return rear.includes(group) || group === "halfshaft";
+      return (
+        engine.includes(group) ||
+        rear.includes(group) ||
+        ["shaft", "halfshaft"].includes(group)
+      );
+    }
+    function refreshPanel() {
+      const links = data.links,
+        d = links.differentials[0],
+        k = state.mode;
+      by("title").textContent = modes[k];
+      const desc = {
+        all:
+          "В сборке " +
+          data.parts.length +
+          " деталь. Пар с совпавшими разъёмами — " +
+          links.connector_pair_count +
+          ". Групп — " +
+          links.component_count +
+          ". Без распознанного крепления — " +
+          links.isolated.length +
+          ".",
+        frame:
+          "Колёса, рама, двигатель и привод показаны в исходных посадках при положении ползунка 0%.",
+        v8:
+          links.verified_sliders +
+          " поршней в двух рядах. Расчётный ход каждого — один шип за оборот коленвала.",
+        diff: "Ведущая коническая шестерня входит в зацепление с венцом корпуса. Внутри один сателлит и две шестерни полуосей.",
+        drive: d.crank_to_both_tyres
+          ? "Проверка проследила путь от коленвала через муфту и главную передачу до обеих задних шин. Передние колёса свободные."
+          : "Полный путь от коленвала до обеих шин не подтверждён.",
+      };
+      by("description").textContent = desc[k];
+      const keys =
+        k === "v8"
+          ? ["crank", "rod", "piston", "cylinder"]
+          : k === "diff"
+            ? ["carrier", "sidegear", "spider", "pinion"]
+            : k === "all"
+              ? []
+              : ["crank", "rod", "shaft", "pinion", "carrier", "sidegear"];
+      by("legend").innerHTML = keys
+        .map(
+          (t) =>
+            '<span class="tag"><i class="dot" style="background:' +
+            colorKey[t] +
+            '"></i>' +
+            colorNames[t] +
+            "</span>",
+        )
+        .join("");
+      selectedMates = new Set();
+      const sel = by("selection");
+      sel.replaceChildren();
+      if (!state.selected) {
+        sel.textContent =
+          "Выберите деталь на модели, чтобы увидеть её номер и соседей.";
+        return;
+      }
+      const n = state.selected,
+        part = data.parts[n - 1],
+        h = document.createElement("strong");
+      h.textContent = "Деталь №" + n + " · " + part[0];
+      sel.append(h);
+      const ls = links.connector_pairs.filter((p) => p.parts.includes(n));
+      const types = {
+        axle: "крестовая ось",
+        axle_hole: "крестовое отверстие",
+        pin: "пин",
+        pin_hole: "круглое отверстие",
+        stud: "шип",
+        antistud: "гнездо",
+      };
+      const neighborRows = new Map();
+      function neighbor(j, label) {
+        if (neighborRows.has(j)) {
+          neighborRows.get(j).append(document.createTextNode(" · " + label));
+          return;
+        }
+
+        selectedMates.add(j);
+        const row = document.createElement("button");
+        neighborRows.set(j, row);
+        row.style.cssText =
+          "display:block;text-align:left;margin:5px 0;font-size:13px";
+        row.textContent =
+          "№" + j + " · " + data.parts[j - 1][0] + " · " + label;
+        row.onclick = () => {
+          if (!inMode(data.parts[j - 1][4]))
+            mode(body.includes(data.parts[j - 1][4]) ? "all" : "frame");
+          state.selected = j;
+          refreshPanel();
+          render();
+        };
+        sel.append(row);
+      }
+      for (const e of ls) {
+        const j = e.parts[0] === n ? e.parts[1] : e.parts[0];
+        neighbor(
+          j,
+          e.types
+            .map((pair) => pair.map((s) => types[s] || s).join(" ↔ "))
+            .join(", "),
+        );
+      }
+      if (!ls.length)
+        sel.append(
+          document.createTextNode(" · SDK не нашёл прямых креплений."),
+        );
+      const joints = {
+        ring_mesh: "зацепление с венцом",
+        spider_mount: "посадка сателлита",
+        bevel_mesh: "зацепление конических шестерён",
+        piston_joint: "шарнир шатуна с поршнем",
+        slider_guide: "поршень в направляющем цилиндре",
+        spur_mesh: "цилиндрическое зацепление",
+        worm_mesh: "червячное зацепление",
+      };
+      for (const edge of links.moving_contacts) {
+        const [a, b] = edge.parts;
+        if (a === n || b === n)
+          neighbor(a === n ? b : a, joints[edge.type] + " · по геометрии");
+      }
+      const note = document.createElement("p");
+      note.className = "small";
+      note.textContent =
+        "Оранжевым выделена выбранная деталь, бирюзовым — связанные с ней детали в этом виде.";
+      sel.append(note);
+    }
+    function fit() {
+      visible = data.parts
+        .map((p, i) => ({ p, i: i + 1 }))
+        .filter((o) => inMode(o.p[4]));
+      const lo = [Infinity, Infinity, Infinity],
+        hi = [-Infinity, -Infinity, -Infinity];
+      corners = [];
+      for (const { p } of visible) {
+        const [num, , pos, r, , shift] = p;
+        const m = meshes[num];
+        for (const x of [m.lo[0], m.hi[0]])
+          for (const y of [m.lo[1], m.hi[1]])
+            for (const z of [m.lo[2], m.hi[2]]) {
+              const pt = pos.map(
+                (v, j) =>
+                  v +
+                  shift[j] * state.spread +
+                  x * r[j] +
+                  y * r[3 + j] +
+                  z * r[6 + j],
+              );
+              corners.push([pt[0], -pt[1], pt[2]]);
+              for (let j = 0; j < 3; j++) {
+                lo[j] = Math.min(lo[j], pt[j]);
+                hi[j] = Math.max(hi[j], pt[j]);
+              }
+            }
+      }
+      center = lo.map((v, i) => (v + hi[i]) / 2);
+      radius = Math.max(20, Math.hypot(...lo.map((v, i) => hi[i] - v)) / 2);
+    }
+    function view(resetZoom = true) {
+      if (resetZoom) state.zoom = 1;
+      state.pitch = state.mode === "v8" ? 0.42 : 0.49;
+      state.yaw = state.mode === "diff" ? 0.81 : 1.03;
+      fit();
+      render();
+    }
+    function mode(k) {
+      state.mode = k;
+      state.selected = 0;
+      state.showIsolated = false;
+      by("isolates").setAttribute("aria-pressed", "false");
+      for (const b of by("modes").children)
+        b.setAttribute("aria-pressed", b.dataset.mode === k);
+      refreshPanel();
+      view();
+    }
+    function shader(type, src) {
+      const s = gl.createShader(type);
+      gl.shaderSource(s, src);
+      gl.compileShader(s);
+      if (!gl.getShaderParameter(s, gl.COMPILE_STATUS))
+        throw Error(gl.getShaderInfoLog(s));
+      return s;
+    }
+    function init() {
+      gl = by("canvas").getContext("webgl2", {
+        antialias: true,
+        alpha: false,
+        preserveDrawingBuffer: true,
+      });
+      if (!gl) throw Error("WebGL2");
+      const vs =
+        "#version 300 es\nin vec3 vert;uniform mat3 rot;uniform vec3 pos,shift,centre,right,up,eye;uniform vec2 scale;uniform float depth;out vec3 point;void main(){vec3 q=(rot*(vert/32.)+pos+shift-centre)*vec3(1.,-1.,1.);point=q;gl_Position=vec4(dot(q,right)*scale.x,dot(q,up)*scale.y,-dot(q,eye)*depth,1.);}";
+      const fs =
+        "#version 300 es\nprecision highp float;in vec3 point;uniform vec3 colour;uniform bool pick;out vec4 outputColor;void main(){if(pick){outputColor=vec4(colour,1.);return;}vec3 n=normalize(cross(dFdx(point),dFdy(point)));float light=abs(dot(n,normalize(vec3(-.50,.85,.40))));float sky=abs(n.y);outputColor=vec4(colour*(.57+.38*light+.12*sky)+vec3(.037)*light,1.);}";
+      program = gl.createProgram();
+      gl.attachShader(program, shader(gl.VERTEX_SHADER, vs));
+      gl.attachShader(program, shader(gl.FRAGMENT_SHADER, fs));
+      gl.linkProgram(program);
+      if (!gl.getProgramParameter(program, gl.LINK_STATUS))
+        throw Error(gl.getProgramInfoLog(program));
+      gl.useProgram(program);
+      for (const key of [
+        "rot",
+        "pos",
+        "shift",
+        "centre",
+        "right",
+        "up",
+        "eye",
+        "scale",
+        "depth",
+        "colour",
+        "pick",
+      ])
+        uniform[key] = gl.getUniformLocation(program, key);
+      attr = gl.getAttribLocation(program, "vert");
+      gl.enableVertexAttribArray(attr);
+      gl.enable(gl.DEPTH_TEST);
+      gl.disable(gl.DITHER);
+      const unpack = (str) =>
+        Uint8Array.from(atob(str), (c) => c.charCodeAt(0)).buffer;
+      for (const [num, raw] of Object.entries(data.meshes)) {
+        const points = new Int16Array(unpack(raw[0])),
+          indices = new Uint32Array(unpack(raw[1]));
+        const m = {
+          pos: gl.createBuffer(),
+          idx: gl.createBuffer(),
+          size: indices.length,
+          lo: [Infinity, Infinity, Infinity],
+          hi: [-Infinity, -Infinity, -Infinity],
+        };
+        for (let i = 0; i < points.length; i++) {
+          let k = i % 3;
+          m.lo[k] = Math.min(points[i] / 32, m.lo[k]);
+          m.hi[k] = Math.max(points[i] / 32, m.hi[k]);
+        }
+        gl.bindBuffer(gl.ARRAY_BUFFER, m.pos);
+        gl.bufferData(gl.ARRAY_BUFFER, points, gl.STATIC_DRAW);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, m.idx);
+        gl.bufferData(gl.ELEMENT_ARRAY_BUFFER, indices, gl.STATIC_DRAW);
+        meshes[num] = m;
+      }
+    }
+    function render(pick = false) {
+      const c = by("canvas"),
+        dpr = Math.min(2, devicePixelRatio),
+        w = Math.max(1, Math.round(c.clientWidth * dpr)),
+        h = Math.max(1, Math.round(c.clientHeight * dpr));
+      if (c.width !== w || c.height !== h) {
+        c.width = w;
+        c.height = h;
+      }
+      gl.viewport(0, 0, w, h);
+      gl.clearColor(...(pick ? [0, 0, 0] : [0.9, 0.93, 0.91]), 1);
+      gl.clear(gl.COLOR_BUFFER_BIT | gl.DEPTH_BUFFER_BIT);
+      gl.uniform1i(uniform.pick, pick);
+      const cy = Math.cos(state.yaw),
+        sy = Math.sin(state.yaw),
+        cp = Math.cos(state.pitch),
+        sp = Math.sin(state.pitch);
+      const right = [cy, 0, -sy],
+        up = [-sy * sp, cp, -cy * sp],
+        eye = [sy * cp, sp, cy * cp],
+        dot = (a, b) => a[0] * b[0] + a[1] * b[1] + a[2] * b[2];
+      let xmin = Infinity,
+        xmax = -Infinity,
+        ymin = Infinity,
+        ymax = -Infinity;
+      for (const q of corners) {
+        const x = dot(q, right),
+          y = dot(q, up);
+        xmin = Math.min(xmin, x);
+        xmax = Math.max(xmax, x);
+        ymin = Math.min(ymin, y);
+        ymax = Math.max(ymax, y);
+      }
+      const midX = (xmin + xmax) / 2,
+        midY = (ymin + ymax) / 2,
+        midZ = dot([center[0], -center[1], center[2]], eye);
+      const look = right.map((x, j) => x * midX + up[j] * midY + eye[j] * midZ);
+      gl.uniform3fv(uniform.right, right);
+      gl.uniform3fv(uniform.up, up);
+      gl.uniform3fv(uniform.eye, eye);
+      gl.uniform3fv(uniform.centre, [look[0], -look[1], look[2]]);
+      const px =
+        1.79 *
+        state.zoom *
+        Math.min(w / Math.max(1, xmax - xmin), h / Math.max(1, ymax - ymin));
+      gl.uniform2fv(uniform.scale, [px / w, px / h]);
+      gl.uniform1f(uniform.depth, 0.38 / radius);
+      for (const { p, i } of visible) {
+        const [num, hex, pos, rot, group, delta] = p,
+          m = meshes[num];
+        gl.bindBuffer(gl.ARRAY_BUFFER, m.pos);
+        gl.vertexAttribPointer(attr, 3, gl.SHORT, false, 0, 0);
+        gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER, m.idx);
+        gl.uniformMatrix3fv(uniform.rot, false, rot);
+        gl.uniform3fv(uniform.pos, pos);
+        gl.uniform3fv(
+          uniform.shift,
+          delta.map((v) => v * state.spread),
+        );
+        const colour = pick
+          ? [(i & 255) / 255, ((i >> 8) & 255) / 255, 0]
+          : rgb(
+              i === state.selected
+                ? "#ff762c"
+                : selectedMates.has(i)
+                  ? "#15ad97"
+                  : state.showIsolated
+                    ? isolatedIds.has(i)
+                      ? "#ca462c"
+                      : "#a7b8b3"
+                    : (state.mode !== "all" && colorKey[group]) || hex,
+            );
+        gl.uniform3fv(uniform.colour, colour);
+        gl.drawElements(gl.TRIANGLES, m.size, gl.UNSIGNED_INT, 0);
+      }
+    }
+    (async () => {
+      try {
+        const bytes = Uint8Array.from(
+          atob(by("payload").textContent.trim()),
+          (c) => c.charCodeAt(0),
+        );
+        data = JSON.parse(
+          await new Response(
+            new Blob([bytes])
+              .stream()
+              .pipeThrough(new DecompressionStream("gzip")),
+          ).text(),
+        );
+        isolatedIds = new Set(data.links.isolated);
+        init();
+        for (const [k, label] of Object.entries(modes)) {
+          const b = document.createElement("button");
+          b.dataset.mode = k;
+          b.textContent = label;
+          b.onclick = () => mode(k);
+          by("modes").append(b);
+        }
+        by("isolates").onclick = () => {
+          const v = !state.showIsolated;
+          if (v && state.mode !== "all") mode("all");
+          state.selected = 0;
+          state.showIsolated = v;
+          by("isolates").setAttribute("aria-pressed", String(v));
+          refreshPanel();
+          if (v)
+            by("selection").textContent =
+              "Красным выделены все " +
+              data.links.isolated.length +
+              " деталей без распознанного прямого крепления. Щёлкните по одной из них.";
+          render();
+        };
+        const c = by("canvas"),
+          bar = by("spread");
+        bar.oninput = () => {
+          state.spread = +bar.value / 100;
+          by("percent").value = bar.value + "%";
+          fit();
+          render();
+        };
+        by("reset").onclick = () => {
+          state.selected = 0;
+          refreshPanel();
+          view();
+        };
+        new ResizeObserver(() => {
+          if (visible.length) render();
+        }).observe(c);
+        let drag = null;
+        c.onpointerdown = (e) => {
+          drag = [e.clientX, e.clientY, 0];
+          c.setPointerCapture(e.pointerId);
+        };
+        c.onpointermove = (e) => {
+          if (!drag) return;
+          const dx = e.clientX - drag[0],
+            dy = e.clientY - drag[1];
+          drag = [e.clientX, e.clientY, drag[2] + Math.hypot(dx, dy)];
+          state.yaw -= dx * 0.01;
+          state.pitch = Math.max(-1.4, Math.min(1.4, state.pitch + dy * 0.009));
+          render();
+        };
+        c.onpointercancel = () => (drag = null);
+        c.onpointerup = (e) => {
+          if (drag && drag[2] < 5) {
+            const box = c.getBoundingClientRect(),
+              px = new Uint8Array(4);
+            render(true);
+            gl.readPixels(
+              Math.floor(((e.clientX - box.left) * c.width) / box.width),
+              Math.min(
+                c.height - 1,
+                Math.floor(((box.bottom - e.clientY) * c.height) / box.height),
+              ),
+              1,
+              1,
+              gl.RGBA,
+              gl.UNSIGNED_BYTE,
+              px,
+            );
+            state.selected = px[0] + 256 * px[1];
+            refreshPanel();
+            render();
+          }
+          drag = null;
+        };
+        c.onwheel = (e) => {
+          e.preventDefault();
+          state.zoom = Math.max(
+            0.55,
+            Math.min(4, state.zoom * Math.exp(-e.deltaY * 0.0015)),
+          );
+          render();
+        };
+        mode("drive");
+        document.documentElement.dataset.viewer = "ready";
+      } catch (error) {
+        console.error(error);
+        by("canvas").classList.add("off");
+        by("fallback").classList.remove("off");
+        by("hint").textContent =
+          "Статический разнесённый вид. Для вращения требуется WebGL 2.";
+        document.querySelector(".bar").classList.add("off");
+        document.documentElement.dataset.viewer = "fallback";
+      }
+    })();
+  </script>
+</html>

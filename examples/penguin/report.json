@@ -1,0 +1,141 @@
+{
+  "valid": true,
+  "pieces": 50,
+  "lots": 11,
+  "missing": 0,
+  "collisions": [],
+  "floating": [],
+  "components": 1,
+  "component_members": [],
+  "sets": [
+    {
+      "set_num": "11030-1",
+      "inventory_version": 1,
+      "copies": 1
+    }
+  ],
+  "include_spares": false,
+  "bom": [
+    {
+      "ldraw_id": "3001",
+      "ldraw_color": 0,
+      "part_num": "3001",
+      "name": "Brick  2 x  4",
+      "color_id": 0,
+      "color": "Black",
+      "used": 4,
+      "available": 32,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3003",
+      "ldraw_color": 0,
+      "part_num": "3003",
+      "name": "Brick  2 x  2",
+      "color_id": 0,
+      "color": "Black",
+      "used": 5,
+      "available": 20,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3003",
+      "ldraw_color": 15,
+      "part_num": "3003",
+      "name": "Brick  2 x  2",
+      "color_id": 15,
+      "color": "White",
+      "used": 2,
+      "available": 20,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3003",
+      "ldraw_color": 25,
+      "part_num": "3003",
+      "name": "Brick  2 x  2",
+      "color_id": 25,
+      "color": "Orange",
+      "used": 2,
+      "available": 20,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3004",
+      "ldraw_color": 0,
+      "part_num": "3004",
+      "name": "Brick  1 x  2",
+      "color_id": 0,
+      "color": "Black",
+      "used": 7,
+      "available": 20,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3004",
+      "ldraw_color": 15,
+      "part_num": "3004",
+      "name": "Brick  1 x  2",
+      "color_id": 15,
+      "color": "White",
+      "used": 4,
+      "available": 20,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3004",
+      "ldraw_color": 25,
+      "part_num": "3004",
+      "name": "Brick  1 x  2",
+      "color_id": 25,
+      "color": "Orange",
+      "used": 1,
+      "available": 20,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3005",
+      "ldraw_color": 0,
+      "part_num": "3005",
+      "name": "Brick  1 x  1",
+      "color_id": 0,
+      "color": "Black",
+      "used": 13,
+      "available": 16,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3005",
+      "ldraw_color": 15,
+      "part_num": "3005",
+      "name": "Brick  1 x  1",
+      "color_id": 15,
+      "color": "White",
+      "used": 7,
+      "available": 16,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3005",
+      "ldraw_color": 25,
+      "part_num": "3005",
+      "name": "Brick  1 x  1",
+      "color_id": 25,
+      "color": "Orange",
+      "used": 2,
+      "available": 16,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3010",
+      "ldraw_color": 0,
+      "part_num": "3010",
+      "name": "Brick  1 x  4",
+      "color_id": 0,
+      "color": "Black",
+      "used": 3,
+      "available": 8,
+      "missing": 0
+    }
+  ]
+}

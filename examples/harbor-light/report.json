@@ -1,0 +1,262 @@
+{
+  "valid": true,
+  "pieces": 51,
+  "lots": 22,
+  "missing": 0,
+  "collisions": [],
+  "floating": [],
+  "components": 1,
+  "component_members": [],
+  "sets": [
+    {
+      "set_num": "10696-1",
+      "inventory_version": 1,
+      "copies": 1
+    }
+  ],
+  "include_spares": false,
+  "bom": [
+    {
+      "ldraw_id": "3001",
+      "ldraw_color": 4,
+      "part_num": "3001",
+      "name": "Brick  2 x  4",
+      "color_id": 4,
+      "color": "Red",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3001",
+      "ldraw_color": 15,
+      "part_num": "3001",
+      "name": "Brick  2 x  4",
+      "color_id": 15,
+      "color": "White",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3002",
+      "ldraw_color": 70,
+      "part_num": "3002",
+      "name": "Brick  2 x  3",
+      "color_id": 70,
+      "color": "Reddish Brown",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3004",
+      "ldraw_color": 15,
+      "part_num": "3004",
+      "name": "Brick  1 x  2",
+      "color_id": 15,
+      "color": "White",
+      "used": 4,
+      "available": 4,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3004",
+      "ldraw_color": 226,
+      "part_num": "3004",
+      "name": "Brick  1 x  2",
+      "color_id": 226,
+      "color": "Bright Light Yellow",
+      "used": 2,
+      "available": 4,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3004",
+      "ldraw_color": 484,
+      "part_num": "3004",
+      "name": "Brick  1 x  2",
+      "color_id": 484,
+      "color": "Dark Orange",
+      "used": 8,
+      "available": 8,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3020",
+      "ldraw_color": 0,
+      "part_num": "3020",
+      "name": "Plate  2 x  4",
+      "color_id": 0,
+      "color": "Black",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3020",
+      "ldraw_color": 71,
+      "part_num": "3020",
+      "name": "Plate  2 x  4",
+      "color_id": 71,
+      "color": "Light Bluish Gray",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3031",
+      "ldraw_color": 1,
+      "part_num": "3031",
+      "name": "Plate  4 x  4",
+      "color_id": 1,
+      "color": "Blue",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3036",
+      "ldraw_color": 72,
+      "part_num": "3036",
+      "name": "Plate  6 x  8",
+      "color_id": 72,
+      "color": "Dark Bluish Gray",
+      "used": 1,
+      "available": 1,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3039",
+      "ldraw_color": 25,
+      "part_num": "3039",
+      "name": "Slope Brick 45  2 x  2",
+      "color_id": 25,
+      "color": "Orange",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3040b",
+      "ldraw_color": 484,
+      "part_num": "3040b",
+      "name": "Slope Brick 45  2 x  1",
+      "color_id": 484,
+      "color": "Dark Orange",
+      "used": 4,
+      "available": 4,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3065",
+      "ldraw_color": 46,
+      "part_num": "3065",
+      "name": "Brick  1 x  2 without Centre Stud",
+      "color_id": 46,
+      "color": "Trans-Yellow",
+      "used": 2,
+      "available": 2,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3623",
+      "ldraw_color": 19,
+      "part_num": "3623",
+      "name": "Plate  1 x  3",
+      "color_id": 19,
+      "color": "Tan",
+      "used": 3,
+      "available": 4,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "3941",
+      "ldraw_color": 4,
+      "part_num": "3941",
+      "name": "Brick  2 x  2 Round without Reinforcement",
+      "color_id": 4,
+      "color": "Red",
+      "used": 3,
+      "available": 3,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "54200",
+      "ldraw_color": 288,
+      "part_num": "54200",
+      "name": "Slope Brick 31  1 x  1 x  0.667",
+      "color_id": 288,
+      "color": "Dark Green",
+      "used": 2,
+      "available": 4,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "60032",
+      "ldraw_color": 19,
+      "part_num": "60032",
+      "name": "Window  1 x  2 x  2 Plane with Single Hole Top and Bottom for Glass",
+      "color_id": 19,
+      "color": "Tan",
+      "used": 1,
+      "available": 1,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "6141",
+      "ldraw_color": 15,
+      "part_num": "6141",
+      "name": "Plate  1 x  1 Round",
+      "color_id": 15,
+      "color": "White",
+      "used": 3,
+      "available": 6,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "6141",
+      "ldraw_color": 36,
+      "part_num": "6141",
+      "name": "Plate  1 x  1 Round",
+      "color_id": 36,
+      "color": "Trans-Red",
+      "used": 1,
+      "available": 3,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "75937",
+      "ldraw_color": 15,
+      "part_num": "75937",
+      "name": "Plate  2 x  2 with Rod Frame Octagonal Reinforced",
+      "color_id": 15,
+      "color": "White",
+      "used": 1,
+      "available": 1,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "92438",
+      "ldraw_color": 10,
+      "part_num": "92438",
+      "name": "Plate  8 x 16",
+      "color_id": 10,
+      "color": "Bright Green",
+      "used": 1,
+      "available": 1,
+      "missing": 0
+    },
+    {
+      "ldraw_id": "98100",
+      "ldraw_color": 0,
+      "part_num": "98100",
+      "name": "Cone  2 x  2 Truncated",
+      "color_id": 0,
+      "color": "Black",
+      "used": 1,
+      "available": 1,
+      "missing": 0
+    }
+  ]
+}

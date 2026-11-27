@@ -1,0 +1,12 @@
+ldraw_id,ldraw_color,part_num,name,color_id,color,used,available,missing
+3001,0,3001,Brick  2 x  4,0,Black,4,32,0
+3003,0,3003,Brick  2 x  2,0,Black,5,20,0
+3003,15,3003,Brick  2 x  2,15,White,2,20,0
+3003,25,3003,Brick  2 x  2,25,Orange,2,20,0
+3004,0,3004,Brick  1 x  2,0,Black,7,20,0
+3004,15,3004,Brick  1 x  2,15,White,4,20,0
+3004,25,3004,Brick  1 x  2,25,Orange,1,20,0
+3005,0,3005,Brick  1 x  1,0,Black,13,16,0
+3005,15,3005,Brick  1 x  1,15,White,7,16,0
+3005,25,3005,Brick  1 x  1,25,Orange,2,16,0
+3010,0,3010,Brick  1 x  4,0,Black,3,8,0

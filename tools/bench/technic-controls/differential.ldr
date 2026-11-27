@@ -1,0 +1,17 @@
+0 Derived from 42111-1 by Orion Pobursky [OrionP], CCAL 2.0 (https://creativecommons.org/licenses/by/2.0/)
+0 Source https://library.ldraw.org/omr/sets/1200
+0 Extracted and flattened for static linkage calibration.
+1 71 0 0 0 1 0 0 0 -1 0 0 0 -1 92910.dat
+1 4 -50 0 60 1 0 0 0 -1 0 0 0 -1 6628.dat
+1 4 50 0 60 -1 0 0 0 -1 0 0 0 1 6628.dat
+1 71 0 0 40 0 0 -1 0 -1 0 -1 0 0 4519.dat
+1 71 0 0 0 -1 0 0 0 -1 0 0 0 1 62520.dat
+1 71 0 0 0 0 1 0 1 0 0 0 0 -1 62520.dat
+1 71 0 0 0 -1 0 0 0 -1 0 0 0 1 62519.dat
+1 19 0 0 60 1 0 0 0 -1 0 0 0 -1 18575.dat
+1 72 0 0 100 0 0 1 1 0 0 0 1 0 62821.dat
+1 19 0 0 83 0 -1 0 1 0 0 0 0 1 6589.dat
+1 71 40 0 100 1 0 0 0 0 -1 0 1 0 4519.dat
+1 71 -40 0 100 1 0 0 0 0 -1 0 1 0 4519.dat
+1 19 17 0 100 0 0 -1 1 0 0 0 -1 0 6589.dat
+1 19 -17 0 100 0 0 1 1 0 0 0 1 0 6589.dat
