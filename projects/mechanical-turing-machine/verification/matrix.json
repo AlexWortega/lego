@@ -1,0 +1,944 @@
+{
+  "physical_trajectories": 36,
+  "software_program_input_pairs": 1024,
+  "frame_step_ldu": 1.0,
+  "configurations": {
+    "erase-R": {
+      "model_sha256": "e745d57bfa3168ebfc74b4cbc11893278969307dc12904ab493d1d30cf50a255",
+      "contact": {
+        "stop_symbol": 0,
+        "passing_symbol": 1,
+        "reader_blocks_at_ldu": 1.0,
+        "writer_starts_at_ldu": 22.0,
+        "within_1_ldu_of_target_at": 78.5,
+        "next_cell_blocks_at_ldu": 101.0,
+        "write_margin_ldu": 22.5,
+        "initial_z_ldu": 10.0,
+        "achieved_z_ldu": -9.5,
+        "target_z_ldu": -10.0,
+        "sampled_linear_interval_ldu": 0.5,
+        "sampled_transverse_interval_ldu": 0.25,
+        "pitch_ldu": 100.0,
+        "end_stop": {
+          "tab": "HIGH",
+          "blocks_at_ldu": 809.6,
+          "sample_interval_ldu": 0.1
+        }
+      },
+      "software_inputs_checked": 256,
+      "cases": [
+        {
+          "input": "00000000",
+          "output": "00000000",
+          "status": "HALT",
+          "stopped_cell": 0,
+          "written": 0,
+          "samples": 2,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 0.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 36.965,
+            "travel_ldu": 0.5,
+            "estimated_center_xz_ldu": [
+              376.879,
+              29.355
+            ]
+          }
+        },
+        {
+          "input": "10101010",
+          "output": "00101010",
+          "status": "HALT",
+          "stopped_cell": 1,
+          "written": 1,
+          "samples": 102,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 100.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.211,
+            "travel_ldu": 100.5,
+            "estimated_center_xz_ldu": [
+              276.879,
+              29.601
+            ]
+          }
+        },
+        {
+          "input": "11010101",
+          "output": "00010101",
+          "status": "HALT",
+          "stopped_cell": 2,
+          "written": 2,
+          "samples": 202,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 200.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.213,
+            "travel_ldu": 200.5,
+            "estimated_center_xz_ldu": [
+              176.879,
+              29.603
+            ]
+          }
+        },
+        {
+          "input": "11101010",
+          "output": "00001010",
+          "status": "HALT",
+          "stopped_cell": 3,
+          "written": 3,
+          "samples": 302,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 300.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.134,
+            "travel_ldu": 300.5,
+            "estimated_center_xz_ldu": [
+              76.879,
+              29.524
+            ]
+          }
+        },
+        {
+          "input": "11110101",
+          "output": "00000101",
+          "status": "HALT",
+          "stopped_cell": 4,
+          "written": 4,
+          "samples": 402,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 400.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.136,
+            "travel_ldu": 400.5,
+            "estimated_center_xz_ldu": [
+              -23.121,
+              29.526
+            ]
+          }
+        },
+        {
+          "input": "11111010",
+          "output": "00000010",
+          "status": "HALT",
+          "stopped_cell": 5,
+          "written": 5,
+          "samples": 502,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 500.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.056,
+            "travel_ldu": 480.0,
+            "estimated_center_xz_ldu": [
+              -102.621,
+              29.446
+            ]
+          }
+        },
+        {
+          "input": "11111101",
+          "output": "00000001",
+          "status": "HALT",
+          "stopped_cell": 6,
+          "written": 6,
+          "samples": 602,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 600.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 288.5,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.058,
+            "travel_ldu": 580.0,
+            "estimated_center_xz_ldu": [
+              -202.621,
+              29.448
+            ]
+          }
+        },
+        {
+          "input": "11111110",
+          "output": "00000000",
+          "status": "HALT",
+          "stopped_cell": 7,
+          "written": 7,
+          "samples": 702,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 700.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 188.5,
+          "minimum_static_support_margin": {
+            "margin_ldu": 36.979,
+            "travel_ldu": 680.0,
+            "estimated_center_xz_ldu": [
+              -302.621,
+              29.369
+            ]
+          }
+        },
+        {
+          "input": "11111111",
+          "output": "00000000",
+          "status": "END_OF_TAPE",
+          "stopped_cell": null,
+          "written": 8,
+          "samples": 811,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 809.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": true,
+          "minimum_rack_end_reserve_ldu": 79.5,
+          "minimum_static_support_margin": {
+            "margin_ldu": 36.977,
+            "travel_ldu": 809.5,
+            "estimated_center_xz_ldu": [
+              -432.121,
+              29.371
+            ]
+          }
+        }
+      ]
+    },
+    "erase-L": {
+      "model_sha256": "ade4a0d1049df4bc58ab0ddbdf3a9587a2cdad5f9c5bf1e5afd0fe3638e4665d",
+      "contact": {
+        "stop_symbol": 0,
+        "passing_symbol": 1,
+        "reader_blocks_at_ldu": 1.0,
+        "writer_starts_at_ldu": 22.0,
+        "within_1_ldu_of_target_at": 78.5,
+        "next_cell_blocks_at_ldu": 101.0,
+        "write_margin_ldu": 22.5,
+        "initial_z_ldu": 10.0,
+        "achieved_z_ldu": -9.5,
+        "target_z_ldu": -10.0,
+        "sampled_linear_interval_ldu": 0.5,
+        "sampled_transverse_interval_ldu": 0.25,
+        "pitch_ldu": 100.0,
+        "end_stop": {
+          "tab": "LOW",
+          "blocks_at_ldu": 809.6,
+          "sample_interval_ldu": 0.1
+        }
+      },
+      "software_inputs_checked": 256,
+      "cases": [
+        {
+          "input": "00000000",
+          "output": "00000000",
+          "status": "HALT",
+          "stopped_cell": 7,
+          "written": 0,
+          "samples": 2,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 0.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 36.965,
+            "travel_ldu": 0.5,
+            "estimated_center_xz_ldu": [
+              -340.121,
+              29.355
+            ]
+          }
+        },
+        {
+          "input": "01010101",
+          "output": "01010100",
+          "status": "HALT",
+          "stopped_cell": 6,
+          "written": 1,
+          "samples": 102,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 100.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.211,
+            "travel_ldu": 100.5,
+            "estimated_center_xz_ldu": [
+              -240.121,
+              29.601
+            ]
+          }
+        },
+        {
+          "input": "10101011",
+          "output": "10101000",
+          "status": "HALT",
+          "stopped_cell": 5,
+          "written": 2,
+          "samples": 202,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 200.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.213,
+            "travel_ldu": 200.5,
+            "estimated_center_xz_ldu": [
+              -140.121,
+              29.603
+            ]
+          }
+        },
+        {
+          "input": "01010111",
+          "output": "01010000",
+          "status": "HALT",
+          "stopped_cell": 4,
+          "written": 3,
+          "samples": 302,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 300.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.134,
+            "travel_ldu": 300.5,
+            "estimated_center_xz_ldu": [
+              -40.121,
+              29.524
+            ]
+          }
+        },
+        {
+          "input": "10101111",
+          "output": "10100000",
+          "status": "HALT",
+          "stopped_cell": 3,
+          "written": 4,
+          "samples": 402,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 400.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.136,
+            "travel_ldu": 400.5,
+            "estimated_center_xz_ldu": [
+              59.879,
+              29.526
+            ]
+          }
+        },
+        {
+          "input": "01011111",
+          "output": "01000000",
+          "status": "HALT",
+          "stopped_cell": 2,
+          "written": 5,
+          "samples": 502,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 500.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.056,
+            "travel_ldu": 480.0,
+            "estimated_center_xz_ldu": [
+              139.379,
+              29.446
+            ]
+          }
+        },
+        {
+          "input": "10111111",
+          "output": "10000000",
+          "status": "HALT",
+          "stopped_cell": 1,
+          "written": 6,
+          "samples": 602,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 600.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.058,
+            "travel_ldu": 580.0,
+            "estimated_center_xz_ldu": [
+              239.379,
+              29.448
+            ]
+          }
+        },
+        {
+          "input": "01111111",
+          "output": "00000000",
+          "status": "HALT",
+          "stopped_cell": 0,
+          "written": 7,
+          "samples": 702,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 700.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 36.979,
+            "travel_ldu": 680.0,
+            "estimated_center_xz_ldu": [
+              339.379,
+              29.369
+            ]
+          }
+        },
+        {
+          "input": "11111111",
+          "output": "00000000",
+          "status": "END_OF_TAPE",
+          "stopped_cell": null,
+          "written": 8,
+          "samples": 811,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 809.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": true,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 9.231,
+            "travel_ldu": 808.0,
+            "estimated_center_xz_ldu": [
+              467.379,
+              29.371
+            ]
+          }
+        }
+      ]
+    },
+    "mark-R": {
+      "model_sha256": "84f6a8b64eeddac3d91c899e1520f83e512bd4f976ee2011cf0c6b1e9e71675a",
+      "contact": {
+        "stop_symbol": 1,
+        "passing_symbol": 0,
+        "reader_blocks_at_ldu": 1.0,
+        "writer_starts_at_ldu": 22.0,
+        "within_1_ldu_of_target_at": 78.5,
+        "next_cell_blocks_at_ldu": 101.0,
+        "write_margin_ldu": 22.5,
+        "initial_z_ldu": -10.0,
+        "achieved_z_ldu": 9.5,
+        "target_z_ldu": 10.0,
+        "sampled_linear_interval_ldu": 0.5,
+        "sampled_transverse_interval_ldu": 0.25,
+        "pitch_ldu": 100.0,
+        "end_stop": {
+          "tab": "HIGH",
+          "blocks_at_ldu": 809.6,
+          "sample_interval_ldu": 0.1
+        }
+      },
+      "software_inputs_checked": 256,
+      "cases": [
+        {
+          "input": "11111111",
+          "output": "11111111",
+          "status": "HALT",
+          "stopped_cell": 0,
+          "written": 0,
+          "samples": 2,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 0.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.605,
+            "travel_ldu": 0.5,
+            "estimated_center_xz_ldu": [
+              376.879,
+              30.005
+            ]
+          }
+        },
+        {
+          "input": "01010101",
+          "output": "11010101",
+          "status": "HALT",
+          "stopped_cell": 1,
+          "written": 1,
+          "samples": 102,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 100.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.29,
+            "travel_ldu": 0.0,
+            "estimated_center_xz_ldu": [
+              377.379,
+              29.68
+            ]
+          }
+        },
+        {
+          "input": "00101010",
+          "output": "11101010",
+          "status": "HALT",
+          "stopped_cell": 2,
+          "written": 2,
+          "samples": 202,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 200.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.209,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              356.379,
+              29.599
+            ]
+          }
+        },
+        {
+          "input": "00010101",
+          "output": "11110101",
+          "status": "HALT",
+          "stopped_cell": 3,
+          "written": 3,
+          "samples": 302,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 300.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.209,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              356.379,
+              29.599
+            ]
+          }
+        },
+        {
+          "input": "00001010",
+          "output": "11111010",
+          "status": "HALT",
+          "stopped_cell": 4,
+          "written": 4,
+          "samples": 402,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 400.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.128,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              356.379,
+              29.518
+            ]
+          }
+        },
+        {
+          "input": "00000101",
+          "output": "11111101",
+          "status": "HALT",
+          "stopped_cell": 5,
+          "written": 5,
+          "samples": 502,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 500.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 311.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.128,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              356.379,
+              29.518
+            ]
+          }
+        },
+        {
+          "input": "00000010",
+          "output": "11111110",
+          "status": "HALT",
+          "stopped_cell": 6,
+          "written": 6,
+          "samples": 602,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 600.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 288.5,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.046,
+            "travel_ldu": 0.0,
+            "estimated_center_xz_ldu": [
+              377.379,
+              29.436
+            ]
+          }
+        },
+        {
+          "input": "00000001",
+          "output": "11111111",
+          "status": "HALT",
+          "stopped_cell": 7,
+          "written": 7,
+          "samples": 702,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 700.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 188.5,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.046,
+            "travel_ldu": 0.0,
+            "estimated_center_xz_ldu": [
+              377.379,
+              29.436
+            ]
+          }
+        },
+        {
+          "input": "00000000",
+          "output": "11111111",
+          "status": "END_OF_TAPE",
+          "stopped_cell": null,
+          "written": 8,
+          "samples": 811,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 809.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": true,
+          "minimum_rack_end_reserve_ldu": 79.5,
+          "minimum_static_support_margin": {
+            "margin_ldu": 36.965,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              356.379,
+              29.355
+            ]
+          }
+        }
+      ]
+    },
+    "mark-L": {
+      "model_sha256": "d131398f82f27ef1d42e14d7bf30661f33eb66ab2603116c67a256dfae010110",
+      "contact": {
+        "stop_symbol": 1,
+        "passing_symbol": 0,
+        "reader_blocks_at_ldu": 1.0,
+        "writer_starts_at_ldu": 22.0,
+        "within_1_ldu_of_target_at": 78.5,
+        "next_cell_blocks_at_ldu": 101.0,
+        "write_margin_ldu": 22.5,
+        "initial_z_ldu": -10.0,
+        "achieved_z_ldu": 9.5,
+        "target_z_ldu": 10.0,
+        "sampled_linear_interval_ldu": 0.5,
+        "sampled_transverse_interval_ldu": 0.25,
+        "pitch_ldu": 100.0,
+        "end_stop": {
+          "tab": "LOW",
+          "blocks_at_ldu": 809.6,
+          "sample_interval_ldu": 0.1
+        }
+      },
+      "software_inputs_checked": 256,
+      "cases": [
+        {
+          "input": "11111111",
+          "output": "11111111",
+          "status": "HALT",
+          "stopped_cell": 7,
+          "written": 0,
+          "samples": 2,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 0.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.605,
+            "travel_ldu": 0.5,
+            "estimated_center_xz_ldu": [
+              -340.121,
+              30.005
+            ]
+          }
+        },
+        {
+          "input": "10101010",
+          "output": "10101011",
+          "status": "HALT",
+          "stopped_cell": 6,
+          "written": 1,
+          "samples": 102,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 100.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.29,
+            "travel_ldu": 0.0,
+            "estimated_center_xz_ldu": [
+              -340.621,
+              29.68
+            ]
+          }
+        },
+        {
+          "input": "01010100",
+          "output": "01010111",
+          "status": "HALT",
+          "stopped_cell": 5,
+          "written": 2,
+          "samples": 202,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 200.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.209,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              -319.621,
+              29.599
+            ]
+          }
+        },
+        {
+          "input": "10101000",
+          "output": "10101111",
+          "status": "HALT",
+          "stopped_cell": 4,
+          "written": 3,
+          "samples": 302,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 300.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.209,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              -319.621,
+              29.599
+            ]
+          }
+        },
+        {
+          "input": "01010000",
+          "output": "01011111",
+          "status": "HALT",
+          "stopped_cell": 3,
+          "written": 4,
+          "samples": 402,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 400.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.128,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              -319.621,
+              29.518
+            ]
+          }
+        },
+        {
+          "input": "10100000",
+          "output": "10111111",
+          "status": "HALT",
+          "stopped_cell": 2,
+          "written": 5,
+          "samples": 502,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 500.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.128,
+            "travel_ldu": 21.0,
+            "estimated_center_xz_ldu": [
+              -319.621,
+              29.518
+            ]
+          }
+        },
+        {
+          "input": "01000000",
+          "output": "01111111",
+          "status": "HALT",
+          "stopped_cell": 1,
+          "written": 6,
+          "samples": 602,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 600.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.046,
+            "travel_ldu": 0.0,
+            "estimated_center_xz_ldu": [
+              -340.621,
+              29.436
+            ]
+          }
+        },
+        {
+          "input": "10000000",
+          "output": "11111111",
+          "status": "HALT",
+          "stopped_cell": 0,
+          "written": 7,
+          "samples": 702,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 700.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": null,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 37.046,
+            "travel_ldu": 0.0,
+            "estimated_center_xz_ldu": [
+              -340.621,
+              29.436
+            ]
+          }
+        },
+        {
+          "input": "00000000",
+          "output": "11111111",
+          "status": "END_OF_TAPE",
+          "stopped_cell": null,
+          "written": 8,
+          "samples": 811,
+          "sample_interval_ldu": 1.0,
+          "tested_through_ldu": 809.5,
+          "samples_with_collisions": 0,
+          "first_collision_examples": [],
+          "pinion_half_tooth_control_misses": 0,
+          "pinion_engaged_at_endstop": true,
+          "minimum_rack_end_reserve_ldu": 171.0,
+          "minimum_static_support_margin": {
+            "margin_ldu": 9.231,
+            "travel_ldu": 808.0,
+            "estimated_center_xz_ldu": [
+              467.379,
+              29.989
+            ]
+          }
+        }
+      ]
+    }
+  },
+  "broken_hardware_controls_detected": {
+    "reader raised": "Reader should block exactly one symbol: {}",
+    "writer raised": "Writer transferred 0 of 20 LDU before the next cell stopped",
+    "end stop raised": "Moving HIGH limit tab does not meet the fixed end stop"
+  }
+}

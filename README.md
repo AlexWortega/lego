@@ -1,10 +1,16 @@
-# LEGO из выбранных наборов
+# Build LEGO models from the sets you own
 
-Здесь Codex может собрать модель по описанию и выдать LDraw с шагами сборки, ведомость деталей, отчёт и PNG. Например, можно попросить «собери портовый кран из одного 10696 и двух 11001, сохрани модель и покажи рендер». Каталог и сборка работают локально.
+## [Mechanical Turing machine](projects/mechanical-turing-machine/README.md)
 
-## Установка скилла
+Turn the crank to drive an eight-cell tape past a mechanical read stop and a writing wedge. Swap the two head fixtures to erase a run of ones or mark a run of zeros in either direction. The first opposite bit stops the crank.
 
-Нужны Git и uv. Следующие команды установят скилл для Codex, подготовят Python 3.11 и загрузят публичный каталог деталей.
+[![Hand-cranked LEGO machine with a sliding eight-cell tape, red read stop and yellow writing wedge](projects/mechanical-turing-machine/preview.png)](projects/mechanical-turing-machine/README.md)
+
+This repository gives Codex a local parts catalog, builder and checker. Try “Build a harbor crane from one 10696 and two 11001 sets, save the model and show me the render.” The output includes an LDraw model with assembly steps, a bill of materials, a validation report and a PNG.
+
+## Install the Codex skill
+
+Install Git and [uv](https://docs.astral.sh/uv/), then run these commands to set up Python 3.11, fetch the public parts catalog and check the lighthouse example.
 
 ```sh
 git clone https://github.com/AlexWortega/lego.git ~/.codex/skills/lego
@@ -14,9 +20,9 @@ uv sync --frozen --python 3.11
 ./lego check examples/lighthouse.py --set 10696 --format summary
 ```
 
-В новом сеансе Codex можно попросить «$lego собери маяк из набора 10696». Для работы из терминала подойдёт обычный клон в любой каталог. Для быстрых ракурсов нужен компилятор C, для PNG и сцены Blender через `build --render` нужен Blender.
+Start a new Codex session and try “$lego build a lighthouse from set 10696.” For terminal use, clone the repository into any directory. Quick previews require a C compiler. To export a PNG and a Blender scene with `build --render`, install Blender.
 
-## Быстрый старт
+## Quick start
 
 ```sh
 ./lego check projects/space-cruiser-xl --order
@@ -25,18 +31,18 @@ uv sync --frozen --python 3.11
 ./lego build projects/space-cruiser --render
 ```
 
-Первая команда проверяет 1 470 деталей и последовательность из 237 шагов с сохранённой комплектацией. Вторая показывает, каких деталей компактному кораблю не хватает при наличии только Toyota GR Supra. Третья показывает физические границы, установочные размеры и реальные точки крепления одной детали. Четвёртая создаёт модель, ведомость по коробкам и сцену Blender. Номер кадра в Blender соответствует номеру шага.
+The first command checks the large cruiser's 1,470 parts in its 237 assembly steps against the saved set selection. The second lists what the compact cruiser is missing if you have only a Toyota GR Supra set. The third shows a part's physical bounds, mounting dimensions and connector locations. The fourth exports the model, a parts breakdown by donor set and a Blender scene. Each frame on the Blender timeline corresponds to an assembly step.
 
-## Готовые примеры
+## Example builds
 
-| Модель | Набор | Деталей | Шагов | Исходник | Результат |
+| Model | Set | Parts | Steps | Design | Output |
 |---|---|---:|---:|---|---|
-| Маяк с причалом и домиком смотрителя | 10696-1 | 51 | 7 | [Python](examples/lighthouse.py) | [LDraw](examples/harbor-light/model.ldr) · [PNG](examples/harbor-light/preview.png) · [BOM](examples/harbor-light/bom.csv) |
-| Пингвин | 11030-1 | 50 | 8 | [Послойная форма](examples/penguin.json) | [LDraw](examples/penguin/model.ldr) · [PNG](examples/penguin/preview.png) · [BOM](examples/penguin/bom.csv) |
+| Lighthouse with a pier and keeper's cottage | 10696-1 | 51 | 7 | [Python](examples/lighthouse.py) | [LDraw](examples/harbor-light/model.ldr) · [PNG](examples/harbor-light/preview.png) · [BOM](examples/harbor-light/bom.csv) |
+| Penguin | 11030-1 | 50 | 8 | [Layer grid](examples/penguin.json) | [LDraw](examples/penguin/model.ldr) · [PNG](examples/penguin/preview.png) · [BOM](examples/penguin/bom.csv) |
 
-Для маяка заданы детали и точки установки. Для пингвина заданы только форма и цвета. Раскладку по кирпичам нашёл решатель. Обе сборки прошли проверку количества, геометрии и связности. Файлы `.ldr` содержат маркеры `0 STEP` для просмотра по шагам в BrickLink Studio или LeoCAD.
+The lighthouse design specifies each part and where to place it. The penguin design specifies its shape and colors, and the solver finds a brick layout. Both builds passed the inventory, geometry and connectivity checks. Open either `.ldr` in BrickLink Studio or LeoCAD to follow the `0 STEP` markers.
 
-## Найти детали и выбрать наборы
+## Find parts and choose sets
 
 ```sh
 ./lego sets 'Medium Creative Brick Box'
@@ -46,11 +52,11 @@ uv sync --frozen --python 3.11
 ./lego inventory --set 10696 --part 3001 --usable
 ```
 
-`sources` показывает, в каких наборах есть деталь и сколько экземпляров в каждом. Цвет в командах задаётся по Rebrickable. `--set` можно повторять или перечислить коробки через запятую, например `--set '7052,76901*2'`. Число после `*` задаёт количество коробок. По умолчанию используется первая опубликованная версия инвентаря. Например, `--set '10696-1@2*3'` выбирает три экземпляра второй версии. Состав вложенных наборов и минифигурок разворачивается до деталей. Запасные детали включаются флагом `--spares`.
+Use `sources` to find sets containing a part and see how many copies each provides. Catalog commands take Rebrickable color IDs. Repeat `--set` or pass a comma-separated list such as `--set '7052,76901*2'`. A multiplier after `*` selects the number of boxes. The default inventory is the first published version. For example, `--set '10696-1@2*3'` selects three boxes of inventory version 2. The catalog expands nested sets and minifigures into individual parts. Add `--spares` to include spare pieces.
 
-Каталог на 25 ноября 2026 года содержит 65 040 номеров деталей и 28 692 набора. В полном списке деталей `data/parts.csv` после `./lego sync` есть номер, название, категория и совпадающий LDraw ID. Сборщик сопоставляет номера по точному совпадению и цвета по нормализованному имени. Геометрия сопоставлена для 5 421 каталожного номера, цвета сопоставлены для 83 названий. Остальные позиции видны в полном инвентаре. Для 10696-1 доступны 476 из 484 штатных экземпляров, для 11030-1 — 1 000 из 1 000. [Каталог Rebrickable](https://rebrickable.com/downloads/) · [Геометрия и соединения BrickLayer](https://github.com/AvaLovelace1/brickwright)
+The November 25, 2026 catalog snapshot contains 65,040 part numbers and 28,692 sets. After `./lego sync`, `data/parts.csv` lists the number, name, category and matching LDraw ID for each catalog entry. The builder matches exact part numbers and normalized color names. The snapshot maps 5,421 part numbers to geometry and 83 color names to supported colors. The full inventory also lists unmapped items. The builder can use 476 of the 484 standard pieces in 10696-1 and all 1,000 pieces in 11030-1. [Rebrickable catalog](https://rebrickable.com/downloads/) · [BrickLayer geometry and connectors](https://github.com/AvaLovelace1/brickwright)
 
-## Собрать новую модель
+## Build a new model
 
 ```sh
 ./lego build examples/penguin.json --set 11030 --render --out builds/my-penguin
@@ -58,25 +64,29 @@ uv sync --frozen --python 3.11
 ./lego check builds/my-lighthouse/model.ldr --set 10696
 ```
 
-**Послойная форма.** В JSON поле `palette` связывает символы с ID цветов. `layers` перечисляет слои снизу вверх. Одна буква занимает один шип в плане и один кирпич в высоту. Точка обозначает пустоту. Строки идут от передней стороны к задней. Решатель подбирает целые прямоугольные кирпичи из выбранных коробок, ищет раскладку с минимальным числом деталей и проверяет сцепление. Бюджет поиска задаёт `--solve-seconds` (по умолчанию 30). Решатель обнаруживает разрывы формы и обрабатывает однослойные фигуры до запуска оптимизации. При поиске связной раскладки каждый следующий проход добавляет новое условие на стык. Повтор тупиковой раскладки завершает поиск с диагностикой.
+**Layer grids.** In a JSON design, `palette` maps characters to color IDs and `layers` lists layers from bottom to top. Each letter occupies one stud in plan and one brick in height. A dot leaves the cell empty. Rows run from front to back. The solver uses rectangular bricks from the selected boxes, minimizes the part count and checks that the bricks connect. Set the search budget with `--solve-seconds` (default 30). The solver detects gaps and handles single-layer shapes before optimization. When searching for a connected layout, each pass adds a constraint at a joint. If the same dead end recurs, the solver stops and reports the cause.
 
-**Произвольная модель.** В локальном Python-файле функция `build(stock)` возвращает `bricklayer.LegoBuild`. Вызов `stock.place(model, 3020, 71, x, y, z_plates, turn=0)` ставит деталь по сетке. X и Y заданы в шипах, высота в пластинах, поворот в четвертях оборота. В `stock.rows()` доступны номера, цвета и количества, `stock.element("3001", 4)` даёт красный кирпич из выбранного склада. Для наклонных деталей и смещённых соединений доступны разъёмы `model.connect`. На сетке `model.add` принимает X и Y в шипах, Z в высотах кирпича. Одна пластина имеет высоту `1/3`. Полный справочник открывается командой `.venv/bin/python -m bricklayer`.
+**Python designs.** Define `build(stock)` in a local Python file and return a `bricklayer.LegoBuild`. Use `stock.place(model, 3020, 71, x, y, z_plates, turn=0)` for grid placement. X and Y are in studs, height is in plates and rotation is in quarter turns. `stock.rows()` lists part numbers, colors and quantities. `stock.element("3001", 4)` retrieves a red brick from the selected stock. Use `model.connect` for angled parts and offset connections. The lower-level `model.add` grid uses studs for X and Y and brick heights for Z. One plate is `1/3` of a brick high. Run `.venv/bin/python -m bricklayer` for the full reference.
 
-`check` принимает исходник, файл LDraw/MPD и папку проекта. В папке ищется один LDraw/MPD или вложенный `model/model.ldr`. Выбор наборов восстанавливается из `report.json` рядом с моделью. Явный `--set` полностью заменяет сохранённый выбор. По умолчанию используется штатный инвентарь. Сохранённый флаг запасных деталей применяется при восстановлении комплектации.
+### Check a build
 
-`--format summary` показывает результат, первые конфликты, дефициты и проблемные позиции. В `--format json` доступны все пары столкновений, компоненты, BOM и положения проблемных деталей. Нумерация начинается с единицы в порядке развёрнутого LDraw. Шаг относится к головной модели, координаты `origin_xyz` описывают начало локальной системы детали в мире BrickLayer (X/Y в шипах, Z в кирпичах). Для папки или интерактивного терминала по умолчанию выводится сводка, для отдельного файла в скрипте или пайпе — JSON.
+`check` accepts a source design, an LDraw/MPD file or a project directory. In a directory it looks for a single LDraw/MPD file or a nested `model/model.ldr`. It restores the set selection from `report.json` beside the model. An explicit `--set` replaces that selection. The standard inventory is the default. Restoring a saved build also restores its spare-parts setting.
 
-`--order` дополнительно требует, чтобы каждая развёрнутая деталь после первой сцеплялась хотя бы с одной предыдущей. Это удобно для последовательной установки. Для сборок из заранее подготовленных модулей используйте обычный `check`. Прочность и траектория установки требуют отдельной проверки.
+Use `--format summary` for the result, the first conflicts, shortages and affected placements. Use `--format json` for all collision pairs, connected components, the bill of materials and the positions of problem parts. Placement numbers start at one and follow the flattened LDraw order. Step numbers refer to the top-level model. The `origin_xyz` field gives the part's local origin in BrickLayer world coordinates, with X and Y in studs and Z in brick heights. The default is a summary for a directory or interactive terminal, and JSON for a single file in a script or pipeline.
 
-`build` сохраняет `model.ldr`, `bom.csv`, `steps.csv`, `report.json` и `donor-parts.csv`. В `steps.csv` перечислены номера, цвета и количество деталей для каждого шага. Идентификаторы в колонке `placements` совпадают с номерами объектов в сцене Blender. Таблица `donor-parts.csv` распределяет каждую пару «деталь + цвет» по выбранным наборам в порядке перечисления. Столбец набора учитывает все указанные экземпляры этой версии. Флаг `--render` дополнительно создаёт `preview.png` и `model.blend` с деталями, сгруппированными по шагам. Откройте сцену и двигайте шкалу времени для просмотра сборки.
+Add `--order` when building one piece at a time. After the first piece, each part in flattened order must attach to at least one earlier part. Use plain `check` for designs assembled from separate modules. Structural strength and clearance along the insertion path require separate checks.
 
-Без `--out` результат попадает в `builds/ИМЯ-хеш`. После проверки модели повторный экспорт сверяет контрольные суммы артефактов и использует готовый результат. Другая сборка автоматически получает другую папку. Если вы указали `--out` и отредактировали файлы вручную, выберите новый путь. Выходная папка публикуется после успешного завершения всех запрошенных операций.
+### Export the model
 
-Общий предел времени для `check` и `build` — 600 секунд, включая пользовательский Python и Blender. Его можно изменить через `--timeout`. При успешной проверке код выхода 0, при недостающих деталях или ошибках модели 2, при превышении общего времени 124. Ошибки чтения и вычисления сопровождаются сообщением в stderr.
+`build` writes `model.ldr`, `bom.csv`, `steps.csv`, `report.json` and `donor-parts.csv`. For each step, `steps.csv` lists part numbers, colors and quantities. The IDs in its `placements` column match the numbered objects in Blender. For each part and color, `donor-parts.csv` allocates quantities to the selected sets in the order you supplied them. A set column covers all selected boxes of that inventory version. Add `--render` to produce `preview.png` and `model.blend`. Open the scene and scrub the timeline to see each step.
 
-## Референсы Mecabricks
+Without `--out`, the default output path is `builds/NAME-hash`. A repeat export checks the artifact hashes after validating the model and reuses the verified files. A different build gets a different directory. If you set `--out` and then edit its files manually, choose a new output path for the next export. The builder makes the output directory available once all requested operations succeed.
 
-Индекс охватывает 21 608 пар исходного JSON и авторского превью в 44 шардах. Список деталей Mecabricks `data/mecabricks-parts.csv` после `./lego refs-sync` содержит 16 225 уникальных официальных `reference`, найденных в библиотеках этих моделей. Файл сохраняет внутренние ID и названия. Один `reference` может иметь несколько внутренних ID. [Датасет и карточка](https://huggingface.co/datasets/AlexWortega/mecabricks-json-render-pairs)
+The default timeout for `check` and `build` is 600 seconds, including user Python and Blender. Override it with `--timeout`. Exit code 0 indicates a successful check, 2 indicates a shortage or model error, and 124 indicates a timeout. Read and execution errors are printed to stderr.
+
+## Mecabricks references
+
+The reference index covers 21,608 pairs of source JSON and creator previews across 44 shards. After `./lego refs-sync`, `data/mecabricks-parts.csv` lists 16,225 unique official part references from those models' libraries. It retains Mecabricks' internal IDs and names. A single `reference` can have several internal IDs. [Dataset and dataset card](https://huggingface.co/datasets/AlexWortega/mecabricks-json-render-pairs)
 
 ```sh
 ./lego refs 'pine tree' --limit 5
@@ -84,22 +94,22 @@ uv sync --frozen --python 3.11
 ./lego reference 01w2r5gda8W --out data/pine-example
 ```
 
-`reference` извлекает исходный JSON и PNG, проверяет SHA-256 JSON и пишет источник и CSV экземпляров деталей по цветам. Внутренние ID Mecabricks, референсы Mecabricks и номера Rebrickable хранятся раздельно. Поиск по детали означает присутствие референса в официальной библиотеке сцены. Источником картинок для новых сборок служит локальный рендер их геометрии.
+`reference` extracts the source JSON and PNG, checks the JSON's SHA-256 hash and writes source information and a CSV of part instances by color. It keeps internal Mecabricks IDs, Mecabricks references and Rebrickable part numbers in separate fields. A part search matches entries in a scene's official parts library. Previews for new builds are rendered locally from their geometry.
 
-## Проверка установки и дополнительные данные
+## Test the installation and fetch optional data
 
-После установки прогоните тесты из корня репозитория. Для флага `--render` нужен Blender в PATH либо в стандартной папке приложений macOS.
+Run the tests from the repository root. For `--render`, Blender must be on `PATH` or in the standard macOS Applications directory.
 
 ```sh
 .venv/bin/python -m unittest discover -s tests -v
 ```
 
-`sync` создаёт SQLite и CSV из публичных выгрузок Rebrickable без ключа. `sync --refresh` загружает свежие таблицы. Для `refs-sync` нужен доступ к приватному датасету через сохранённую авторизацию Hugging Face или `HF_TOKEN`. Ревизия датасета закреплена в [модуле референсов](brickwork/references.py). Полный снимок занимает около 1,05 ГБ в кеше Hugging Face.
+`sync` creates the SQLite database and CSV files from Rebrickable's public downloads without an API key. Run `sync --refresh` to fetch current tables. The optional `refs-sync` command needs access to the private reference dataset through a saved Hugging Face login or `HF_TOKEN`. The dataset revision is pinned in the reference module. A full snapshot uses about 1.05 GB in the Hugging Face cache. [Reference module](brickwork/references.py)
 
-### Проверить Codex на сложных моделях
+### Benchmark Codex on larger models
 
-Команды **./lego bench prepare**, **./lego bench run --split pilot** и **./lego bench score --split pilot** готовят задания, запускают Codex через Azure и оценивают результат. Сборщик пользуется этим же каталогом через **./lego parts**, **./lego part** и **./lego inspect model.ldr --views views.png**. Подготовка контейнера и состав метрик описаны в [руководстве](tools/bench/README.md).
+Run `./lego bench prepare`, `./lego bench run --split pilot` and `./lego bench score --split pilot` to prepare tasks, run Codex through Azure and score the results. The builder uses the same catalog through `./lego parts`, `./lego part` and `./lego inspect model.ldr --views views.png`. The benchmark guide documents container setup and scoring metrics. [Benchmark guide](tools/bench/README.md)
 
-Для доработки с визуальной обратной связью используй `./lego bench tune --name my-pilot`. Один эксперимент хранит старую сборку, первый эскиз и финал в отдельной галерее. Выбор заданий и бюджета описан в [руководстве по пилоту](tools/bench/README.md#tune-the-scaffold-on-the-pilot).
+Use `./lego bench tune --name my-pilot` to iterate on builds with visual feedback. Each experiment saves the previous build, first draft and final version in its own gallery. The pilot guide explains task selection and budgets. [Pilot guide](tools/bench/README.md#tune-the-scaffold-on-the-pilot)
 
-Для Technic команда `./lego mechanism model.ldr --compact` показывает посадку шестерён и работу кривошипных узлов. Флаг `--sweep` проверяет пересечения зубьев цилиндрических и червячных пар за один период. Запуск `./lego bench technic --name my-technic` сравнивает результат с четырьмя скрытыми референсами и сохраняет галерею. [Примеры и условия калибровки](tools/bench/README.md#calibrate-technic-mechanisms)
+For Technic builds, `./lego mechanism model.ldr --compact` reports gear seating and crank operation. Add `--sweep` to check spur-gear and worm-gear teeth for interference over one period. Run `./lego bench technic --name my-technic` to compare the result with four hidden references and save a gallery. [Technic calibration examples](tools/bench/README.md#calibrate-technic-mechanisms)

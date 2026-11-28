@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mechanical Turing Machine · Mecabricks</title>
+<style>
+:root{color-scheme:light;--ink:#202e2c;--muted:#626e68;--line:#c3cbc0;--paper:#f7f8f2;--green:#175244;--orange:#cc5729}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.45 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1540px;margin:auto;padding:28px clamp(16px,3.5vw,62px) 24px}header{display:flex;justify-content:space-between;align-items:end;margin-bottom:20px;gap:16px}h1,h2,p{margin:0}h1{font-size:clamp(27px,3.15vw,49px);letter-spacing:-.055em;line-height:1.04;font-weight:660}.context{color:var(--muted);font-size:12px;letter-spacing:.06em;margin-bottom:9px}.count{color:var(--muted);font:12px/1.5 ui-monospace,monospace;white-space:nowrap}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 290px;border:1px solid var(--line);border-radius:14px;overflow:hidden;background:#fff}.view{position:relative;background:radial-gradient(ellipse at 48% 45%,#f4f5ec,#dfe5d8);min-height:430px;height:min(64vh,680px)}canvas{width:100%;height:100%;display:block;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}.viewbar,.camera{position:absolute;left:15px;right:15px;display:flex;align-items:center;justify-content:space-between;gap:10px;pointer-events:none}.viewbar{top:14px}.viewbar div{display:flex;gap:5px}.camera{bottom:13px;color:#55635b;font-size:12px}.status{display:inline-flex;align-items:center;gap:7px;font:600 12px ui-monospace,monospace;border-radius:20px;padding:7px 12px;background:var(--paper);border:1px solid #c4cec0;box-shadow:0 1px 3px #203a3211}.status:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--green)}.status.halt:before{background:var(--orange)}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}.camera button,.viewbar button{pointer-events:auto;background:#f7f8f3ed;border:1px solid #bac5b8;border-radius:7px;padding:6px 10px;font-size:12px}.camera span{background:#f2f4edd9;padding:3px 7px;border-radius:4px}.sidebar{border-left:1px solid var(--line);padding:22px 21px;display:flex;flex-direction:column;gap:22px;background:#fbfcf7}h2{font-weight:660;font-size:17px;letter-spacing:-.035em}.readout{font:550 23px/1.15 ui-monospace,monospace;color:var(--green);margin-top:9px}.sub,.tapehint{font-size:13px;color:var(--muted);margin-top:6px}.variant select{width:100%;margin-top:8px;max-width:100%;font:inherit;background:white;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:7px}.rules{display:grid;grid-template-columns:auto 1fr;gap:7px 11px;font-size:13px;align-items:center;margin:10px 0 0}.bitmark{font:600 14px ui-monospace,monospace;border:1px solid #cad1c7;background:#f0f3e9;border-radius:5px;padding:3px 6px}.actionbar{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto}.actionbar button{border:1px solid #bdc7bc;border-radius:7px;padding:9px 12px;background:#fff;font-weight:600;font-size:13px}.actionbar #step{color:#fff;background:var(--green);border-color:var(--green)}.actionbar button:disabled,.cell:disabled{cursor:default}.actionbar button:disabled{opacity:.42}.tape{padding:18px 21px 19px;grid-column:1/-1;border-top:1px solid var(--line);background:#fff}.tapehead{display:flex;align-items:center;justify-content:space-between;gap:15px}.tapehint{margin:0}.bits{display:flex;gap:5px;margin-top:12px}.cell{position:relative;display:flex;align-items:center;justify-content:center;min-width:0;border:1px solid #c5cfc4;background:#eef2e9;border-radius:6px;height:44px;width:60px;font:600 21px ui-monospace,monospace}.cell small{position:absolute;top:2px;left:5px;font:9px ui-monospace,monospace;color:#68756c}.cell.active{border:2px solid var(--orange);background:#fff2e9;color:#933c1a}.cell:enabled:hover,.actionbar button:enabled:hover,.viewbar button:hover{filter:brightness(.96)}button:focus-visible{outline:3px solid #de8a4b;outline-offset:2px}.footnote{font-size:12px;color:var(--muted);margin-top:10px}.error{position:absolute;top:46%;left:10%;right:10%;text-align:center;color:#a63921}.error:empty{display:none}
+@media(max-width:850px){.workspace{grid-template-columns:minmax(0,1fr) 235px}.sidebar{padding:17px 14px;gap:15px}.actionbar button{padding:8px}.view{min-height:370px}}
+@media(max-width:640px){main{padding:16px 10px}header{display:block;margin-bottom:14px}.count{margin-top:7px}.workspace{display:flex;flex-direction:column}.view{min-height:255px;height:44vh;max-height:440px}.tape{order:1;padding:13px 12px}.sidebar{order:2;border-left:0;border-top:1px solid var(--line);padding:15px;display:grid;grid-template-columns:1fr 1fr;align-items:start}.actionbar{grid-column:1/-1}.tapehead{display:block}.bits{gap:3px}.cell{flex:1;height:41px}.camera span{display:none}.viewbar,.camera{left:10px;right:10px}.context{margin-bottom:5px}}
+</style>
+</head>
+<body><main>
+<header><div><div class="context">MECABRICKS / TECHNIC</div><h1>Mechanical Turing Machine</h1></div><div class="count" id="count"></div></header>
+<div class="workspace">
+<section class="view" aria-label="3D assembly"><canvas id="canvas" aria-label="Interactive 3D LEGO model"></canvas>
+<div class="viewbar"><span id="status" class="status" role="status"></span><div><button id="focus" title="Zoom in on the head and tape slider">Head close-up</button><button id="home" title="Restore the initial camera view">Full view</button></div></div>
+<div class="camera"><span>Drag to rotate · Scroll to zoom</span><button id="overhead">Top view</button></div><div class="error" id="error" role="alert"></div></section>
+<aside class="sidebar">
+<section><h2>Read/write head</h2><p class="readout" id="head"></p><p class="sub" id="summary"></p></section>
+<section class="variant"><h2><label for="variant">Cartridge</label></h2><select id="variant"></select><div class="rules" id="rules"></div><p class="sub">The red stop reads the bit. The yellow wedge moves the slider to write a new value.</p></section>
+<div class="actionbar"><button id="step">Step</button><button id="play">Run</button><button id="reset">Reset</button></div>
+</aside>
+<section class="tape"><div class="tapehead"><h2>Tape</h2><p class="tapehint" id="tapetip"></p></div><div class="bits" id="bits"></div></section>
+</div><p class="footnote">Slider motion follows the contact path measured in the LDraw model. The rack’s tooth pitch determines the crank angle.</p>
+<details class="footnote"><summary>Part geometry credits</summary><pre style="white-space:pre-wrap">__PART_CREDITS__</pre></details>
+</main>
+<script id="model-data" type="application/json">__SCENE_DATA__</script>
+<script>
+"use strict";
+const library=JSON.parse(document.getElementById("model-data").textContent);
+const el=id=>document.getElementById(id), canvas=el("canvas");
+const count=library.variants[0].initial.length, rank=i=>(i-initialHead)*dir;
+let D,dir,stop,pass,initialHead,input,tape,head,state,steps,travel,playing=false,animation=null,requested=false;
+let yaw=-.48,tilt=.50,zoom=1,focus=false;
+const viewHome=()=>{yaw=-.48;tilt=.50;zoom=1;focus=false;repaint()};
+for(const [i,v] of library.variants.entries()){
+ const option=document.createElement("option");option.value=i;
+ option.textContent=(v.contact.stop_symbol===0?"Erase":"Mark")+" · "+(v.direction==="R"?"right":"left");el("variant").append(option);
+}
+function selectVariant(index){
+ D=library.variants[index];dir=D.direction==="R"?1:-1;
+ stop=D.contact.stop_symbol;pass=1-stop;initialHead=D.start;input=D.initial.split("").map(Number);
+ el("count").textContent="LDraw · "+D.parts.length+" parts";
+ el("rules").replaceChildren();
+ for(const bit of [0,1]){
+  const badge=document.createElement("span"),label=document.createElement("span");
+  badge.className="bitmark";badge.textContent=bit;
+  label.textContent=bit===stop?"Halt":"Write "+stop+", move "+(dir===1?"right":"left");
+  el("rules").append(badge,label);
+ }
+ instances=D.parts.map(([id,c,g,p,r])=>({id,c:colorRGB(c),g,p,r}));bounds=[];
+ for(const [id,,group,p,r] of D.parts){
+  const [a,b]=library.meshes[id].bounds;
+  for(const x of [a[0],b[0]])for(const y of [a[1],b[1]])for(const z of [a[2],b[2]])bounds.push([group,plus(p,mul(r,[x,y,z]))]);
+ }
+ reset();
+}
+el("variant").onchange=e=>selectVariant(Number(e.target.value));
+const cells=Array.from({length:count},(_,i)=>{
+ const button=document.createElement("button");button.className="cell";
+ const n=document.createElement("small"),b=document.createElement("span");n.textContent=i;button.append(n,b);
+ button.onclick=()=>{if(state==="READY"&&!animation){input[i]=1-input[i];reset()}};
+ el("bits").append(button);return {button,b};
+});
+function update(){
+ const ended=state==="HALT"||state==="END";
+ el("status").textContent=({READY:"Ready",RUN:animation?.pausedAt?"Paused":!animation&&!playing?"Ready for next step":"Running",HALT:"Halted",END:"End of tape"})[state];
+ el("status").className="status"+(ended?" halt":"");
+ el("head").textContent=head>=0&&head<count?"Cell "+head:"Past the end";
+ const completed=steps+" transition"+(steps===1?"":"s")+" completed.";
+ el("summary").textContent=state==="READY"?"At the starting position.":state==="HALT"?"The read stop engaged on "+stop+". "+completed:state==="END"?"The end stop holds the carriage beyond the last cell.":completed;
+ el("tapetip").textContent=state==="READY"?"Click a bit to set the input.":"Reset restores your input.";
+ el("step").disabled=ended||!!(animation&&!animation.pausedAt)||playing;
+ el("play").disabled=ended;el("play").textContent=playing?"Pause":"Run";
+ cells.forEach(({button,b},i)=>{b.textContent=tape[i];button.disabled=state!=="READY"||!!animation;button.classList.toggle("active",i===head);button.setAttribute("aria-label","Cell "+i+", bit "+tape[i]);});
+}
+function reset(){playing=false;animation=null;tape=input.slice();head=initialHead;state="READY";steps=travel=0;update();repaint()}
+function cycle(){
+ if(animation||state==="HALT"||state==="END")return;
+ const cell=head,blocked=tape[cell]===stop,boundary=cell+dir<0||cell+dir>=count;
+ let target=(rank(cell)+1)*D.pitch;
+ if(blocked)target=rank(cell)*D.pitch+Math.max(0,D.contact.reader_blocks_at_ldu-D.contact.sampled_linear_interval_ldu);
+ else if(boundary)target=D.contact.end_stop.blocks_at_ldu-D.contact.end_stop.sample_interval_ldu;
+ animation={start:performance.now(),from:travel,to:target,cell,blocked,boundary,duration:Math.max(220,Math.abs(target-travel)/D.pitch*900)};
+ state="RUN";update();repaint();
+}
+function finished(a){
+ animation=null;steps++;
+ if(a.blocked){state="HALT";playing=false}
+ else{tape[a.cell]=stop;head+=dir;if(a.boundary){state="END";playing=false}}
+ update();if(playing)cycle();
+}
+function resumeOrStep(){
+ if(animation&&animation.pausedAt){animation.start+=performance.now()-animation.pausedAt;animation.pausedAt=null;repaint()}
+ else cycle();
+}
+el("reset").onclick=reset;el("step").onclick=()=>{resumeOrStep();update()};
+el("play").onclick=()=>{
+ playing=!playing;
+ if(playing)resumeOrStep();
+ else if(animation)animation.pausedAt=performance.now();
+ update();
+};
+function transverse(distance){
+ const path=D.path;if(distance<=path[0][0])return path[0][1];
+ let lo=0,hi=path.length-1;if(distance>=path[hi][0])return path[hi][1];
+ while(hi-lo>1){const mid=(lo+hi)>>1;if(path[mid][0]<=distance)lo=mid;else hi=mid}
+ return path[lo][1]+(path[hi][1]-path[lo][1])*(distance-path[lo][0])/(path[hi][0]-path[lo][0]);
+}
+const gl=canvas.getContext("webgl2",{alpha:true,antialias:true,preserveDrawingBuffer:true});
+const vertex=`#version 300 es
+in vec3 point;
+uniform mat3 rotation, camera;
+uniform vec3 offset, origin;
+uniform vec3 scale;
+out vec3 world;
+void main(){world=rotation*(point/32.)+offset;gl_Position=vec4((camera*(world-origin))*scale,1.0);}`;
+const fragment=`#version 300 es
+precision highp float;
+in vec3 world;
+uniform vec3 color,eye;
+out vec4 outColor;
+void main(){vec3 n=normalize(cross(dFdx(world),dFdy(world)));if(dot(n,eye)<0.)n=-n;
+vec3 light=normalize(vec3(-.42,-.88,.40));float diffuse=max(dot(n,light),0.);float sky=.5-.5*n.y;
+float shine=pow(max(dot(n,normalize(light+eye)),0.),22.);
+outColor=vec4(color*(.57+.35*diffuse+.10*sky)+vec3(.055*shine),1.);}`;
+let program, buffers={}, uniforms={}, bounds=[];
+function decode(str,Type){const raw=atob(str);const b=Uint8Array.from(raw,c=>c.charCodeAt(0));return new Type(b.buffer)}
+function transpose(m){return [m[0],m[3],m[6],m[1],m[4],m[7],m[2],m[5],m[8]]}
+function mul(m,p){return [0,1,2].map(i=>m[3*i]*p[0]+m[3*i+1]*p[1]+m[3*i+2]*p[2])}
+function plus(p,q){return p.map((v,i)=>v+q[i])}
+function setup(){
+ if(!gl)throw Error("Enable WebGL 2 in your browser to view the model.");
+ program=gl.createProgram();
+ for(const [type,src] of [[gl.VERTEX_SHADER,vertex],[gl.FRAGMENT_SHADER,fragment]]){
+  const shader=gl.createShader(type);gl.shaderSource(shader,src);gl.compileShader(shader);
+  if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(shader));gl.attachShader(program,shader);
+ }
+ gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+ gl.useProgram(program);gl.enable(gl.DEPTH_TEST);
+ for(const key of ["rotation","camera","offset","origin","scale","color","eye"])uniforms[key]=gl.getUniformLocation(program,key);
+ const pos=gl.getAttribLocation(program,"point");
+ for(const [id,m] of Object.entries(library.meshes)){
+  const va=gl.createVertexArray();gl.bindVertexArray(va);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,decode(m.v,Int16Array),gl.STATIC_DRAW);
+  gl.vertexAttribPointer(pos,3,gl.SHORT,false,0,0);gl.enableVertexAttribArray(pos);
+  const indices=decode(m.f,Uint16Array);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,indices,gl.STATIC_DRAW);buffers[id]={va,n:indices.length};
+ }
+}
+const colorRGB=c=>[0,2,4].map(i=>parseInt(c.slice(i,i+2),16)/255);
+let instances=[];
+function draw(){
+ if(!program)return;
+ const px=Math.min(2,devicePixelRatio),w=Math.max(1,Math.round(canvas.clientWidth*px)),h=Math.max(1,Math.round(canvas.clientHeight*px));
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h)}
+ const cy=Math.cos(yaw),sy=Math.sin(yaw),ct=Math.cos(tilt),st=Math.sin(tilt);
+ const eye=[sy*ct,-st,cy*ct],cam=[cy,0,-sy,-sy*st,-ct,-cy*st,...eye];
+ const dx=-dir*travel;
+ let lo=[Infinity,Infinity,Infinity],hi=[-Infinity,-Infinity,-Infinity];
+ for(const [group,p] of bounds){
+  const moving=group!=="FRAME"&&group!=="DRIVE";
+  const q=mul(cam,[p[0]+(moving?dx:0),p[1],p[2]]);
+  for(let k=0;k<3;k++){lo[k]=Math.min(lo[k],q[k]);hi[k]=Math.max(hi[k],q[k])}
+ }
+ const mid=lo.map((x,k)=>(x+hi[k])/2);
+ const origin=focus?D.fixtures.HEAD.map((x,k)=>(x+D.fixtures.WRITE[k])/2):mul(transpose(cam),mid);
+ const s=(focus?Math.min(w/350,h/250):Math.min(w/(hi[0]-lo[0]+12),h/(hi[1]-lo[1]+12))*.88)*zoom;
+ gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniformMatrix3fv(uniforms.camera,false,transpose(cam));gl.uniform3fv(uniforms.eye,eye);gl.uniform3fv(uniforms.origin,origin);
+ gl.uniform3fv(uniforms.scale,[2*s/w,2*s/h,-1/(hi[2]-lo[2]+120)]);
+ const angle=-dx*(2*Math.PI/64),c=Math.cos(angle),a=Math.sin(angle);
+ for(const i of instances){
+  let p=i.p,r=i.r;
+  if(i.g==="DRIVE"){
+   const ex=p[0]-D.drive[0],ey=p[1]-D.drive[1];
+   p=[D.drive[0]+c*ex-a*ey,D.drive[1]+a*ex+c*ey,p[2]];
+   r=[c*r[0]-a*r[3],c*r[1]-a*r[4],c*r[2]-a*r[5],a*r[0]+c*r[3],a*r[1]+c*r[4],a*r[2]+c*r[5],r[6],r[7],r[8]];
+  }else if(i.g!=="FRAME"){
+   let dz=0;
+   if(i.g!=="TAPE"){
+    const n=Number(i.g),bit=input[n],start=D.contact.initial_z_ldu,end=D.contact.target_z_ldu;
+    dz=(bit===pass?start:end)-D.cells[n][2];
+    if(bit===pass&&rank(n)>=0)dz+=transverse(travel-rank(n)*D.pitch);
+   }
+   p=[p[0]+dx,p[1],p[2]+dz];
+  }
+  gl.bindVertexArray(buffers[i.id].va);gl.uniformMatrix3fv(uniforms.rotation,false,transpose(r));gl.uniform3fv(uniforms.offset,p);
+  gl.uniform3fv(uniforms.color,i.c);gl.drawElements(gl.TRIANGLES,buffers[i.id].n,gl.UNSIGNED_SHORT,0);
+ }
+}
+function tick(now){
+ requested=false;
+ if(animation&&!animation.pausedAt){
+  const cur=animation,u=Math.min(1,(now-cur.start)/cur.duration);
+  travel=cur.from+(cur.to-cur.from)*Math.max(0,u);
+  if(u===1)finished(cur);
+ }
+ draw();if(animation&&!animation.pausedAt)repaint();
+}
+function repaint(){if(!requested){requested=true;requestAnimationFrame(tick)}}
+let drag=null;canvas.onpointerdown=e=>{drag=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId)};
+canvas.onpointermove=e=>{if(drag){yaw-=(e.clientX-drag[0])*.008;tilt=Math.max(.04,Math.min(1.56,tilt+(e.clientY-drag[1])*.007));drag=[e.clientX,e.clientY];repaint()}};
+canvas.onlostpointercapture=()=>drag=null;
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.max(.5,Math.min(4,zoom*Math.exp(-e.deltaY*.0015)));repaint()};
+el("home").onclick=viewHome;el("focus").onclick=()=>{focus=true;yaw=-.4;tilt=.96;zoom=1;repaint()};el("overhead").onclick=()=>{yaw=0;tilt=1.56;zoom=1;focus=false;repaint()};
+try{setup()}catch(e){program=null;el("error").textContent=e.message;console.error(e)}
+new ResizeObserver(repaint).observe(canvas);selectVariant(0);
+</script></body></html>

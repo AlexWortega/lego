@@ -1,0 +1,70 @@
+[
+  {
+    "file": "model.ldr",
+    "samples": 801,
+    "distance_step_ldu": 1,
+    "rack_travel_ldu": 800,
+    "rack_parts": 15,
+    "coupled_interference_samples": 0,
+    "first_coupled_interference_ldu": [],
+    "lost_engagement_samples": 0,
+    "first_lost_engagement_ldu": [],
+    "locked_rack_block_angle_range_deg": [
+      6,
+      8
+    ],
+    "locked_rack_angle_step_deg": 2,
+    "passed": true
+  },
+  {
+    "file": "erase-L.ldr",
+    "samples": 801,
+    "distance_step_ldu": 1,
+    "rack_travel_ldu": 800,
+    "rack_parts": 15,
+    "coupled_interference_samples": 0,
+    "first_coupled_interference_ldu": [],
+    "lost_engagement_samples": 0,
+    "first_lost_engagement_ldu": [],
+    "locked_rack_block_angle_range_deg": [
+      6,
+      8
+    ],
+    "locked_rack_angle_step_deg": 2,
+    "passed": true
+  },
+  {
+    "file": "mark-L.ldr",
+    "samples": 801,
+    "distance_step_ldu": 1,
+    "rack_travel_ldu": 800,
+    "rack_parts": 15,
+    "coupled_interference_samples": 0,
+    "first_coupled_interference_ldu": [],
+    "lost_engagement_samples": 0,
+    "first_lost_engagement_ldu": [],
+    "locked_rack_block_angle_range_deg": [
+      6,
+      8
+    ],
+    "locked_rack_angle_step_deg": 2,
+    "passed": true
+  },
+  {
+    "file": "mark-R.ldr",
+    "samples": 801,
+    "distance_step_ldu": 1,
+    "rack_travel_ldu": 800,
+    "rack_parts": 15,
+    "coupled_interference_samples": 0,
+    "first_coupled_interference_ldu": [],
+    "lost_engagement_samples": 0,
+    "first_lost_engagement_ldu": [],
+    "locked_rack_block_angle_range_deg": [
+      6,
+      8
+    ],
+    "locked_rack_angle_step_deg": 2,
+    "passed": true
+  }
+]
