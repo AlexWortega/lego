@@ -1,0 +1,5794 @@
+{
+  "schema": 1,
+  "indexBase": 1,
+  "ldrawSha256": "e52bbb9f439cc182f559a33668f2c89880a3feebe68c1f1f40fac7838002a299",
+  "preset": "parity",
+  "steps": [
+    "Turned feet and timber apron",
+    "Slotted tabletop",
+    "Crank, meshed reduction gears and the common camshaft",
+    "Nine-row removable program board and its pins",
+    "Seven independent hammer levers on a shared pivot",
+    "Hammer return bail and four-bar input",
+    "Linked tape blocks, slide rails and captive ternary pegs",
+    "Opposed reader fingers, transverse rocker and writer guides",
+    "Shifter crank, connecting rod and lifting catch",
+    "Address elevator and state/symbol stops",
+    "Sliding state memory and nine stepped address stops",
+    "Elevator, contact shoe and keyed lift crank"
+  ],
+  "parts": {
+    "1": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "2": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "3": {
+      "part": "3942c",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "4": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "5": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "6": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "7": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "8": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "9": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "10": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "11": {
+      "part": "3942c",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "12": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "13": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "14": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "15": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "16": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "17": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "18": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "19": {
+      "part": "3942c",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "20": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "21": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "22": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "23": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "24": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "25": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "26": {
+      "part": "3942c",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "27": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "28": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "29": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "30": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "31": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "32": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "33": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "34": {
+      "part": "3942c",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "35": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "36": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "37": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "38": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "39": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "40": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "41": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "42": {
+      "part": "3942c",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "43": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "44": {
+      "part": "4032a",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "45": {
+      "part": "3941",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "46": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "47": {
+      "part": "3022",
+      "role": "table.leg",
+      "group": "Turned feet and timber apron"
+    },
+    "48": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "49": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "50": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "51": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "52": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "53": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "54": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "55": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "56": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "57": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "58": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "59": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "60": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "61": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "62": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "63": {
+      "part": "3008",
+      "role": "table.apron",
+      "group": "Turned feet and timber apron"
+    },
+    "64": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "65": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "66": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "67": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "68": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "69": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "70": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "71": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "72": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "73": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "74": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "75": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "76": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "77": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "78": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "79": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "80": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "81": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "82": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "83": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "84": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "85": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "86": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "87": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "88": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "89": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "90": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "91": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "92": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "93": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "94": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "95": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "96": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "97": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "98": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "99": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "100": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "101": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "102": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "103": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "104": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "105": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "106": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "107": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "108": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "109": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "110": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "111": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "112": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "113": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "114": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "115": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "116": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "117": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "118": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "119": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "120": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "121": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "122": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "123": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "124": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "125": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "126": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "127": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "128": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "129": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "130": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "131": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "132": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "133": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "134": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "135": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "136": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "137": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "138": {
+      "part": "3031",
+      "role": "table.deck",
+      "group": "Slotted tabletop"
+    },
+    "139": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "140": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "141": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "142": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "143": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "144": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "145": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "146": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "147": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "148": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "149": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "150": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "151": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "152": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "153": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "154": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "155": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "156": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "157": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "158": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "159": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "160": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "161": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "162": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "163": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "164": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "165": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "166": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "167": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "168": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "169": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "170": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "171": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "172": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "173": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "174": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "175": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "176": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "177": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "178": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "179": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "180": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "181": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "182": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "183": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "184": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "185": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "186": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "187": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "188": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "189": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "190": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "191": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "192": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "193": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "194": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "195": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "196": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "197": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "198": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "199": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "200": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "201": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "202": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "203": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "204": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "205": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "206": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "207": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "208": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "209": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "210": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "211": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "212": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "213": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "214": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "215": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "216": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "217": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "218": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "219": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "220": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "221": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "222": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "223": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "224": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "225": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "226": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "227": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "228": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "229": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "230": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "231": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "232": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "233": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "234": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "235": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "236": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "237": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "238": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "239": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "240": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "241": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "242": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "243": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "244": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "245": {
+      "part": "3023",
+      "role": "table.tie",
+      "group": "Slotted tabletop"
+    },
+    "246": {
+      "part": "60479",
+      "role": "table.slot_lip",
+      "group": "Slotted tabletop"
+    },
+    "247": {
+      "part": "60479",
+      "role": "table.slot_lip",
+      "group": "Slotted tabletop"
+    },
+    "248": {
+      "part": "34103",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "249": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "250": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "251": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "252": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "253": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "254": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "255": {
+      "part": "3700",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "256": {
+      "part": "34103",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "257": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "258": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "259": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "260": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "261": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "262": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "263": {
+      "part": "3700",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "264": {
+      "part": "34103",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "265": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "266": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "267": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "268": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "269": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "270": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "271": {
+      "part": "3700",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "272": {
+      "part": "34103",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "273": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "274": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "275": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "276": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "277": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "278": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "279": {
+      "part": "3700",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "280": {
+      "part": "34103",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "281": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "282": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "283": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "284": {
+      "part": "3004",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "285": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "286": {
+      "part": "3023",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "287": {
+      "part": "3700",
+      "role": "drive.main_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "288": {
+      "part": "34103",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "289": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "290": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "291": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "292": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "293": {
+      "part": "3023",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "294": {
+      "part": "3023",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "295": {
+      "part": "3700",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "296": {
+      "part": "34103",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "297": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "298": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "299": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "300": {
+      "part": "3004",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "301": {
+      "part": "3023",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "302": {
+      "part": "3023",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "303": {
+      "part": "3700",
+      "role": "drive.crank_journal",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "304": {
+      "part": "60485",
+      "role": "drive.main_axle",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "305": {
+      "part": "3706",
+      "role": "drive.main_axle",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "306": {
+      "part": "3708",
+      "role": "drive.main_axle",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "307": {
+      "part": "50451",
+      "role": "drive.main_axle",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "308": {
+      "part": "3706",
+      "role": "drive.main_axle",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "309": {
+      "part": "3737",
+      "role": "drive.main_axle",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "310": {
+      "part": "6538b",
+      "role": "drive.axle_coupling",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "311": {
+      "part": "6538b",
+      "role": "drive.axle_coupling",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "312": {
+      "part": "6538b",
+      "role": "drive.axle_coupling",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "313": {
+      "part": "6538b",
+      "role": "drive.axle_coupling",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "314": {
+      "part": "3737",
+      "role": "drive.hand_axle",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "315": {
+      "part": "3649",
+      "role": "drive.cycle_gear",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "316": {
+      "part": "3648b",
+      "role": "drive.crank_gear",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "317": {
+      "part": "3713",
+      "role": "drive.retaining_bush",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "318": {
+      "part": "6632",
+      "role": "drive.crank_arm",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "319": {
+      "part": "3749",
+      "role": "drive.grip_pin",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "320": {
+      "part": "62462",
+      "role": "drive.grip",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "321": {
+      "part": "32123b",
+      "role": "drive.retaining_bush",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "322": {
+      "part": "6575",
+      "role": "drive.cam.reader",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "323": {
+      "part": "6575",
+      "role": "drive.cam.writer.front",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "324": {
+      "part": "6575",
+      "role": "drive.cam.writer.rear",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "325": {
+      "part": "6575",
+      "role": "drive.cam.mover.forward",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "326": {
+      "part": "6575",
+      "role": "drive.cam.mover.reverse",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "327": {
+      "part": "6575",
+      "role": "drive.cam.reset",
+      "group": "Crank, meshed reduction gears and the common camshaft"
+    },
+    "328": {
+      "part": "3702",
+      "role": "board.row.A1",
+      "group": "board.moving"
+    },
+    "329": {
+      "part": "3673",
+      "role": "board.pin.A1.B",
+      "group": "board.moving"
+    },
+    "330": {
+      "part": "3702",
+      "role": "board.row.A0",
+      "group": "board.moving"
+    },
+    "331": {
+      "part": "3673",
+      "role": "board.pin.A0.A",
+      "group": "board.moving"
+    },
+    "332": {
+      "part": "3702",
+      "role": "board.row.Ab",
+      "group": "board.moving"
+    },
+    "333": {
+      "part": "3673",
+      "role": "board.pin.Ab.0",
+      "group": "board.moving"
+    },
+    "334": {
+      "part": "3673",
+      "role": "board.pin.Ab.reverse",
+      "group": "board.moving"
+    },
+    "335": {
+      "part": "3673",
+      "role": "board.pin.Ab.C",
+      "group": "board.moving"
+    },
+    "336": {
+      "part": "3702",
+      "role": "board.row.B1",
+      "group": "board.moving"
+    },
+    "337": {
+      "part": "3673",
+      "role": "board.pin.B1.A",
+      "group": "board.moving"
+    },
+    "338": {
+      "part": "3702",
+      "role": "board.row.B0",
+      "group": "board.moving"
+    },
+    "339": {
+      "part": "3673",
+      "role": "board.pin.B0.B",
+      "group": "board.moving"
+    },
+    "340": {
+      "part": "3702",
+      "role": "board.row.Bb",
+      "group": "board.moving"
+    },
+    "341": {
+      "part": "3673",
+      "role": "board.pin.Bb.1",
+      "group": "board.moving"
+    },
+    "342": {
+      "part": "3673",
+      "role": "board.pin.Bb.reverse",
+      "group": "board.moving"
+    },
+    "343": {
+      "part": "3673",
+      "role": "board.pin.Bb.C",
+      "group": "board.moving"
+    },
+    "344": {
+      "part": "3702",
+      "role": "board.row.C1",
+      "group": "board.moving"
+    },
+    "345": {
+      "part": "3673",
+      "role": "board.pin.C1.reverse",
+      "group": "board.moving"
+    },
+    "346": {
+      "part": "3673",
+      "role": "board.pin.C1.C",
+      "group": "board.moving"
+    },
+    "347": {
+      "part": "3702",
+      "role": "board.row.C0",
+      "group": "board.moving"
+    },
+    "348": {
+      "part": "3673",
+      "role": "board.pin.C0.reverse",
+      "group": "board.moving"
+    },
+    "349": {
+      "part": "3673",
+      "role": "board.pin.C0.C",
+      "group": "board.moving"
+    },
+    "350": {
+      "part": "3702",
+      "role": "board.row.Cb",
+      "group": "board.moving"
+    },
+    "351": {
+      "part": "3673",
+      "role": "board.pin.Cb.A",
+      "group": "board.moving"
+    },
+    "352": {
+      "part": "4162",
+      "role": "board.cap",
+      "group": "board.moving"
+    },
+    "353": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "354": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "355": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "356": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "357": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "358": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "359": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "360": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "361": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "362": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "363": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "364": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "365": {
+      "part": "3023",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "366": {
+      "part": "3700",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "367": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "368": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "369": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "370": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "371": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "372": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "373": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "374": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "375": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "376": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "377": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "378": {
+      "part": "3004",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "379": {
+      "part": "3023",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "380": {
+      "part": "3700",
+      "role": "hammers.journal",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "381": {
+      "part": "32063",
+      "role": "hammers.lever.1",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "382": {
+      "part": "32123b",
+      "role": "hammers.spacer",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "383": {
+      "part": "32063",
+      "role": "hammers.lever.0",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "384": {
+      "part": "32123b",
+      "role": "hammers.spacer",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "385": {
+      "part": "32063",
+      "role": "hammers.lever.b",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "386": {
+      "part": "32123b",
+      "role": "hammers.spacer",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "387": {
+      "part": "32063",
+      "role": "hammers.lever.reverse",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "388": {
+      "part": "32123b",
+      "role": "hammers.spacer",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "389": {
+      "part": "32063",
+      "role": "hammers.lever.A",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "390": {
+      "part": "32123b",
+      "role": "hammers.spacer",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "391": {
+      "part": "32063",
+      "role": "hammers.lever.B",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "392": {
+      "part": "32123b",
+      "role": "hammers.spacer",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "393": {
+      "part": "32063",
+      "role": "hammers.lever.C",
+      "group": "Seven independent hammer levers on a shared pivot"
+    },
+    "394": {
+      "part": "4185",
+      "role": "hammers.drive_crank_cheek",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "395": {
+      "part": "4185",
+      "role": "hammers.drive_eccentric",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "396": {
+      "part": "32556",
+      "role": "hammers.crank_pin",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "397": {
+      "part": "32525",
+      "role": "hammers.connecting_rod",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "398": {
+      "part": "3673",
+      "role": "hammers.bail_pin",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "399": {
+      "part": "32525",
+      "role": "hammers.bail_arm",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "400": {
+      "part": "60483",
+      "role": "hammers.bail_hub",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "401": {
+      "part": "3673",
+      "role": "hammers.bail_hub_pin",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "402": {
+      "part": "50451",
+      "role": "hammers.pivot",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "403": {
+      "part": "32140",
+      "role": "hammers.return_arm",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "404": {
+      "part": "60483",
+      "role": "hammers.return_hub",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "405": {
+      "part": "3673",
+      "role": "hammers.return_hub_pin",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "406": {
+      "part": "32140",
+      "role": "hammers.return_arm",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "407": {
+      "part": "60483",
+      "role": "hammers.return_hub",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "408": {
+      "part": "3673",
+      "role": "hammers.return_hub_pin",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "409": {
+      "part": "3737",
+      "role": "hammers.return_bar",
+      "group": "Hammer return bail and four-bar input"
+    },
+    "410": {
+      "part": "60470b",
+      "role": "tape.cell.0.hinge_clip",
+      "group": "tape.cell.0"
+    },
+    "411": {
+      "part": "48336",
+      "role": "tape.cell.0.hinge_bar",
+      "group": "tape.cell.0"
+    },
+    "412": {
+      "part": "3022",
+      "role": "tape.cell.0.bridge",
+      "group": "tape.cell.0"
+    },
+    "413": {
+      "part": "3700",
+      "role": "tape.cell.0.bearing",
+      "group": "tape.cell.0"
+    },
+    "414": {
+      "part": "3700",
+      "role": "tape.cell.0.bearing",
+      "group": "tape.cell.0"
+    },
+    "415": {
+      "part": "3068b",
+      "role": "tape.cell.0.tile",
+      "group": "tape.cell.0"
+    },
+    "416": {
+      "part": "3706",
+      "role": "tape.cell.0.peg",
+      "group": "tape.cell.0"
+    },
+    "417": {
+      "part": "3713",
+      "role": "tape.cell.0.tip",
+      "group": "tape.cell.0"
+    },
+    "418": {
+      "part": "3713",
+      "role": "tape.cell.0.tip",
+      "group": "tape.cell.0"
+    },
+    "419": {
+      "part": "60470b",
+      "role": "tape.cell.1.hinge_clip",
+      "group": "tape.cell.1"
+    },
+    "420": {
+      "part": "48336",
+      "role": "tape.cell.1.hinge_bar",
+      "group": "tape.cell.1"
+    },
+    "421": {
+      "part": "3022",
+      "role": "tape.cell.1.bridge",
+      "group": "tape.cell.1"
+    },
+    "422": {
+      "part": "3700",
+      "role": "tape.cell.1.bearing",
+      "group": "tape.cell.1"
+    },
+    "423": {
+      "part": "3700",
+      "role": "tape.cell.1.bearing",
+      "group": "tape.cell.1"
+    },
+    "424": {
+      "part": "3068b",
+      "role": "tape.cell.1.tile",
+      "group": "tape.cell.1"
+    },
+    "425": {
+      "part": "3706",
+      "role": "tape.cell.1.peg",
+      "group": "tape.cell.1"
+    },
+    "426": {
+      "part": "3713",
+      "role": "tape.cell.1.tip",
+      "group": "tape.cell.1"
+    },
+    "427": {
+      "part": "3713",
+      "role": "tape.cell.1.tip",
+      "group": "tape.cell.1"
+    },
+    "428": {
+      "part": "60470b",
+      "role": "tape.cell.2.hinge_clip",
+      "group": "tape.cell.2"
+    },
+    "429": {
+      "part": "48336",
+      "role": "tape.cell.2.hinge_bar",
+      "group": "tape.cell.2"
+    },
+    "430": {
+      "part": "3022",
+      "role": "tape.cell.2.bridge",
+      "group": "tape.cell.2"
+    },
+    "431": {
+      "part": "3700",
+      "role": "tape.cell.2.bearing",
+      "group": "tape.cell.2"
+    },
+    "432": {
+      "part": "3700",
+      "role": "tape.cell.2.bearing",
+      "group": "tape.cell.2"
+    },
+    "433": {
+      "part": "3068b",
+      "role": "tape.cell.2.tile",
+      "group": "tape.cell.2"
+    },
+    "434": {
+      "part": "3706",
+      "role": "tape.cell.2.peg",
+      "group": "tape.cell.2"
+    },
+    "435": {
+      "part": "3713",
+      "role": "tape.cell.2.tip",
+      "group": "tape.cell.2"
+    },
+    "436": {
+      "part": "3713",
+      "role": "tape.cell.2.tip",
+      "group": "tape.cell.2"
+    },
+    "437": {
+      "part": "60470b",
+      "role": "tape.cell.3.hinge_clip",
+      "group": "tape.cell.3"
+    },
+    "438": {
+      "part": "48336",
+      "role": "tape.cell.3.hinge_bar",
+      "group": "tape.cell.3"
+    },
+    "439": {
+      "part": "3022",
+      "role": "tape.cell.3.bridge",
+      "group": "tape.cell.3"
+    },
+    "440": {
+      "part": "3700",
+      "role": "tape.cell.3.bearing",
+      "group": "tape.cell.3"
+    },
+    "441": {
+      "part": "3700",
+      "role": "tape.cell.3.bearing",
+      "group": "tape.cell.3"
+    },
+    "442": {
+      "part": "3068b",
+      "role": "tape.cell.3.tile",
+      "group": "tape.cell.3"
+    },
+    "443": {
+      "part": "3706",
+      "role": "tape.cell.3.peg",
+      "group": "tape.cell.3"
+    },
+    "444": {
+      "part": "3713",
+      "role": "tape.cell.3.tip",
+      "group": "tape.cell.3"
+    },
+    "445": {
+      "part": "3713",
+      "role": "tape.cell.3.tip",
+      "group": "tape.cell.3"
+    },
+    "446": {
+      "part": "60470b",
+      "role": "tape.cell.4.hinge_clip",
+      "group": "tape.cell.4"
+    },
+    "447": {
+      "part": "48336",
+      "role": "tape.cell.4.hinge_bar",
+      "group": "tape.cell.4"
+    },
+    "448": {
+      "part": "3022",
+      "role": "tape.cell.4.bridge",
+      "group": "tape.cell.4"
+    },
+    "449": {
+      "part": "3700",
+      "role": "tape.cell.4.bearing",
+      "group": "tape.cell.4"
+    },
+    "450": {
+      "part": "3700",
+      "role": "tape.cell.4.bearing",
+      "group": "tape.cell.4"
+    },
+    "451": {
+      "part": "3068b",
+      "role": "tape.cell.4.tile",
+      "group": "tape.cell.4"
+    },
+    "452": {
+      "part": "3706",
+      "role": "tape.cell.4.peg",
+      "group": "tape.cell.4"
+    },
+    "453": {
+      "part": "3713",
+      "role": "tape.cell.4.tip",
+      "group": "tape.cell.4"
+    },
+    "454": {
+      "part": "3713",
+      "role": "tape.cell.4.tip",
+      "group": "tape.cell.4"
+    },
+    "455": {
+      "part": "60470b",
+      "role": "tape.cell.5.hinge_clip",
+      "group": "tape.cell.5"
+    },
+    "456": {
+      "part": "48336",
+      "role": "tape.cell.5.hinge_bar",
+      "group": "tape.cell.5"
+    },
+    "457": {
+      "part": "3022",
+      "role": "tape.cell.5.bridge",
+      "group": "tape.cell.5"
+    },
+    "458": {
+      "part": "3700",
+      "role": "tape.cell.5.bearing",
+      "group": "tape.cell.5"
+    },
+    "459": {
+      "part": "3700",
+      "role": "tape.cell.5.bearing",
+      "group": "tape.cell.5"
+    },
+    "460": {
+      "part": "3068b",
+      "role": "tape.cell.5.tile",
+      "group": "tape.cell.5"
+    },
+    "461": {
+      "part": "3706",
+      "role": "tape.cell.5.peg",
+      "group": "tape.cell.5"
+    },
+    "462": {
+      "part": "3713",
+      "role": "tape.cell.5.tip",
+      "group": "tape.cell.5"
+    },
+    "463": {
+      "part": "3713",
+      "role": "tape.cell.5.tip",
+      "group": "tape.cell.5"
+    },
+    "464": {
+      "part": "60470b",
+      "role": "tape.cell.6.hinge_clip",
+      "group": "tape.cell.6"
+    },
+    "465": {
+      "part": "48336",
+      "role": "tape.cell.6.hinge_bar",
+      "group": "tape.cell.6"
+    },
+    "466": {
+      "part": "3022",
+      "role": "tape.cell.6.bridge",
+      "group": "tape.cell.6"
+    },
+    "467": {
+      "part": "3700",
+      "role": "tape.cell.6.bearing",
+      "group": "tape.cell.6"
+    },
+    "468": {
+      "part": "3700",
+      "role": "tape.cell.6.bearing",
+      "group": "tape.cell.6"
+    },
+    "469": {
+      "part": "3068b",
+      "role": "tape.cell.6.tile",
+      "group": "tape.cell.6"
+    },
+    "470": {
+      "part": "3706",
+      "role": "tape.cell.6.peg",
+      "group": "tape.cell.6"
+    },
+    "471": {
+      "part": "3713",
+      "role": "tape.cell.6.tip",
+      "group": "tape.cell.6"
+    },
+    "472": {
+      "part": "3713",
+      "role": "tape.cell.6.tip",
+      "group": "tape.cell.6"
+    },
+    "473": {
+      "part": "60470b",
+      "role": "tape.cell.7.hinge_clip",
+      "group": "tape.cell.7"
+    },
+    "474": {
+      "part": "48336",
+      "role": "tape.cell.7.hinge_bar",
+      "group": "tape.cell.7"
+    },
+    "475": {
+      "part": "3022",
+      "role": "tape.cell.7.bridge",
+      "group": "tape.cell.7"
+    },
+    "476": {
+      "part": "3700",
+      "role": "tape.cell.7.bearing",
+      "group": "tape.cell.7"
+    },
+    "477": {
+      "part": "3700",
+      "role": "tape.cell.7.bearing",
+      "group": "tape.cell.7"
+    },
+    "478": {
+      "part": "3068b",
+      "role": "tape.cell.7.tile",
+      "group": "tape.cell.7"
+    },
+    "479": {
+      "part": "3706",
+      "role": "tape.cell.7.peg",
+      "group": "tape.cell.7"
+    },
+    "480": {
+      "part": "3713",
+      "role": "tape.cell.7.tip",
+      "group": "tape.cell.7"
+    },
+    "481": {
+      "part": "3713",
+      "role": "tape.cell.7.tip",
+      "group": "tape.cell.7"
+    },
+    "482": {
+      "part": "60470b",
+      "role": "tape.cell.8.hinge_clip",
+      "group": "tape.cell.8"
+    },
+    "483": {
+      "part": "48336",
+      "role": "tape.cell.8.hinge_bar",
+      "group": "tape.cell.8"
+    },
+    "484": {
+      "part": "3022",
+      "role": "tape.cell.8.bridge",
+      "group": "tape.cell.8"
+    },
+    "485": {
+      "part": "3700",
+      "role": "tape.cell.8.bearing",
+      "group": "tape.cell.8"
+    },
+    "486": {
+      "part": "3700",
+      "role": "tape.cell.8.bearing",
+      "group": "tape.cell.8"
+    },
+    "487": {
+      "part": "3068b",
+      "role": "tape.cell.8.tile",
+      "group": "tape.cell.8"
+    },
+    "488": {
+      "part": "3706",
+      "role": "tape.cell.8.peg",
+      "group": "tape.cell.8"
+    },
+    "489": {
+      "part": "3713",
+      "role": "tape.cell.8.tip",
+      "group": "tape.cell.8"
+    },
+    "490": {
+      "part": "3713",
+      "role": "tape.cell.8.tip",
+      "group": "tape.cell.8"
+    },
+    "491": {
+      "part": "60470b",
+      "role": "tape.cell.9.hinge_clip",
+      "group": "tape.cell.9"
+    },
+    "492": {
+      "part": "48336",
+      "role": "tape.cell.9.hinge_bar",
+      "group": "tape.cell.9"
+    },
+    "493": {
+      "part": "3022",
+      "role": "tape.cell.9.bridge",
+      "group": "tape.cell.9"
+    },
+    "494": {
+      "part": "3700",
+      "role": "tape.cell.9.bearing",
+      "group": "tape.cell.9"
+    },
+    "495": {
+      "part": "3700",
+      "role": "tape.cell.9.bearing",
+      "group": "tape.cell.9"
+    },
+    "496": {
+      "part": "3068b",
+      "role": "tape.cell.9.tile",
+      "group": "tape.cell.9"
+    },
+    "497": {
+      "part": "3706",
+      "role": "tape.cell.9.peg",
+      "group": "tape.cell.9"
+    },
+    "498": {
+      "part": "3713",
+      "role": "tape.cell.9.tip",
+      "group": "tape.cell.9"
+    },
+    "499": {
+      "part": "3713",
+      "role": "tape.cell.9.tip",
+      "group": "tape.cell.9"
+    },
+    "500": {
+      "part": "60470b",
+      "role": "tape.cell.10.hinge_clip",
+      "group": "tape.cell.10"
+    },
+    "501": {
+      "part": "48336",
+      "role": "tape.cell.10.hinge_bar",
+      "group": "tape.cell.10"
+    },
+    "502": {
+      "part": "3022",
+      "role": "tape.cell.10.bridge",
+      "group": "tape.cell.10"
+    },
+    "503": {
+      "part": "3700",
+      "role": "tape.cell.10.bearing",
+      "group": "tape.cell.10"
+    },
+    "504": {
+      "part": "3700",
+      "role": "tape.cell.10.bearing",
+      "group": "tape.cell.10"
+    },
+    "505": {
+      "part": "3068b",
+      "role": "tape.cell.10.tile",
+      "group": "tape.cell.10"
+    },
+    "506": {
+      "part": "3706",
+      "role": "tape.cell.10.peg",
+      "group": "tape.cell.10"
+    },
+    "507": {
+      "part": "3713",
+      "role": "tape.cell.10.tip",
+      "group": "tape.cell.10"
+    },
+    "508": {
+      "part": "3713",
+      "role": "tape.cell.10.tip",
+      "group": "tape.cell.10"
+    },
+    "509": {
+      "part": "60470b",
+      "role": "tape.cell.11.hinge_clip",
+      "group": "tape.cell.11"
+    },
+    "510": {
+      "part": "48336",
+      "role": "tape.cell.11.hinge_bar",
+      "group": "tape.cell.11"
+    },
+    "511": {
+      "part": "3022",
+      "role": "tape.cell.11.bridge",
+      "group": "tape.cell.11"
+    },
+    "512": {
+      "part": "3700",
+      "role": "tape.cell.11.bearing",
+      "group": "tape.cell.11"
+    },
+    "513": {
+      "part": "3700",
+      "role": "tape.cell.11.bearing",
+      "group": "tape.cell.11"
+    },
+    "514": {
+      "part": "3068b",
+      "role": "tape.cell.11.tile",
+      "group": "tape.cell.11"
+    },
+    "515": {
+      "part": "3706",
+      "role": "tape.cell.11.peg",
+      "group": "tape.cell.11"
+    },
+    "516": {
+      "part": "3713",
+      "role": "tape.cell.11.tip",
+      "group": "tape.cell.11"
+    },
+    "517": {
+      "part": "3713",
+      "role": "tape.cell.11.tip",
+      "group": "tape.cell.11"
+    },
+    "518": {
+      "part": "60470b",
+      "role": "tape.cell.12.hinge_clip",
+      "group": "tape.cell.12"
+    },
+    "519": {
+      "part": "48336",
+      "role": "tape.cell.12.hinge_bar",
+      "group": "tape.cell.12"
+    },
+    "520": {
+      "part": "3022",
+      "role": "tape.cell.12.bridge",
+      "group": "tape.cell.12"
+    },
+    "521": {
+      "part": "3700",
+      "role": "tape.cell.12.bearing",
+      "group": "tape.cell.12"
+    },
+    "522": {
+      "part": "3700",
+      "role": "tape.cell.12.bearing",
+      "group": "tape.cell.12"
+    },
+    "523": {
+      "part": "3068b",
+      "role": "tape.cell.12.tile",
+      "group": "tape.cell.12"
+    },
+    "524": {
+      "part": "3706",
+      "role": "tape.cell.12.peg",
+      "group": "tape.cell.12"
+    },
+    "525": {
+      "part": "3713",
+      "role": "tape.cell.12.tip",
+      "group": "tape.cell.12"
+    },
+    "526": {
+      "part": "3713",
+      "role": "tape.cell.12.tip",
+      "group": "tape.cell.12"
+    },
+    "527": {
+      "part": "60470b",
+      "role": "tape.cell.13.hinge_clip",
+      "group": "tape.cell.13"
+    },
+    "528": {
+      "part": "48336",
+      "role": "tape.cell.13.hinge_bar",
+      "group": "tape.cell.13"
+    },
+    "529": {
+      "part": "3022",
+      "role": "tape.cell.13.bridge",
+      "group": "tape.cell.13"
+    },
+    "530": {
+      "part": "3700",
+      "role": "tape.cell.13.bearing",
+      "group": "tape.cell.13"
+    },
+    "531": {
+      "part": "3700",
+      "role": "tape.cell.13.bearing",
+      "group": "tape.cell.13"
+    },
+    "532": {
+      "part": "3068b",
+      "role": "tape.cell.13.tile",
+      "group": "tape.cell.13"
+    },
+    "533": {
+      "part": "3706",
+      "role": "tape.cell.13.peg",
+      "group": "tape.cell.13"
+    },
+    "534": {
+      "part": "3713",
+      "role": "tape.cell.13.tip",
+      "group": "tape.cell.13"
+    },
+    "535": {
+      "part": "3713",
+      "role": "tape.cell.13.tip",
+      "group": "tape.cell.13"
+    },
+    "536": {
+      "part": "60470b",
+      "role": "tape.cell.14.hinge_clip",
+      "group": "tape.cell.14"
+    },
+    "537": {
+      "part": "48336",
+      "role": "tape.cell.14.hinge_bar",
+      "group": "tape.cell.14"
+    },
+    "538": {
+      "part": "3022",
+      "role": "tape.cell.14.bridge",
+      "group": "tape.cell.14"
+    },
+    "539": {
+      "part": "3700",
+      "role": "tape.cell.14.bearing",
+      "group": "tape.cell.14"
+    },
+    "540": {
+      "part": "3700",
+      "role": "tape.cell.14.bearing",
+      "group": "tape.cell.14"
+    },
+    "541": {
+      "part": "3068b",
+      "role": "tape.cell.14.tile",
+      "group": "tape.cell.14"
+    },
+    "542": {
+      "part": "3706",
+      "role": "tape.cell.14.peg",
+      "group": "tape.cell.14"
+    },
+    "543": {
+      "part": "3713",
+      "role": "tape.cell.14.tip",
+      "group": "tape.cell.14"
+    },
+    "544": {
+      "part": "3713",
+      "role": "tape.cell.14.tip",
+      "group": "tape.cell.14"
+    },
+    "545": {
+      "part": "60470b",
+      "role": "tape.cell.15.hinge_clip",
+      "group": "tape.cell.15"
+    },
+    "546": {
+      "part": "48336",
+      "role": "tape.cell.15.hinge_bar",
+      "group": "tape.cell.15"
+    },
+    "547": {
+      "part": "3022",
+      "role": "tape.cell.15.bridge",
+      "group": "tape.cell.15"
+    },
+    "548": {
+      "part": "3700",
+      "role": "tape.cell.15.bearing",
+      "group": "tape.cell.15"
+    },
+    "549": {
+      "part": "3700",
+      "role": "tape.cell.15.bearing",
+      "group": "tape.cell.15"
+    },
+    "550": {
+      "part": "3068b",
+      "role": "tape.cell.15.tile",
+      "group": "tape.cell.15"
+    },
+    "551": {
+      "part": "3706",
+      "role": "tape.cell.15.peg",
+      "group": "tape.cell.15"
+    },
+    "552": {
+      "part": "3713",
+      "role": "tape.cell.15.tip",
+      "group": "tape.cell.15"
+    },
+    "553": {
+      "part": "3713",
+      "role": "tape.cell.15.tip",
+      "group": "tape.cell.15"
+    },
+    "554": {
+      "part": "60470b",
+      "role": "tape.cell.16.hinge_clip",
+      "group": "tape.cell.16"
+    },
+    "555": {
+      "part": "48336",
+      "role": "tape.cell.16.hinge_bar",
+      "group": "tape.cell.16"
+    },
+    "556": {
+      "part": "3022",
+      "role": "tape.cell.16.bridge",
+      "group": "tape.cell.16"
+    },
+    "557": {
+      "part": "3700",
+      "role": "tape.cell.16.bearing",
+      "group": "tape.cell.16"
+    },
+    "558": {
+      "part": "3700",
+      "role": "tape.cell.16.bearing",
+      "group": "tape.cell.16"
+    },
+    "559": {
+      "part": "3068b",
+      "role": "tape.cell.16.tile",
+      "group": "tape.cell.16"
+    },
+    "560": {
+      "part": "3706",
+      "role": "tape.cell.16.peg",
+      "group": "tape.cell.16"
+    },
+    "561": {
+      "part": "3713",
+      "role": "tape.cell.16.tip",
+      "group": "tape.cell.16"
+    },
+    "562": {
+      "part": "3713",
+      "role": "tape.cell.16.tip",
+      "group": "tape.cell.16"
+    },
+    "563": {
+      "part": "60470b",
+      "role": "tape.cell.17.hinge_clip",
+      "group": "tape.cell.17"
+    },
+    "564": {
+      "part": "48336",
+      "role": "tape.cell.17.hinge_bar",
+      "group": "tape.cell.17"
+    },
+    "565": {
+      "part": "3022",
+      "role": "tape.cell.17.bridge",
+      "group": "tape.cell.17"
+    },
+    "566": {
+      "part": "3700",
+      "role": "tape.cell.17.bearing",
+      "group": "tape.cell.17"
+    },
+    "567": {
+      "part": "3700",
+      "role": "tape.cell.17.bearing",
+      "group": "tape.cell.17"
+    },
+    "568": {
+      "part": "3068b",
+      "role": "tape.cell.17.tile",
+      "group": "tape.cell.17"
+    },
+    "569": {
+      "part": "3706",
+      "role": "tape.cell.17.peg",
+      "group": "tape.cell.17"
+    },
+    "570": {
+      "part": "3713",
+      "role": "tape.cell.17.tip",
+      "group": "tape.cell.17"
+    },
+    "571": {
+      "part": "3713",
+      "role": "tape.cell.17.tip",
+      "group": "tape.cell.17"
+    },
+    "572": {
+      "part": "60470b",
+      "role": "tape.cell.18.hinge_clip",
+      "group": "tape.cell.18"
+    },
+    "573": {
+      "part": "48336",
+      "role": "tape.cell.18.hinge_bar",
+      "group": "tape.cell.18"
+    },
+    "574": {
+      "part": "3022",
+      "role": "tape.cell.18.bridge",
+      "group": "tape.cell.18"
+    },
+    "575": {
+      "part": "3700",
+      "role": "tape.cell.18.bearing",
+      "group": "tape.cell.18"
+    },
+    "576": {
+      "part": "3700",
+      "role": "tape.cell.18.bearing",
+      "group": "tape.cell.18"
+    },
+    "577": {
+      "part": "3068b",
+      "role": "tape.cell.18.tile",
+      "group": "tape.cell.18"
+    },
+    "578": {
+      "part": "3706",
+      "role": "tape.cell.18.peg",
+      "group": "tape.cell.18"
+    },
+    "579": {
+      "part": "3713",
+      "role": "tape.cell.18.tip",
+      "group": "tape.cell.18"
+    },
+    "580": {
+      "part": "3713",
+      "role": "tape.cell.18.tip",
+      "group": "tape.cell.18"
+    },
+    "581": {
+      "part": "60470b",
+      "role": "tape.cell.19.hinge_clip",
+      "group": "tape.cell.19"
+    },
+    "582": {
+      "part": "48336",
+      "role": "tape.cell.19.hinge_bar",
+      "group": "tape.cell.19"
+    },
+    "583": {
+      "part": "3022",
+      "role": "tape.cell.19.bridge",
+      "group": "tape.cell.19"
+    },
+    "584": {
+      "part": "3700",
+      "role": "tape.cell.19.bearing",
+      "group": "tape.cell.19"
+    },
+    "585": {
+      "part": "3700",
+      "role": "tape.cell.19.bearing",
+      "group": "tape.cell.19"
+    },
+    "586": {
+      "part": "3068b",
+      "role": "tape.cell.19.tile",
+      "group": "tape.cell.19"
+    },
+    "587": {
+      "part": "3706",
+      "role": "tape.cell.19.peg",
+      "group": "tape.cell.19"
+    },
+    "588": {
+      "part": "3713",
+      "role": "tape.cell.19.tip",
+      "group": "tape.cell.19"
+    },
+    "589": {
+      "part": "3713",
+      "role": "tape.cell.19.tip",
+      "group": "tape.cell.19"
+    },
+    "590": {
+      "part": "60470b",
+      "role": "tape.cell.20.hinge_clip",
+      "group": "tape.cell.20"
+    },
+    "591": {
+      "part": "48336",
+      "role": "tape.cell.20.hinge_bar",
+      "group": "tape.cell.20"
+    },
+    "592": {
+      "part": "3022",
+      "role": "tape.cell.20.bridge",
+      "group": "tape.cell.20"
+    },
+    "593": {
+      "part": "3700",
+      "role": "tape.cell.20.bearing",
+      "group": "tape.cell.20"
+    },
+    "594": {
+      "part": "3700",
+      "role": "tape.cell.20.bearing",
+      "group": "tape.cell.20"
+    },
+    "595": {
+      "part": "3068b",
+      "role": "tape.cell.20.tile",
+      "group": "tape.cell.20"
+    },
+    "596": {
+      "part": "3706",
+      "role": "tape.cell.20.peg",
+      "group": "tape.cell.20"
+    },
+    "597": {
+      "part": "3713",
+      "role": "tape.cell.20.tip",
+      "group": "tape.cell.20"
+    },
+    "598": {
+      "part": "3713",
+      "role": "tape.cell.20.tip",
+      "group": "tape.cell.20"
+    },
+    "599": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "600": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "601": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "602": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "603": {
+      "part": "4162",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "604": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "605": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "606": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "607": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "608": {
+      "part": "4162",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "609": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "610": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "611": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "612": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "613": {
+      "part": "4162",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "614": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "615": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "616": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "617": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "618": {
+      "part": "4162",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "619": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "620": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "621": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "622": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "623": {
+      "part": "4162",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "624": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "625": {
+      "part": "3008",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "626": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "627": {
+      "part": "3460",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "628": {
+      "part": "4162",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "629": {
+      "part": "3009",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "630": {
+      "part": "3009",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "631": {
+      "part": "3666",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "632": {
+      "part": "3666",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "633": {
+      "part": "6636",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "634": {
+      "part": "3009",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "635": {
+      "part": "3009",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "636": {
+      "part": "3666",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "637": {
+      "part": "3666",
+      "role": "tape.rail_base",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "638": {
+      "part": "6636",
+      "role": "tape.glide_rail",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "639": {
+      "part": "60479",
+      "role": "tape.drum_crossmember",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "640": {
+      "part": "3700",
+      "role": "tape.drum_journal",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "641": {
+      "part": "4282",
+      "role": "tape.drum_crossmember",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "642": {
+      "part": "3700",
+      "role": "tape.drum_journal",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "643": {
+      "part": "3708",
+      "role": "tape.drum_axle",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "644": {
+      "part": "56145",
+      "role": "tape.drum_rim",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "645": {
+      "part": "15413",
+      "role": "tape.drum_tyre",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "646": {
+      "part": "33212",
+      "role": "tape.drum_flange",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "647": {
+      "part": "33212",
+      "role": "tape.drum_flange",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "648": {
+      "part": "3713",
+      "role": "tape.drum_collar",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "649": {
+      "part": "3713",
+      "role": "tape.drum_collar",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "650": {
+      "part": "60479",
+      "role": "tape.drum_crossmember",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "651": {
+      "part": "3700",
+      "role": "tape.drum_journal",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "652": {
+      "part": "4282",
+      "role": "tape.drum_crossmember",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "653": {
+      "part": "3700",
+      "role": "tape.drum_journal",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "654": {
+      "part": "3708",
+      "role": "tape.drum_axle",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "655": {
+      "part": "56145",
+      "role": "tape.drum_rim",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "656": {
+      "part": "15413",
+      "role": "tape.drum_tyre",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "657": {
+      "part": "33212",
+      "role": "tape.drum_flange",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "658": {
+      "part": "33212",
+      "role": "tape.drum_flange",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "659": {
+      "part": "3713",
+      "role": "tape.drum_collar",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "660": {
+      "part": "3713",
+      "role": "tape.drum_collar",
+      "group": "Linked tape blocks, slide rails and captive ternary pegs"
+    },
+    "661": {
+      "part": "32278",
+      "role": "reader.rocker",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "662": {
+      "part": "32278",
+      "role": "writer.front.rocker",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "663": {
+      "part": "32278",
+      "role": "writer.rear.rocker",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "664": {
+      "part": "32278",
+      "role": "mover.forward.rocker",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "665": {
+      "part": "32278",
+      "role": "mover.reverse.rocker",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "666": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "667": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "668": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "669": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "670": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "671": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "672": {
+      "part": "3023",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "673": {
+      "part": "3023",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "674": {
+      "part": "3700",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "675": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "676": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "677": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "678": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "679": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "680": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "681": {
+      "part": "3023",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "682": {
+      "part": "3023",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "683": {
+      "part": "3700",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "684": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "685": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "686": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "687": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "688": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "689": {
+      "part": "3004",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "690": {
+      "part": "3023",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "691": {
+      "part": "3023",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "692": {
+      "part": "3700",
+      "role": "rockers.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "693": {
+      "part": "50451",
+      "role": "rockers.pivot_shaft",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "694": {
+      "part": "50451",
+      "role": "rockers.pivot_shaft",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "695": {
+      "part": "6538b",
+      "role": "rockers.coupling",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "696": {
+      "part": "32524",
+      "role": "reader.floating_carrier",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "697": {
+      "part": "64179",
+      "role": "reader.spring_tower",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "698": {
+      "part": "3673",
+      "role": "reader.spring_tower_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "699": {
+      "part": "3673",
+      "role": "reader.spring_tower_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "700": {
+      "part": "6536",
+      "role": "reader.spring_axle_clamp",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "701": {
+      "part": "3673",
+      "role": "reader.spring_axle_clamp_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "702": {
+      "part": "6536",
+      "role": "reader.spring_axle_clamp",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "703": {
+      "part": "3673",
+      "role": "reader.spring_axle_clamp_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "704": {
+      "part": "6536",
+      "role": "reader.upper_eye",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "705": {
+      "part": "3706",
+      "role": "reader.spring_crossaxle",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "706": {
+      "part": "3673",
+      "role": "reader.spring_upper_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "707": {
+      "part": "76138",
+      "role": "reader.relief_spring",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "708": {
+      "part": "32524",
+      "role": "reader.differential",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "709": {
+      "part": "50451",
+      "role": "reader.transmission_axle",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "710": {
+      "part": "60483",
+      "role": "reader.differential_hub",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "711": {
+      "part": "3673",
+      "role": "reader.differential_hub_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "712": {
+      "part": "32140",
+      "role": "reader.front.finger",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "713": {
+      "part": "3673",
+      "role": "reader.front.carrier_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "714": {
+      "part": "3673",
+      "role": "reader.front.carrier_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "715": {
+      "part": "3673",
+      "role": "reader.front.toe_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "716": {
+      "part": "15573",
+      "role": "reader.datum.front",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "717": {
+      "part": "3062b",
+      "role": "reader.datum.front",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "718": {
+      "part": "3062b",
+      "role": "reader.datum.front",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "719": {
+      "part": "85861",
+      "role": "reader.datum.front",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "720": {
+      "part": "85861",
+      "role": "reader.datum.front",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "721": {
+      "part": "87994",
+      "role": "reader.datum.front",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "722": {
+      "part": "32140",
+      "role": "reader.rear.finger",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "723": {
+      "part": "3673",
+      "role": "reader.rear.carrier_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "724": {
+      "part": "3673",
+      "role": "reader.rear.carrier_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "725": {
+      "part": "3673",
+      "role": "reader.rear.toe_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "726": {
+      "part": "15573",
+      "role": "reader.datum.rear",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "727": {
+      "part": "3062b",
+      "role": "reader.datum.rear",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "728": {
+      "part": "3062b",
+      "role": "reader.datum.rear",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "729": {
+      "part": "85861",
+      "role": "reader.datum.rear",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "730": {
+      "part": "85861",
+      "role": "reader.datum.rear",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "731": {
+      "part": "87994",
+      "role": "reader.datum.rear",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "732": {
+      "part": "32065",
+      "role": "reader.signal_bellcrank",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "733": {
+      "part": "60483",
+      "role": "reader.signal_hub",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "734": {
+      "part": "3673",
+      "role": "reader.signal_hub_pin",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "735": {
+      "part": "3673",
+      "role": "reader.signal_joint",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "736": {
+      "part": "3706",
+      "role": "reader.selector_input_axle",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "737": {
+      "part": "3004",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "738": {
+      "part": "3004",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "739": {
+      "part": "3004",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "740": {
+      "part": "3004",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "741": {
+      "part": "3004",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "742": {
+      "part": "3004",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "743": {
+      "part": "3004",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "744": {
+      "part": "3023",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "745": {
+      "part": "3700",
+      "role": "reader.reverser_journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "746": {
+      "part": "3705",
+      "role": "reader.reverser_pivot",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "747": {
+      "part": "40490",
+      "role": "reader.reverser",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "748": {
+      "part": "3673",
+      "role": "reader.reverser_joint",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "749": {
+      "part": "3673",
+      "role": "reader.reverser_joint",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "750": {
+      "part": "32034",
+      "role": "reader.signal_end",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "751": {
+      "part": "32034",
+      "role": "reader.signal_end",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "752": {
+      "part": "3706",
+      "role": "reader.signal_rod",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "753": {
+      "part": "32034",
+      "role": "reader.selector_end",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "754": {
+      "part": "32034",
+      "role": "reader.selector_end",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "755": {
+      "part": "44294",
+      "role": "reader.selector_rod",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "756": {
+      "part": "34103",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "757": {
+      "part": "3004",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "758": {
+      "part": "3004",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "759": {
+      "part": "3004",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "760": {
+      "part": "3023",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "761": {
+      "part": "3700",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "762": {
+      "part": "32073",
+      "role": "writer.front.plunger",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "763": {
+      "part": "34103",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "764": {
+      "part": "3004",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "765": {
+      "part": "3004",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "766": {
+      "part": "3004",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "767": {
+      "part": "3023",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "768": {
+      "part": "3700",
+      "role": "writer.journal",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "769": {
+      "part": "32073",
+      "role": "writer.rear.plunger",
+      "group": "Opposed reader fingers, transverse rocker and writer guides"
+    },
+    "770": {
+      "part": "6589",
+      "role": "mover.input_bevel",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "771": {
+      "part": "6589",
+      "role": "mover.output_bevel",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "772": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "773": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "774": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "775": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "776": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "777": {
+      "part": "3700",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "778": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "779": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "780": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "781": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "782": {
+      "part": "3004",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "783": {
+      "part": "3700",
+      "role": "mover.secondary_journal",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "784": {
+      "part": "44294",
+      "role": "mover.secondary_axle",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "785": {
+      "part": "3736",
+      "role": "mover.shifter_disk",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "786": {
+      "part": "32556",
+      "role": "mover.crank_pin",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "787": {
+      "part": "32524",
+      "role": "mover.connecting_rod",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "788": {
+      "part": "3673",
+      "role": "mover.catch_pivot",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "789": {
+      "part": "3700",
+      "role": "mover.catch_arm",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "790": {
+      "part": "3700",
+      "role": "mover.shifter_bushing",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "791": {
+      "part": "3023",
+      "role": "mover.shifter_packing",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "792": {
+      "part": "3023",
+      "role": "mover.shifter_packing",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "793": {
+      "part": "3832",
+      "role": "mover.shifter_plate",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "794": {
+      "part": "3020",
+      "role": "mover.catch_bridge",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "795": {
+      "part": "60485",
+      "role": "mover.guide_rail",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "796": {
+      "part": "34103",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "797": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "798": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "799": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "800": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "801": {
+      "part": "3023",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "802": {
+      "part": "3023",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "803": {
+      "part": "3700",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "804": {
+      "part": "34103",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "805": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "806": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "807": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "808": {
+      "part": "3004",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "809": {
+      "part": "3023",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "810": {
+      "part": "3023",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "811": {
+      "part": "3700",
+      "role": "mover.guide_support",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "812": {
+      "part": "3005",
+      "role": "mover.catch_tooth",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "813": {
+      "part": "3024",
+      "role": "mover.catch_tip",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "814": {
+      "part": "3005",
+      "role": "mover.catch_tooth",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "815": {
+      "part": "3024",
+      "role": "mover.catch_tip",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "816": {
+      "part": "60483",
+      "role": "mover.command_hub",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "817": {
+      "part": "3673",
+      "role": "mover.command_pin",
+      "group": "Shifter crank, connecting rod and lifting catch"
+    },
+    "818": {
+      "part": "4162",
+      "role": "selector.foundation.track",
+      "group": "selector.fixed"
+    },
+    "819": {
+      "part": "4162",
+      "role": "selector.foundation.track",
+      "group": "selector.fixed"
+    },
+    "820": {
+      "part": "4162",
+      "role": "selector.foundation.track",
+      "group": "selector.fixed"
+    },
+    "821": {
+      "part": "4162",
+      "role": "selector.foundation.track",
+      "group": "selector.fixed"
+    },
+    "822": {
+      "part": "4162",
+      "role": "selector.foundation.track",
+      "group": "selector.fixed"
+    },
+    "823": {
+      "part": "4162",
+      "role": "selector.foundation.track",
+      "group": "selector.fixed"
+    },
+    "824": {
+      "part": "3008",
+      "role": "selector.foundation.side_guide",
+      "group": "selector.fixed"
+    },
+    "825": {
+      "part": "3005",
+      "role": "selector.foundation.side_guide",
+      "group": "selector.fixed"
+    },
+    "826": {
+      "part": "3005",
+      "role": "selector.foundation.side_guide",
+      "group": "selector.fixed"
+    },
+    "827": {
+      "part": "3958",
+      "role": "selector.state.sled",
+      "group": "selector.state"
+    },
+    "828": {
+      "part": "6636",
+      "role": "selector.state.track",
+      "group": "selector.state"
+    },
+    "829": {
+      "part": "6636",
+      "role": "selector.state.track",
+      "group": "selector.state"
+    },
+    "830": {
+      "part": "6636",
+      "role": "selector.state.track",
+      "group": "selector.state"
+    },
+    "831": {
+      "part": "6636",
+      "role": "selector.state.track",
+      "group": "selector.state"
+    },
+    "832": {
+      "part": "3009",
+      "role": "selector.state.side_guide",
+      "group": "selector.state"
+    },
+    "833": {
+      "part": "3009",
+      "role": "selector.state.side_guide",
+      "group": "selector.state"
+    },
+    "834": {
+      "part": "3031",
+      "role": "selector.data.sled",
+      "group": "selector.data"
+    },
+    "835": {
+      "part": "3005",
+      "role": "selector.stair.A1",
+      "group": "selector.data"
+    },
+    "836": {
+      "part": "3070b",
+      "role": "selector.landing.A1",
+      "group": "selector.data"
+    },
+    "837": {
+      "part": "3005",
+      "role": "selector.stair.A0",
+      "group": "selector.data"
+    },
+    "838": {
+      "part": "3005",
+      "role": "selector.stair.A0",
+      "group": "selector.data"
+    },
+    "839": {
+      "part": "3070b",
+      "role": "selector.landing.A0",
+      "group": "selector.data"
+    },
+    "840": {
+      "part": "3005",
+      "role": "selector.stair.Ab",
+      "group": "selector.data"
+    },
+    "841": {
+      "part": "3005",
+      "role": "selector.stair.Ab",
+      "group": "selector.data"
+    },
+    "842": {
+      "part": "3005",
+      "role": "selector.stair.Ab",
+      "group": "selector.data"
+    },
+    "843": {
+      "part": "3070b",
+      "role": "selector.landing.Ab",
+      "group": "selector.data"
+    },
+    "844": {
+      "part": "3005",
+      "role": "selector.stair.B1",
+      "group": "selector.data"
+    },
+    "845": {
+      "part": "3005",
+      "role": "selector.stair.B1",
+      "group": "selector.data"
+    },
+    "846": {
+      "part": "3005",
+      "role": "selector.stair.B1",
+      "group": "selector.data"
+    },
+    "847": {
+      "part": "3005",
+      "role": "selector.stair.B1",
+      "group": "selector.data"
+    },
+    "848": {
+      "part": "3070b",
+      "role": "selector.landing.B1",
+      "group": "selector.data"
+    },
+    "849": {
+      "part": "3005",
+      "role": "selector.stair.B0",
+      "group": "selector.data"
+    },
+    "850": {
+      "part": "3005",
+      "role": "selector.stair.B0",
+      "group": "selector.data"
+    },
+    "851": {
+      "part": "3005",
+      "role": "selector.stair.B0",
+      "group": "selector.data"
+    },
+    "852": {
+      "part": "3005",
+      "role": "selector.stair.B0",
+      "group": "selector.data"
+    },
+    "853": {
+      "part": "3005",
+      "role": "selector.stair.B0",
+      "group": "selector.data"
+    },
+    "854": {
+      "part": "3070b",
+      "role": "selector.landing.B0",
+      "group": "selector.data"
+    },
+    "855": {
+      "part": "3005",
+      "role": "selector.stair.Bb",
+      "group": "selector.data"
+    },
+    "856": {
+      "part": "3005",
+      "role": "selector.stair.Bb",
+      "group": "selector.data"
+    },
+    "857": {
+      "part": "3005",
+      "role": "selector.stair.Bb",
+      "group": "selector.data"
+    },
+    "858": {
+      "part": "3005",
+      "role": "selector.stair.Bb",
+      "group": "selector.data"
+    },
+    "859": {
+      "part": "3005",
+      "role": "selector.stair.Bb",
+      "group": "selector.data"
+    },
+    "860": {
+      "part": "3005",
+      "role": "selector.stair.Bb",
+      "group": "selector.data"
+    },
+    "861": {
+      "part": "3070b",
+      "role": "selector.landing.Bb",
+      "group": "selector.data"
+    },
+    "862": {
+      "part": "3005",
+      "role": "selector.stair.C1",
+      "group": "selector.data"
+    },
+    "863": {
+      "part": "3005",
+      "role": "selector.stair.C1",
+      "group": "selector.data"
+    },
+    "864": {
+      "part": "3005",
+      "role": "selector.stair.C1",
+      "group": "selector.data"
+    },
+    "865": {
+      "part": "3005",
+      "role": "selector.stair.C1",
+      "group": "selector.data"
+    },
+    "866": {
+      "part": "3005",
+      "role": "selector.stair.C1",
+      "group": "selector.data"
+    },
+    "867": {
+      "part": "3005",
+      "role": "selector.stair.C1",
+      "group": "selector.data"
+    },
+    "868": {
+      "part": "3005",
+      "role": "selector.stair.C1",
+      "group": "selector.data"
+    },
+    "869": {
+      "part": "3070b",
+      "role": "selector.landing.C1",
+      "group": "selector.data"
+    },
+    "870": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "871": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "872": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "873": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "874": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "875": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "876": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "877": {
+      "part": "3005",
+      "role": "selector.stair.C0",
+      "group": "selector.data"
+    },
+    "878": {
+      "part": "3070b",
+      "role": "selector.landing.C0",
+      "group": "selector.data"
+    },
+    "879": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "880": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "881": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "882": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "883": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "884": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "885": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "886": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "887": {
+      "part": "3005",
+      "role": "selector.stair.Cb",
+      "group": "selector.data"
+    },
+    "888": {
+      "part": "3070b",
+      "role": "selector.landing.Cb",
+      "group": "selector.data"
+    },
+    "889": {
+      "part": "3005",
+      "role": "selector.data.signal_post",
+      "group": "selector.data"
+    },
+    "890": {
+      "part": "3005",
+      "role": "selector.data.signal_post",
+      "group": "selector.data"
+    },
+    "891": {
+      "part": "3005",
+      "role": "selector.data.signal_post",
+      "group": "selector.data"
+    },
+    "892": {
+      "part": "3005",
+      "role": "selector.data.signal_post",
+      "group": "selector.data"
+    },
+    "893": {
+      "part": "3005",
+      "role": "selector.data.signal_post",
+      "group": "selector.data"
+    },
+    "894": {
+      "part": "3623",
+      "role": "selector.data.signal_bridge",
+      "group": "selector.data"
+    },
+    "895": {
+      "part": "3623",
+      "role": "selector.data.signal_bridge",
+      "group": "selector.data"
+    },
+    "896": {
+      "part": "3623",
+      "role": "selector.data.signal_bridge",
+      "group": "selector.data"
+    },
+    "897": {
+      "part": "6541",
+      "role": "selector.data.reader_eye",
+      "group": "selector.data"
+    },
+    "898": {
+      "part": "3460",
+      "role": "selector.crosshead",
+      "group": "board.moving"
+    },
+    "899": {
+      "part": "60479",
+      "role": "selector.crosshead.arm",
+      "group": "board.moving"
+    },
+    "900": {
+      "part": "60479",
+      "role": "selector.crosshead.arm",
+      "group": "board.moving"
+    },
+    "901": {
+      "part": "3005",
+      "role": "selector.elevator.leg",
+      "group": "board.moving"
+    },
+    "902": {
+      "part": "3005",
+      "role": "selector.elevator.leg",
+      "group": "board.moving"
+    },
+    "903": {
+      "part": "3005",
+      "role": "selector.elevator.leg",
+      "group": "board.moving"
+    },
+    "904": {
+      "part": "3024",
+      "role": "selector.elevator.packing",
+      "group": "board.moving"
+    },
+    "905": {
+      "part": "3005",
+      "role": "selector.elevator.leg",
+      "group": "board.moving"
+    },
+    "906": {
+      "part": "3005",
+      "role": "selector.elevator.leg",
+      "group": "board.moving"
+    },
+    "907": {
+      "part": "3005",
+      "role": "selector.elevator.leg",
+      "group": "board.moving"
+    },
+    "908": {
+      "part": "3024",
+      "role": "selector.elevator.packing",
+      "group": "board.moving"
+    },
+    "909": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "910": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "911": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "912": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "913": {
+      "part": "50451",
+      "role": "selector.guide.rod",
+      "group": "selector.fixed"
+    },
+    "914": {
+      "part": "3176",
+      "role": "selector.guide.eye",
+      "group": "board.moving"
+    },
+    "915": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "916": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "917": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "918": {
+      "part": "3941",
+      "role": "selector.guide.socket",
+      "group": "selector.fixed"
+    },
+    "919": {
+      "part": "50451",
+      "role": "selector.guide.rod",
+      "group": "selector.fixed"
+    },
+    "920": {
+      "part": "3176",
+      "role": "selector.guide.eye",
+      "group": "board.moving"
+    },
+    "921": {
+      "part": "3709",
+      "role": "selector.memory.tongue",
+      "group": "selector.state"
+    },
+    "922": {
+      "part": "3003",
+      "role": "selector.memory.support",
+      "group": "selector.fixed"
+    },
+    "923": {
+      "part": "3003",
+      "role": "selector.memory.support",
+      "group": "selector.fixed"
+    },
+    "924": {
+      "part": "3022",
+      "role": "selector.memory.support",
+      "group": "selector.fixed"
+    },
+    "925": {
+      "part": "3022",
+      "role": "selector.memory.support",
+      "group": "selector.fixed"
+    },
+    "926": {
+      "part": "3020",
+      "role": "selector.memory.gantry",
+      "group": "selector.fixed"
+    },
+    "927": {
+      "part": "3176",
+      "role": "selector.memory.guide",
+      "group": "selector.fixed"
+    },
+    "928": {
+      "part": "3832",
+      "role": "selector.memory.lift_bridge",
+      "group": "board.moving"
+    },
+    "929": {
+      "part": "3709",
+      "role": "selector.memory.lift_fork",
+      "group": "board.moving"
+    },
+    "930": {
+      "part": "50451",
+      "role": "selector.memory.bolt",
+      "group": "selector.latch"
+    },
+    "931": {
+      "part": "32123b",
+      "role": "selector.memory.rest_collar",
+      "group": "selector.latch"
+    },
+    "932": {
+      "part": "3713",
+      "role": "selector.memory.lift_collar",
+      "group": "selector.latch"
+    },
+    "933": {
+      "part": "3710",
+      "role": "selector.elevator.follower",
+      "group": "board.moving"
+    },
+    "934": {
+      "part": "3666",
+      "role": "selector.elevator.follower",
+      "group": "board.moving"
+    },
+    "935": {
+      "part": "3005",
+      "role": "selector.shoe",
+      "group": "board.moving"
+    },
+    "936": {
+      "part": "3005",
+      "role": "selector.shoe",
+      "group": "board.moving"
+    },
+    "937": {
+      "part": "64644",
+      "role": "selector.shoe",
+      "group": "board.moving"
+    },
+    "938": {
+      "part": "11478",
+      "role": "selector.crank.long_link",
+      "group": "selector.crank"
+    },
+    "939": {
+      "part": "41677",
+      "role": "selector.crank.short_link",
+      "group": "selector.crank"
+    },
+    "940": {
+      "part": "32062",
+      "role": "selector.crank.knee_axle",
+      "group": "selector.crank"
+    },
+    "941": {
+      "part": "32062",
+      "role": "selector.crank.roller_axle",
+      "group": "selector.crank"
+    },
+    "942": {
+      "part": "4185",
+      "role": "selector.crank.roller",
+      "group": "selector.crank"
+    }
+  },
+  "geometry": {
+    "drive": {
+      "pivot": [
+        -550,
+        -134,
+        100
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "inputTeeth": 24,
+      "cycleTeeth": 40,
+      "shaftHeight": 134
+    },
+    "program": {
+      "rows": {
+        "A1": {
+          "beam": 328,
+          "pinIndices": {
+            "B": 329
+          }
+        },
+        "A0": {
+          "beam": 330,
+          "pinIndices": {
+            "A": 331
+          }
+        },
+        "Ab": {
+          "beam": 332,
+          "pinIndices": {
+            "0": 333,
+            "reverse": 334,
+            "C": 335
+          }
+        },
+        "B1": {
+          "beam": 336,
+          "pinIndices": {
+            "A": 337
+          }
+        },
+        "B0": {
+          "beam": 338,
+          "pinIndices": {
+            "B": 339
+          }
+        },
+        "Bb": {
+          "beam": 340,
+          "pinIndices": {
+            "1": 341,
+            "reverse": 342,
+            "C": 343
+          }
+        },
+        "C1": {
+          "beam": 344,
+          "pinIndices": {
+            "reverse": 345,
+            "C": 346
+          }
+        },
+        "C0": {
+          "beam": 347,
+          "pinIndices": {
+            "reverse": 348,
+            "C": 349
+          }
+        },
+        "Cb": {
+          "beam": 350,
+          "pinIndices": {
+            "A": 351
+          }
+        }
+      },
+      "columns": [
+        "1",
+        "0",
+        "b",
+        "reverse",
+        "A",
+        "B",
+        "C"
+      ],
+      "x0": -340,
+      "columnPitch": 20,
+      "rowPitch": 24,
+      "selectedHammerHeight": 374,
+      "boardZ": 40,
+      "initialState": "A",
+      "initialRow": "A1"
+    },
+    "hammers": {
+      "indices": [
+        381,
+        383,
+        385,
+        387,
+        389,
+        391,
+        393
+      ],
+      "pivot": [
+        -280,
+        -310,
+        -10
+      ],
+      "axis": [
+        1,
+        0,
+        0
+      ],
+      "tipHeight": 370,
+      "freeTravelFacesZ": [
+        10,
+        30
+      ]
+    },
+    "hammerDrive": {
+      "groundPivot": [
+        -430,
+        -310.0,
+        -10.0
+      ],
+      "driverPivot": [
+        -395,
+        -134,
+        100
+      ],
+      "crankPin": [
+        -410,
+        -116.67949192431122,
+        90.0
+      ],
+      "rockerPin": [
+        -420,
+        -300.10116067103496,
+        169.727607728861
+      ],
+      "rodLength": 200,
+      "crankRadius": 20,
+      "rockerRadius": 180,
+      "restAngleDegrees": -3.152488790978464,
+      "limits": "The return bail is crank driven. Free hammer fall, output latches and their feedback are untested."
+    },
+    "tape": {
+      "endAngles": [
+        -180,
+        180
+      ],
+      "drums": [
+        {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "centre": [
+            -390,
+            -6,
+            -130
+          ],
+          "axle": 643,
+          "rim": 644,
+          "tyre": 645
+        },
+        {
+          "axis": [
+            0,
+            0,
+            1
+          ],
+          "centre": [
+            390,
+            -6,
+            -130
+          ],
+          "axle": 654,
+          "rim": 655,
+          "tyre": 656
+        }
+      ],
+      "cells": [
+        {
+          "cell": 0,
+          "symbol": "b",
+          "angle": -157.5,
+          "center": [
+            -417.7163859753386,
+            65.80705281421251,
+            -130.0
+          ],
+          "clip": 410,
+          "bar": 411,
+          "housings": [
+            413,
+            414
+          ],
+          "peg": 416,
+          "tips": [
+            417,
+            418
+          ],
+          "hingeAxes": [
+            [
+              -390.0,
+              77.28755578516521,
+              -130.0
+            ],
+            [
+              -445.4327719506772,
+              54.32654984325981,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 1,
+          "symbol": "b",
+          "angle": -112.5,
+          "center": [
+            -456.91327492162986,
+            26.61016386792121,
+            -130.0
+          ],
+          "clip": 419,
+          "bar": 420,
+          "housings": [
+            422,
+            423
+          ],
+          "peg": 425,
+          "tips": [
+            426,
+            427
+          ],
+          "hingeAxes": [
+            [
+              -445.4327719506772,
+              54.32654984325981,
+              -130.0
+            ],
+            [
+              -468.3937778925826,
+              -1.1062221074173948,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 2,
+          "symbol": "b",
+          "angle": -67.5,
+          "center": [
+            -456.91327492162986,
+            -28.822608082756,
+            -130.0
+          ],
+          "clip": 428,
+          "bar": 429,
+          "housings": [
+            431,
+            432
+          ],
+          "peg": 434,
+          "tips": [
+            435,
+            436
+          ],
+          "hingeAxes": [
+            [
+              -468.3937778925826,
+              -1.1062221074173948,
+              -130.0
+            ],
+            [
+              -445.4327719506772,
+              -56.5389940580946,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 3,
+          "symbol": "b",
+          "angle": -22.5,
+          "center": [
+            -417.7163859753386,
+            -68.0194970290473,
+            -130.0
+          ],
+          "clip": 437,
+          "bar": 438,
+          "housings": [
+            440,
+            441
+          ],
+          "peg": 443,
+          "tips": [
+            444,
+            445
+          ],
+          "hingeAxes": [
+            [
+              -445.4327719506772,
+              -56.5389940580946,
+              -130.0
+            ],
+            [
+              -390.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 4,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            -360.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 446,
+          "bar": 447,
+          "housings": [
+            449,
+            450
+          ],
+          "peg": 452,
+          "tips": [
+            453,
+            454
+          ],
+          "hingeAxes": [
+            [
+              -390.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              -330.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 5,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            -300.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 455,
+          "bar": 456,
+          "housings": [
+            458,
+            459
+          ],
+          "peg": 461,
+          "tips": [
+            462,
+            463
+          ],
+          "hingeAxes": [
+            [
+              -330.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              -270.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 6,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            -240.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 464,
+          "bar": 465,
+          "housings": [
+            467,
+            468
+          ],
+          "peg": 470,
+          "tips": [
+            471,
+            472
+          ],
+          "hingeAxes": [
+            [
+              -270.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              -210.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 7,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            -180.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 473,
+          "bar": 474,
+          "housings": [
+            476,
+            477
+          ],
+          "peg": 479,
+          "tips": [
+            480,
+            481
+          ],
+          "hingeAxes": [
+            [
+              -210.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              -150.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 8,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            -120.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 482,
+          "bar": 483,
+          "housings": [
+            485,
+            486
+          ],
+          "peg": 488,
+          "tips": [
+            489,
+            490
+          ],
+          "hingeAxes": [
+            [
+              -150.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              -90.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 9,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            -60.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 491,
+          "bar": 492,
+          "housings": [
+            494,
+            495
+          ],
+          "peg": 497,
+          "tips": [
+            498,
+            499
+          ],
+          "hingeAxes": [
+            [
+              -90.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              -30.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 10,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            0.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 500,
+          "bar": 501,
+          "housings": [
+            503,
+            504
+          ],
+          "peg": 506,
+          "tips": [
+            507,
+            508
+          ],
+          "hingeAxes": [
+            [
+              -30.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              30.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 11,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            60.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 509,
+          "bar": 510,
+          "housings": [
+            512,
+            513
+          ],
+          "peg": 515,
+          "tips": [
+            516,
+            517
+          ],
+          "hingeAxes": [
+            [
+              30.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              90.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 12,
+          "symbol": "1",
+          "angle": 0,
+          "center": [
+            120.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 518,
+          "bar": 519,
+          "housings": [
+            521,
+            522
+          ],
+          "peg": 524,
+          "tips": [
+            525,
+            526
+          ],
+          "hingeAxes": [
+            [
+              90.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              150.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 13,
+          "symbol": "0",
+          "angle": 0,
+          "center": [
+            180.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 527,
+          "bar": 528,
+          "housings": [
+            530,
+            531
+          ],
+          "peg": 533,
+          "tips": [
+            534,
+            535
+          ],
+          "hingeAxes": [
+            [
+              150.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              210.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 14,
+          "symbol": "1",
+          "angle": 0,
+          "center": [
+            240.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 536,
+          "bar": 537,
+          "housings": [
+            539,
+            540
+          ],
+          "peg": 542,
+          "tips": [
+            543,
+            544
+          ],
+          "hingeAxes": [
+            [
+              210.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              270.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 15,
+          "symbol": "1",
+          "angle": 0,
+          "center": [
+            300.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 545,
+          "bar": 546,
+          "housings": [
+            548,
+            549
+          ],
+          "peg": 551,
+          "tips": [
+            552,
+            553
+          ],
+          "hingeAxes": [
+            [
+              270.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              330.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 16,
+          "symbol": "b",
+          "angle": 0,
+          "center": [
+            360.0,
+            -79.5,
+            -130.0
+          ],
+          "clip": 554,
+          "bar": 555,
+          "housings": [
+            557,
+            558
+          ],
+          "peg": 560,
+          "tips": [
+            561,
+            562
+          ],
+          "hingeAxes": [
+            [
+              330.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              390.0,
+              -79.5,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 17,
+          "symbol": "b",
+          "angle": 22.5,
+          "center": [
+            417.7163859753386,
+            -68.0194970290473,
+            -130.0
+          ],
+          "clip": 563,
+          "bar": 564,
+          "housings": [
+            566,
+            567
+          ],
+          "peg": 569,
+          "tips": [
+            570,
+            571
+          ],
+          "hingeAxes": [
+            [
+              390.0,
+              -79.5,
+              -130.0
+            ],
+            [
+              445.4327719506772,
+              -56.5389940580946,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 18,
+          "symbol": "b",
+          "angle": 67.5,
+          "center": [
+            456.91327492162986,
+            -28.822608082756,
+            -130.0
+          ],
+          "clip": 572,
+          "bar": 573,
+          "housings": [
+            575,
+            576
+          ],
+          "peg": 578,
+          "tips": [
+            579,
+            580
+          ],
+          "hingeAxes": [
+            [
+              445.4327719506772,
+              -56.5389940580946,
+              -130.0
+            ],
+            [
+              468.39377789258253,
+              -1.1062221074173948,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 19,
+          "symbol": "b",
+          "angle": 112.5,
+          "center": [
+            456.91327492162986,
+            26.61016386792121,
+            -130.0
+          ],
+          "clip": 581,
+          "bar": 582,
+          "housings": [
+            584,
+            585
+          ],
+          "peg": 587,
+          "tips": [
+            588,
+            589
+          ],
+          "hingeAxes": [
+            [
+              468.39377789258253,
+              -1.1062221074173948,
+              -130.0
+            ],
+            [
+              445.4327719506772,
+              54.32654984325981,
+              -130.0
+            ]
+          ]
+        },
+        {
+          "cell": 20,
+          "symbol": "b",
+          "angle": 157.5,
+          "center": [
+            417.7163859753386,
+            65.80705281421251,
+            -130.0
+          ],
+          "clip": 590,
+          "bar": 591,
+          "housings": [
+            593,
+            594
+          ],
+          "peg": 596,
+          "tips": [
+            597,
+            598
+          ],
+          "hingeAxes": [
+            [
+              445.4327719506772,
+              54.32654984325981,
+              -130.0
+            ],
+            [
+              390.0,
+              77.28755578516521,
+              -130.0
+            ]
+          ]
+        }
+      ],
+      "count": 21,
+      "headIndex": 12,
+      "pitch": 60,
+      "direction": "increasing cell index is head-right; tape feeds left",
+      "symbolAxis": [
+        0,
+        0,
+        1
+      ],
+      "zeroZ": -130,
+      "symbolOffsets": {
+        "b": -20,
+        "0": 0,
+        "1": 20
+      }
+    },
+    "reader": {
+      "headCell": 12,
+      "sensingZ": [
+        -190,
+        -70
+      ],
+      "sensorContactHeight": 110,
+      "camX": 100,
+      "datumTopHeight": 82,
+      "datumPart": "87994",
+      "transmissionAxis": [
+        1,
+        0,
+        0
+      ],
+      "reverser": {
+        "pivot": [
+          -110,
+          -190,
+          10
+        ],
+        "input": [
+          -120,
+          -230,
+          10
+        ],
+        "output": [
+          -120,
+          -70,
+          10
+        ],
+        "inputArm": 40,
+        "outputArm": 120
+      },
+      "compliance": {
+        "part": 707,
+        "top": [
+          40,
+          -254,
+          -54.50165564729251
+        ],
+        "bottom": [
+          40,
+          -174,
+          -130
+        ],
+        "freeLength": 110,
+        "floatingPivot": [
+          20,
+          -174,
+          -10
+        ]
+      }
+    },
+    "writer": {
+      "center": [
+        120,
+        -102,
+        -130
+      ],
+      "axis": [
+        0,
+        0,
+        1
+      ],
+      "targetsZ": {
+        "b": -150,
+        "0": -130,
+        "1": -110
+      },
+      "camX": [
+        160,
+        190
+      ],
+      "actuation": "The opposing plungers are operated externally. Their selectable clutches and hammer connections are absent."
+    },
+    "mover": {
+      "crankAxis": [
+        0,
+        0,
+        1
+      ],
+      "centre": [
+        450,
+        -134,
+        -40
+      ],
+      "phaseClutch": {
+        "forwardPin": [
+          320,
+          -174,
+          10
+        ],
+        "reversePin": [
+          340,
+          -174,
+          10
+        ]
+      },
+      "offsetPin": [
+        421.02222521132796,
+        -141.7645713530756,
+        -50.0
+      ],
+      "crankRadius": 30,
+      "nominalTravel": 60,
+      "actuation": "The shifter is crank-driven. A removable pin selects the forward or reverse rocker. The catch requires external engagement and release."
+    },
+    "selector": {
+      "stateSled": "selector.state",
+      "symbolSled": "selector.data",
+      "boardGroup": "board.moving",
+      "crankGroup": "selector.crank",
+      "shoe": 937,
+      "wheel": 942,
+      "readerEye": 897,
+      "landings": {
+        "A1": 836,
+        "A0": 839,
+        "Ab": 843,
+        "B1": 848,
+        "B0": 854,
+        "Bb": 861,
+        "C1": 869,
+        "C0": 878,
+        "Cb": 888
+      },
+      "shaft": [
+        -355,
+        -134,
+        100
+      ],
+      "wheelCenter": [
+        -327,
+        -34,
+        100
+      ],
+      "stateOffsetsX": [
+        0,
+        -20,
+        -40
+      ],
+      "symbolOffsetsZ": {
+        "1": 0,
+        "0": -20,
+        "b": -40
+      },
+      "rowPitch": 24,
+      "landingHeightA1": 64,
+      "followerRailGap": [
+        90,
+        110
+      ],
+      "memory": {
+        "bolt": 930,
+        "collar": 932,
+        "tongue": 921,
+        "fork": 929,
+        "pickupHeight": 186.5,
+        "latchGroup": "selector.latch"
+      },
+      "idealWheelRadius": 30,
+      "idealLiftAtCrest": 198.2842712474619
+    }
+  }
+}

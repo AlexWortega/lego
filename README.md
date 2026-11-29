@@ -1,10 +1,12 @@
 # Build LEGO models from the sets you own
 
-## [Mechanical Turing machine](projects/mechanical-turing-machine/README.md)
+## [Ridel’s mechanical Turing machine in LEGO](projects/ridel-turing-machine/README.md)
 
-Turn the crank to drive an eight-cell tape past a mechanical read stop and a writing wedge. Swap the two head fixtures to erase a run of ones or mark a run of zeros in either direction. The first opposite bit stops the crank.
+A hinged tape carries three-position pegs past two feelers. Seven hammers read a removable program board with nine rows, one per state and symbol. Explore the lift, change the program pins and watch a binary increment. The project includes the CAD reconstruction, a working program simulator and measurements of which motions the LEGO mechanism can transmit.
 
-[![Hand-cranked LEGO machine with a sliding eight-cell tape, red read stop and yellow writing wedge](projects/mechanical-turing-machine/preview.png)](projects/mechanical-turing-machine/README.md)
+[![LEGO interpretation of Richard Ridel’s machine with an upright program board and hinged tape](projects/ridel-turing-machine/preview.png)](projects/ridel-turing-machine/README.md)
+
+[Download the model, renders and offline viewers](https://raw.githubusercontent.com/AlexWortega/lego/main/projects/ridel-turing-machine.zip) · [Earlier single-state machine](projects/mechanical-turing-machine/README.md) · [Install the Mecabricks Workbench plugin](plugins/mecabricks-workbench/README.md)
 
 This repository gives Codex a local parts catalog, builder and checker. Try “Build a harbor crane from one 10696 and two 11001 sets, save the model and show me the render.” The output includes an LDraw model with assembly steps, a bill of materials, a validation report and a PNG.
 

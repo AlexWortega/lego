@@ -1,0 +1,20 @@
+{
+  "name": "mecabricks-local",
+  "interface": {
+    "displayName": "Mecabricks Local"
+  },
+  "plugins": [
+    {
+      "name": "mecabricks-workbench",
+      "source": {
+        "source": "local",
+        "path": "./plugins/mecabricks-workbench"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Creativity"
+    }
+  ]
+}

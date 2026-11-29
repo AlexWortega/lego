@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""Run the workbench CLI in its checkout, or stream an LDraw audit to eva01."""
+
+import argparse
+import json
+import os
+from pathlib import Path
+import shlex
+import subprocess
+import sys
+
+
+def checkout():
+    def is_checkout(path):
+        return (path / "lego.py").is_file() and (path / "brickwork").is_dir() and (path / "lego").is_file()
+
+    override = os.environ.get("MECABRICKS_ROOT")
+    if override:
+        root = Path(override).expanduser().resolve()
+        if is_checkout(root):
+            return root
+        raise SystemExit(f"MECABRICKS_ROOT does not point to the LEGO checkout: {root}")
+    for root in Path(__file__).resolve().parents:
+        if is_checkout(root):
+            return root
+    try:
+        listing = subprocess.check_output(["codex", "plugin", "marketplace", "list", "--json"], text=True)
+        for entry in json.loads(listing)["marketplaces"]:
+            if entry["name"] == "mecabricks-local" and is_checkout(Path(entry["root"])):
+                return Path(entry["root"])
+    except (OSError, subprocess.CalledProcessError, ValueError, KeyError):
+        pass
+    raise SystemExit("Cannot locate the workbench checkout. Set MECABRICKS_ROOT to its absolute path.")
+
+
+def eva01(argv):
+    parser = argparse.ArgumentParser(prog="lego --eva01")
+    commands = parser.add_subparsers(dest="command", required=True)
+    for name in ("inspect", "connections", "mechanism"):
+        command = commands.add_parser(name)
+        command.add_argument("model", type=Path)
+        if name == "inspect":
+            command.add_argument("--issues", type=int)
+        elif name == "connections":
+            command.add_argument("--part", type=int)
+            command.add_argument("--full", action="store_true")
+        else:
+            command.add_argument("--compact", action="store_true")
+            command.add_argument("--sweep", action="store_true")
+    args = parser.parse_args(argv)
+    if args.model.suffix.lower() not in {".mpd", ".ldr"}:
+        parser.error("Supply a self-contained .ldr or .mpd model")
+
+    target = "/tmp/model" + args.model.suffix.lower()
+    options = []
+    for key, value in vars(args).items():
+        if key in {"model", "command"} or value is False or value is None:
+            continue
+        options.append("--" + key)
+        if value is not True:
+            options.append(str(value))
+    run = ["docker", "--host", "unix:///run/lego-bench-docker.sock", "run", "--rm", "-i",
+           "--network", "none", "--entrypoint", "sh", "brickwork-sol:2", "-ec",
+           'target=$1; action=$2; shift 2; cat > "$target"; exec /opt/lego/lego "$action" "$target" "$@"', "lego", target,
+           args.command, *options]
+    try:
+        with args.model.open("rb") as source:
+            return subprocess.run(["ssh", "-T", "-o", "BatchMode=yes", "-o", "ConnectTimeout=10",
+                                   "eva01", shlex.join(run)], stdin=source).returncode
+    except OSError as exc:
+        parser.exit(1, f"{exc}\n")
+
+
+if __name__ == "__main__":
+    args = sys.argv[1:]
+    if args[:1] == ["--eva01"]:
+        sys.exit(eva01(args[1:]))
+    root = checkout()
+    if args == ["--repo"]:
+        print(root)
+    else:
+        os.execv(str(root / "lego"), [str(root / "lego"), *args])

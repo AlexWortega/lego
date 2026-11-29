@@ -1,0 +1,1472 @@
+{
+  "cam_followers": {
+    "reader": {
+      "cam": 322,
+      "follower": 670,
+      "shaft_angle_step_deg": 5,
+      "lever_angle_step_deg": 0.25,
+      "samples": 72,
+      "achieved_contacts": 72,
+      "minimum_follower_angle_deg": -11.5,
+      "maximum_follower_angle_deg": 9.25,
+      "contact_profile_deg": [
+        -8.5,
+        -9.75,
+        -10.5,
+        -11.0,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.25,
+        -11.0,
+        -10.5,
+        -9.75,
+        -9.0,
+        -8.25,
+        -7.25,
+        -6.25,
+        -5.25,
+        -4.25,
+        -3.0,
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.75,
+        2.75,
+        3.75,
+        4.5,
+        5.25,
+        6.0,
+        6.75,
+        7.5,
+        8.0,
+        8.5,
+        8.75,
+        9.0,
+        9.25,
+        9.25,
+        9.25,
+        9.0,
+        8.75,
+        8.0,
+        7.5,
+        6.5,
+        5.5,
+        4.5,
+        3.0,
+        1.5,
+        0.0,
+        -1.75,
+        -3.5,
+        -5.25,
+        -7.0
+      ]
+    },
+    "writer.front": {
+      "cam": 323,
+      "follower": 671,
+      "shaft_angle_step_deg": 5,
+      "lever_angle_step_deg": 0.25,
+      "samples": 72,
+      "achieved_contacts": 72,
+      "minimum_follower_angle_deg": -11.5,
+      "maximum_follower_angle_deg": 9.25,
+      "contact_profile_deg": [
+        -5.25,
+        -4.25,
+        -3.25,
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.75,
+        2.75,
+        3.75,
+        4.5,
+        5.25,
+        6.0,
+        6.75,
+        7.5,
+        8.0,
+        8.5,
+        8.75,
+        9.0,
+        9.25,
+        9.25,
+        9.25,
+        9.0,
+        8.75,
+        8.0,
+        7.5,
+        6.5,
+        5.5,
+        4.5,
+        3.0,
+        1.5,
+        0.0,
+        -1.75,
+        -3.5,
+        -5.25,
+        -7.0,
+        -8.5,
+        -9.75,
+        -10.5,
+        -11.0,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.25,
+        -11.0,
+        -10.5,
+        -9.75,
+        -9.0,
+        -8.25,
+        -7.25,
+        -6.25
+      ]
+    },
+    "writer.rear": {
+      "cam": 324,
+      "follower": 672,
+      "shaft_angle_step_deg": 5,
+      "lever_angle_step_deg": 0.25,
+      "samples": 72,
+      "achieved_contacts": 72,
+      "minimum_follower_angle_deg": -11.5,
+      "maximum_follower_angle_deg": 9.25,
+      "contact_profile_deg": [
+        -8.5,
+        -9.75,
+        -10.5,
+        -11.0,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.25,
+        -11.0,
+        -10.5,
+        -9.75,
+        -9.0,
+        -8.25,
+        -7.25,
+        -6.25,
+        -5.25,
+        -4.25,
+        -3.25,
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.75,
+        2.75,
+        3.75,
+        4.5,
+        5.25,
+        6.0,
+        6.75,
+        7.5,
+        8.0,
+        8.5,
+        8.75,
+        9.0,
+        9.25,
+        9.25,
+        9.25,
+        9.0,
+        8.75,
+        8.0,
+        7.5,
+        6.5,
+        5.5,
+        4.5,
+        3.0,
+        1.5,
+        0.0,
+        -1.75,
+        -3.5,
+        -5.25,
+        -7.0
+      ]
+    },
+    "mover.forward": {
+      "cam": 325,
+      "follower": 673,
+      "shaft_angle_step_deg": 5,
+      "lever_angle_step_deg": 0.25,
+      "samples": 72,
+      "achieved_contacts": 72,
+      "minimum_follower_angle_deg": -11.5,
+      "maximum_follower_angle_deg": 9.25,
+      "contact_profile_deg": [
+        -8.5,
+        -9.75,
+        -10.5,
+        -11.0,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.25,
+        -11.0,
+        -10.5,
+        -9.75,
+        -9.0,
+        -8.25,
+        -7.25,
+        -6.25,
+        -5.25,
+        -4.25,
+        -3.25,
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.75,
+        2.75,
+        3.75,
+        4.5,
+        5.25,
+        6.0,
+        6.75,
+        7.5,
+        8.0,
+        8.5,
+        8.75,
+        9.0,
+        9.25,
+        9.25,
+        9.25,
+        9.0,
+        8.75,
+        8.0,
+        7.5,
+        6.5,
+        5.5,
+        4.5,
+        3.0,
+        1.5,
+        0.0,
+        -1.75,
+        -3.5,
+        -5.25,
+        -7.0
+      ]
+    },
+    "mover.reverse": {
+      "cam": 326,
+      "follower": 674,
+      "shaft_angle_step_deg": 5,
+      "lever_angle_step_deg": 0.25,
+      "samples": 72,
+      "achieved_contacts": 72,
+      "minimum_follower_angle_deg": -11.5,
+      "maximum_follower_angle_deg": 9.25,
+      "contact_profile_deg": [
+        -5.25,
+        -4.25,
+        -3.25,
+        -2.0,
+        -1.0,
+        0.0,
+        1.0,
+        1.75,
+        2.75,
+        3.75,
+        4.5,
+        5.25,
+        6.0,
+        6.75,
+        7.5,
+        8.0,
+        8.5,
+        8.75,
+        9.0,
+        9.25,
+        9.25,
+        9.25,
+        9.0,
+        8.75,
+        8.0,
+        7.5,
+        6.5,
+        5.5,
+        4.5,
+        3.0,
+        1.5,
+        0.0,
+        -1.75,
+        -3.5,
+        -5.25,
+        -7.0,
+        -8.5,
+        -9.75,
+        -10.5,
+        -11.0,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.5,
+        -11.25,
+        -11.0,
+        -10.5,
+        -9.75,
+        -9.0,
+        -8.25,
+        -7.25,
+        -6.25
+      ]
+    }
+  },
+  "compliant_reader": {
+    "scope": "Use the coordinates of the two real shock eye sockets. At neutral, cap the passive carrier angle at first peg contact while the driving rocker continues to cam crest. The result is required eye compression. Spring rate, load sharing, preload and automatic data-slide indexing are unmeasured.",
+    "spring_part": "76138",
+    "spring_index": 716,
+    "rest_eye_spacing_ldu": 110.0,
+    "neutral_carrier_stop_deg": 7.1,
+    "drive_crest_deg": 9.25,
+    "minimum_required_eye_spacing_ldu": 106.711,
+    "maximum_required_compression_ldu": 3.289,
+    "maximum_required_extension_ldu": 0.0,
+    "neutral_contacts_both_feelers": true
+  },
+  "indexed_reader": {
+    "scope": "Across the measured cam rise, seat the neutral carrier against both feelers. For b/1 find the smallest free differential tilt that avoids both the peg and the two fixed datum stops. Shorten the spring when the two rests prevent further descent. Close the first rod, fixed reversing lever and second rod onto the guided output axle. Move the state-A data tray with that axle. Test against the stationary frame in the linkage envelope. The elevator and the deforming spring body are excluded; force, detents and feedback remain unmeasured.",
+    "symbols": {
+      "b": {
+        "posed_samples": 51,
+        "crest_feeler_clearance": {
+          "front": {
+            "to_peg_mesh_ldu": 0.106,
+            "to_datum_mesh_ldu": 9.011
+          },
+          "rear": {
+            "to_peg_mesh_ldu": 9.509,
+            "to_datum_mesh_ldu": 0.018
+          }
+        },
+        "crest_shock_compression_ldu": 0.076,
+        "carrier_angle_at_crest_deg": 9.2,
+        "expected_samples": 51,
+        "output_z_ldu": -40.878,
+        "requested_z_ldu": -40,
+        "error_ldu": -0.878,
+        "differential_tilt_deg": -4.3,
+        "interferences": {}
+      },
+      "0": {
+        "posed_samples": 51,
+        "crest_feeler_clearance": {
+          "front": {
+            "to_peg_mesh_ldu": 0.031,
+            "to_datum_mesh_ldu": 8.881
+          },
+          "rear": {
+            "to_peg_mesh_ldu": 0.255,
+            "to_datum_mesh_ldu": 8.881
+          }
+        },
+        "crest_shock_compression_ldu": 3.443,
+        "carrier_angle_at_crest_deg": 7.0,
+        "expected_samples": 51,
+        "output_z_ldu": -18.081,
+        "requested_z_ldu": -20,
+        "error_ldu": 1.919,
+        "differential_tilt_deg": 0,
+        "interferences": {}
+      },
+      "1": {
+        "posed_samples": 51,
+        "crest_feeler_clearance": {
+          "front": {
+            "to_peg_mesh_ldu": 6.714,
+            "to_datum_mesh_ldu": 0.461
+          },
+          "rear": {
+            "to_peg_mesh_ldu": 0.026,
+            "to_datum_mesh_ldu": 8.936
+          }
+        },
+        "crest_shock_compression_ldu": 0.0,
+        "carrier_angle_at_crest_deg": 9.25,
+        "expected_samples": 51,
+        "output_z_ldu": -1.111,
+        "requested_z_ldu": 0,
+        "error_ldu": -1.111,
+        "differential_tilt_deg": 4.1,
+        "interferences": {}
+      }
+    }
+  },
+  "bevel_mesh": {
+    "input_part": 779,
+    "output_part": 780,
+    "matched_world_axes": [
+      "+X",
+      "+Z"
+    ],
+    "step_deg": 2,
+    "tests": {
+      "aligned": {
+        "samples": 181,
+        "collisions": 0,
+        "surface_clearance_ldu": [
+          0.448,
+          0.491
+        ]
+      },
+      "held_output": {
+        "samples": 181,
+        "collisions": 168
+      },
+      "half_tooth_error": {
+        "samples": 181,
+        "collisions": 181
+      }
+    }
+  },
+  "tape_hinges": {
+    "joints": 20,
+    "maximum_clip_bar_center_gap_ldu": 0.0,
+    "minimum_axis_alignment_cosine": 1.0,
+    "fold_probe": {
+      "fixed_cell": 4,
+      "moving_cell": 5,
+      "range_deg": [
+        -90,
+        90
+      ],
+      "step_deg": 5,
+      "clashing_angles_deg": [
+        -90,
+        -85,
+        -80,
+        -75,
+        -70,
+        -65,
+        -60,
+        -55,
+        -50,
+        -45,
+        -40,
+        -35,
+        -30
+      ]
+    }
+  },
+  "reader_transfer": {
+    "assumption": "Lock the spring at its free length as a rigid-link control and hold the reader follower at its sampled cam crest. The transverse beam can tip in either direction. The two rigid rods and the reversing lever use their measured pivot spacing, while the output axle stays at its measured height. Only toe-to-peg interference is tested.",
+    "peak_follower_angle_deg": 9.25,
+    "carrier_shift_ldu": [
+      -0.0,
+      19.289,
+      1.56
+    ],
+    "sweep_per_symbol": {
+      "tilt_min_deg": -25,
+      "tilt_max_deg": 25,
+      "step_deg": 0.1,
+      "poses": 501
+    },
+    "positions": {
+      "b": {
+        "clear_poses": 125,
+        "clear_tilt_range_deg": [
+          -16.7,
+          -4.3
+        ],
+        "first_clear_tilt_from_level_deg": -4.3,
+        "slider_z_at_first_clear_tilt_ldu": -40.962,
+        "required_selector_offset_ldu": -40
+      },
+      "0": {
+        "clear_poses": 0,
+        "clear_tilt_range_deg": null,
+        "first_clear_tilt_from_level_deg": null,
+        "slider_z_at_first_clear_tilt_ldu": null,
+        "required_selector_offset_ldu": -20
+      },
+      "1": {
+        "clear_poses": 95,
+        "clear_tilt_range_deg": [
+          4.1,
+          13.5
+        ],
+        "first_clear_tilt_from_level_deg": 4.1,
+        "slider_z_at_first_clear_tilt_ldu": -1.111,
+        "required_selector_offset_ldu": 0
+      }
+    }
+  },
+  "catch_contact": {
+    "assumption": "Hold the tape at the delivered pose. Translate the lowered catch along its guide. These are onsets of contact relative to park; release, detenting, and transport under load are untested.",
+    "step_ldu": 0.5,
+    "first_tape_contact": {
+      "negative_x": null,
+      "positive_x": null
+    }
+  },
+  "reader_cam_probe": {
+    "assumption": "Cam/rocker contact sets available angular travel. Carrier stays level until first contact. Springs, differential motion after contact and the selector linkage are outside this check.",
+    "peg_contacts_by_follower_angle_deg": {
+      "b": {
+        "front": 7.2,
+        "rear": null
+      },
+      "0": {
+        "front": 7.1,
+        "rear": 7.2
+      },
+      "1": {
+        "front": null,
+        "rear": 7.1
+      }
+    },
+    "matches_three_symbols": true
+  },
+  "model_sha256": "a68ce4e628e17a32c58dc2fedaa992a1af265614aa211eafcc77e0c49827e7ad",
+  "parts": 951,
+  "board": {
+    "rows": 9,
+    "holes": 63,
+    "seated_pins": 24,
+    "row_pitch_ldu": [
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0,
+      24.0
+    ],
+    "column_pitch_ldu": [
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0,
+      20.0
+    ],
+    "decoded_pins": {
+      "A1": [
+        "1",
+        "A"
+      ],
+      "A0": [
+        "0",
+        "A"
+      ],
+      "Ab": [
+        "b",
+        "reverse",
+        "B"
+      ],
+      "B1": [
+        "0",
+        "reverse",
+        "B"
+      ],
+      "B0": [
+        "1",
+        "reverse",
+        "C"
+      ],
+      "Bb": [
+        "1",
+        "reverse",
+        "C"
+      ],
+      "C1": [
+        "1",
+        "reverse",
+        "C"
+      ],
+      "C0": [
+        "0",
+        "reverse",
+        "C"
+      ],
+      "Cb": [
+        "b",
+        "A"
+      ]
+    },
+    "program_mismatches": []
+  },
+  "tape": {
+    "cells": 21,
+    "decoded_initial_tape": "bbbbbbbbbbbb1011bbbbb",
+    "initial_head": 12,
+    "matches_preset": true,
+    "indexed_center_spacing_ldu": [
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0,
+      60.0
+    ],
+    "lane_offsets_ldu": {
+      "b": -20.0,
+      "0": 0.0,
+      "1": 20.0
+    },
+    "contact_assumption": "Translate the measured shoes down and plungers inward independently. These probes do not establish the driving forces or linkage strokes.",
+    "contacts": {
+      "b": {
+        "reader_first_contact_down_ldu": {
+          "front": 14.75,
+          "rear": null
+        },
+        "writer_first_contact_inward_ldu": {
+          "front": 1.5,
+          "rear": 41.5
+        }
+      },
+      "0": {
+        "reader_first_contact_down_ldu": {
+          "front": 14.75,
+          "rear": 14.75
+        },
+        "writer_first_contact_inward_ldu": {
+          "front": 21.5,
+          "rear": 21.5
+        }
+      },
+      "1": {
+        "reader_first_contact_down_ldu": {
+          "front": null,
+          "rear": 14.75
+        },
+        "writer_first_contact_inward_ldu": {
+          "front": 41.5,
+          "rear": 1.5
+        }
+      }
+    }
+  },
+  "hammers": {
+    "window_exists": true,
+    "earliest_other_row_pin_contact_deg": 12.5,
+    "assumption": "Each board row is externally aligned to the A1 height. Each hammer pivots about the actual common axle.",
+    "sweep_interval_deg": 0.5,
+    "maximum_deg": 48,
+    "fitted_positions": 24,
+    "fitted_positions_touched": 24,
+    "latest_pin_contact_deg": 10.0,
+    "earliest_board_face_deg": 30.5,
+    "observations": [
+      {
+        "row": "A1",
+        "column": "1",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "A1",
+        "column": "0",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "A1",
+        "column": "b",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "A1",
+        "column": "reverse",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "A1",
+        "column": "A",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "A1",
+        "column": "B",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "A1",
+        "column": "C",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "A0",
+        "column": "1",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "A0",
+        "column": "0",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "A0",
+        "column": "b",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "A0",
+        "column": "reverse",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "A0",
+        "column": "A",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "A0",
+        "column": "B",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "A0",
+        "column": "C",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Ab",
+        "column": "1",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "Ab",
+        "column": "0",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "Ab",
+        "column": "b",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Ab",
+        "column": "reverse",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "Ab",
+        "column": "A",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Ab",
+        "column": "B",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "Ab",
+        "column": "C",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "B1",
+        "column": "1",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "B1",
+        "column": "0",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B1",
+        "column": "b",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B1",
+        "column": "reverse",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "B1",
+        "column": "A",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B1",
+        "column": "B",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B1",
+        "column": "C",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "B0",
+        "column": "1",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "B0",
+        "column": "0",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B0",
+        "column": "b",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B0",
+        "column": "reverse",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "B0",
+        "column": "A",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B0",
+        "column": "B",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "B0",
+        "column": "C",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "Bb",
+        "column": "1",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "Bb",
+        "column": "0",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "Bb",
+        "column": "b",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Bb",
+        "column": "reverse",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "Bb",
+        "column": "A",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Bb",
+        "column": "B",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Bb",
+        "column": "C",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "C1",
+        "column": "1",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "C1",
+        "column": "0",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "C1",
+        "column": "b",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "C1",
+        "column": "reverse",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "C1",
+        "column": "A",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 24.0
+      },
+      {
+        "row": "C1",
+        "column": "B",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "C1",
+        "column": "C",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "C0",
+        "column": "1",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "C0",
+        "column": "0",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "C0",
+        "column": "b",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "C0",
+        "column": "reverse",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "C0",
+        "column": "A",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": 12.5
+      },
+      {
+        "row": "C0",
+        "column": "B",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "C0",
+        "column": "C",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Cb",
+        "column": "1",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Cb",
+        "column": "0",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Cb",
+        "column": "b",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Cb",
+        "column": "reverse",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Cb",
+        "column": "A",
+        "fitted": true,
+        "pin_deg": 10.0,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Cb",
+        "column": "B",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      },
+      {
+        "row": "Cb",
+        "column": "C",
+        "fitted": false,
+        "pin_deg": null,
+        "row_face_deg": 30.5,
+        "other_row_pin_deg": null
+      }
+    ]
+  },
+  "mover": {
+    "crank_radius_ldu": 30.0,
+    "projected_full_stroke_ldu": 60.0,
+    "tape_pitch_ldu": 60.0,
+    "matches_one_pitch": true,
+    "nearest_rod_hole_to_pin_connector_ldu": {
+      "crank_pin": 1.0,
+      "catch_pivot": 1.0
+    }
+  },
+  "direction_setting": {
+    "scope": "Reinsert the physical command pin from the selected side with the machine stationary. Its offset from the common shaft couples exactly one rocker to the keyed hub. The test covers selection and phase; it does not connect the hub to the catch lifter.",
+    "pin_index": 826,
+    "keyed_hub_index": 825,
+    "positions": {
+      "forward": {
+        "mover.command_hub": {
+          "axis_gap_ldu": 0.0,
+          "axial_overlap_ldu": 19.614,
+          "mesh_overlap": false
+        },
+        "mover.forward.rocker": {
+          "axis_gap_ldu": 0.0,
+          "axial_overlap_ldu": 19.579,
+          "mesh_overlap": false
+        },
+        "mover.reverse.rocker": {
+          "axis_gap_ldu": 0.0,
+          "axial_overlap_ldu": 0.0,
+          "mesh_overlap": false
+        }
+      },
+      "reverse": {
+        "mover.command_hub": {
+          "axis_gap_ldu": 0.0,
+          "axial_overlap_ldu": 19.613,
+          "mesh_overlap": false
+        },
+        "mover.forward.rocker": {
+          "axis_gap_ldu": 0.0,
+          "axial_overlap_ldu": 0.0,
+          "mesh_overlap": false
+        },
+        "mover.reverse.rocker": {
+          "axis_gap_ldu": 0.0,
+          "axial_overlap_ldu": 19.584,
+          "mesh_overlap": false
+        }
+      }
+    },
+    "matched_follower_phase_deg": 180,
+    "maximum_error_after_phase_shift_deg": 0.0
+  },
+  "mover_sweep": {
+    "assumption": "Co-rotate the bevel gears at 1:1. Constrain the catch pivot to the horizontal line through its rest position. Preserve the connecting rod pivot spacing. Check the crank, rod and carriage against each other and the occupied stationary frame. Tape and cam/follower engagements are tested separately.",
+    "angle_step_deg": 2,
+    "samples": 181,
+    "parts_in_region": 68,
+    "rod_pivot_spacing_ldu": 120.0,
+    "slider_x_range_ldu": [
+      300.006,
+      359.997
+    ],
+    "sampled_stroke_ldu": 59.991,
+    "interferences": {}
+  },
+  "manual_writer": {
+    "scope": "Externally push the required rod, then translate the peg and collars with the rod after first mesh contact. The other rod remains retracted and the reader lifted. The commanded travel tests carrier/collar clearance for all three locations; force, retention and automatic channel selection are untested.",
+    "cases": {
+      "b\u2192b": {
+        "plunger": null,
+        "take_up_ldu": 0.0,
+        "commanded_stroke_ldu": 0.0,
+        "peg_travel_ldu": 0,
+        "interferences": {}
+      },
+      "b\u21920": {
+        "plunger": "front",
+        "take_up_ldu": 1.002,
+        "commanded_stroke_ldu": 21.002,
+        "peg_travel_ldu": 20,
+        "interferences": {}
+      },
+      "b\u21921": {
+        "plunger": "front",
+        "take_up_ldu": 1.002,
+        "commanded_stroke_ldu": 41.002,
+        "peg_travel_ldu": 40,
+        "interferences": {}
+      },
+      "0\u2192b": {
+        "plunger": "rear",
+        "take_up_ldu": 21.002,
+        "commanded_stroke_ldu": 41.002,
+        "peg_travel_ldu": -20,
+        "interferences": {}
+      },
+      "0\u21920": {
+        "plunger": null,
+        "take_up_ldu": 0.0,
+        "commanded_stroke_ldu": 0.0,
+        "peg_travel_ldu": 0,
+        "interferences": {}
+      },
+      "0\u21921": {
+        "plunger": "front",
+        "take_up_ldu": 21.002,
+        "commanded_stroke_ldu": 41.002,
+        "peg_travel_ldu": 20,
+        "interferences": {}
+      },
+      "1\u2192b": {
+        "plunger": "rear",
+        "take_up_ldu": 1.002,
+        "commanded_stroke_ldu": 41.002,
+        "peg_travel_ldu": -40,
+        "interferences": {}
+      },
+      "1\u21920": {
+        "plunger": "rear",
+        "take_up_ldu": 1.002,
+        "commanded_stroke_ldu": 21.002,
+        "peg_travel_ldu": -20,
+        "interferences": {}
+      },
+      "1\u21921": {
+        "plunger": null,
+        "take_up_ldu": 0.0,
+        "commanded_stroke_ldu": 0.0,
+        "peg_travel_ldu": 0,
+        "interferences": {}
+      }
+    },
+    "clear_cases": 9
+  },
+  "demonstration_tape_motion": {
+    "scope": "Use the decoded physical board for each turn. After the prescribed write, move all 21 cells on the measured straight sections and circular returns, with clip/bar joints coincident at every fraction. Lift the reader to its measured cam trough and remove the catch from the tape path during this clearance test. The test prescribes the tape position and does not measure feeding force.",
+    "turns": 10,
+    "samples": 90,
+    "poses_per_turn": 9,
+    "reader_raised_deg": -11.5,
+    "head_indices": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      15,
+      14,
+      13,
+      12,
+      11,
+      12
+    ],
+    "final_tape": "bbbbbbbbbbbb1100bbbbb",
+    "frame_parts_in_envelope": 182,
+    "interferences": {},
+    "obstructed_head_positions": [],
+    "lowest_tape_y_ldu": 119.038,
+    "feet_y_ldu": 159.75,
+    "nearest_hinge_to_tyre_mesh_ldu": {
+      "654": {
+        "part": "15413",
+        "poses": 41,
+        "minimum": 0.604,
+        "maximum": 1.832
+      },
+      "665": {
+        "part": "15413",
+        "poses": 41,
+        "minimum": 0.604,
+        "maximum": 6.501
+      }
+    },
+    "clearance_below_feet_mm": 0.0,
+    "tape_to_flat_floor_clearance_mm": 16.29
+  },
+  "full_strip_clearance": {
+    "scope": "Translate the delivered tape from its start to the last cell, back to the first, then home. All pegs retain their initial positions. The prescribed path uses the same guides and parked head as the increment clearance check.",
+    "cells": 21,
+    "turns": 40,
+    "samples": 360,
+    "obstructed_head_positions": [],
+    "interferences": {},
+    "tape_to_flat_floor_clearance_mm": 16.29
+  },
+  "regression_checks": {
+    "physical_board_decodes_to_program": true,
+    "registered_hammers_distinguish_fitted_and_empty_holes": true,
+    "physical_tape_matches_input": true,
+    "every_flat_cell_on_60_ldu_pitch": true,
+    "all_clip_bar_axes_align": true,
+    "read_contacts_distinguish_three_symbols": true,
+    "all_five_cam_profiles_meet_followers": true,
+    "paired_bevel_rotation_clears_and_fault_controls_hit": true,
+    "crank_throw_equals_one_cell": true
+  }
+}

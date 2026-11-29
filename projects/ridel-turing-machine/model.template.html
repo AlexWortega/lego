@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ridel machine · 3D workbench</title><style>
+*{box-sizing:border-box}body{color:#222c30;background:#f5f3ec;font:16px/1.45 system-ui;margin:0}main{max-width:1300px;margin:auto;padding:1rem clamp(1rem,4vw,3rem)}header{display:flex;align-items:baseline;justify-content:space-between;gap:1rem;flex-wrap:wrap}h1{font-size:clamp(1.5rem,3vw,2.5rem);font-weight:650;letter-spacing:-.045em}a{color:#415724}canvas{display:block;touch-action:none;width:100%;height:min(63vh,650px);min-height:280px;background:radial-gradient(ellipse at 50% 55%,#edeae0,#ccc8b9);border:1px solid #b7b4a7;border-radius:8px}fieldset{display:flex;align-items:center;gap:1.1rem;flex-wrap:wrap;border:0;margin:1rem 0;padding:0}label{display:flex;align-items:center;gap:.6rem}output{font:14px monospace}select,button{font:inherit;padding:.35rem .6rem}p{margin:.6rem 0}details{margin:1.2rem 0;color:#515653}pre{white-space:pre-wrap}.caption{font-size:.9rem;color:#4e5855}#error{color:#822c1a}</style></head>
+<body><main><header><h1>Mechanical Turing machine</h1><a href="machine.html">Run the pin-board simulator ↗</a></header>
+<canvas id="canvas" aria-label="Interactive three-dimensional model"></canvas><div id="error" role="alert"></div>
+<fieldset><label>View <select id="view"><option value="full">Complete assembly</option><option value="replay">Binary increment replay</option><option value="lift">Address elevator</option><option value="reader">Reader and writer</option><option value="mover">Tape mover</option></select></label>
+<label class="controls">Landing <select id="row"></select></label><label class="controls">Camshaft <input type="range" min="0" max="360" value="0" id="angle"><output id="deg">0°</output></label>
+<span id="playbar" hidden><button type="button" id="phase">Next phase</button> <button type="button" id="run">Play</button> <button type="button" id="restart">Rewind</button></span><button type="button" id="home">Reset camera</button></fieldset><p id="desc"></p><p class="caption">Drag to rotate. Scroll or pinch to zoom.</p>
+<details><summary>Part geometry credits</summary><pre>__CREDITS__</pre></details></main>
+<script id="model-data" type="application/json">__SCENE__</script><script>
+__ENGINE__
+const library=JSON.parse(document.getElementById("model-data").textContent),el=id=>document.getElementById(id),canvas=el("canvas");
+const gl=canvas.getContext("webgl2",{alpha:true,antialias:true,preserveDrawingBuffer:true});
+const vertex=`#version 300 es
+in vec3 point;
+uniform mat3 rotation, camera;
+uniform vec3 offset, origin;
+uniform vec3 scale;
+out vec3 world;
+void main(){world=rotation*(point/32.)+offset;gl_Position=vec4((camera*(world-origin))*scale,1.0);}`;
+const fragment=`#version 300 es
+precision highp float;
+in vec3 world;
+uniform vec3 color,eye;
+out vec4 outColor;
+void main(){vec3 n=normalize(cross(dFdx(world),dFdy(world)));if(dot(n,eye)<0.)n=-n;
+vec3 light=normalize(vec3(-.42,-.88,.40));float diffuse=max(dot(n,light),0.);float sky=.5-.5*n.y;
+float shine=pow(max(dot(n,normalize(light+eye)),0.),22.);
+outColor=vec4(color*(.57+.35*diffuse+.10*sky)+vec3(.055*shine),1.);}`;
+let program, buffers={}, uniforms={}, bounds=[];
+function decode(str,Type){const raw=atob(str);const b=Uint8Array.from(raw,c=>c.charCodeAt(0));return new Type(b.buffer)}
+function transpose(m){return [m[0],m[3],m[6],m[1],m[4],m[7],m[2],m[5],m[8]]}
+function mul(m,p){return [0,1,2].map(i=>m[3*i]*p[0]+m[3*i+1]*p[1]+m[3*i+2]*p[2])}
+function plus(p,q){return p.map((v,i)=>v+q[i])}
+function setup(){
+ if(!gl)throw Error("Enable WebGL 2 in your browser to view the model.");
+ program=gl.createProgram();
+ for(const [type,src] of [[gl.VERTEX_SHADER,vertex],[gl.FRAGMENT_SHADER,fragment]]){
+  const shader=gl.createShader(type);gl.shaderSource(shader,src);gl.compileShader(shader);
+  if(!gl.getShaderParameter(shader,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(shader));gl.attachShader(program,shader);
+ }
+ gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
+ gl.useProgram(program);gl.enable(gl.DEPTH_TEST);
+ for(const key of ["rotation","camera","offset","origin","scale","color","eye"])uniforms[key]=gl.getUniformLocation(program,key);
+ const pos=gl.getAttribLocation(program,"point");
+ for(const [id,m] of Object.entries(library.meshes)){
+  const va=gl.createVertexArray();gl.bindVertexArray(va);
+  gl.bindBuffer(gl.ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ARRAY_BUFFER,decode(m.v,Int16Array),gl.STATIC_DRAW);
+  gl.vertexAttribPointer(pos,3,gl.SHORT,false,0,0);gl.enableVertexAttribArray(pos);
+  const indices=decode(m.f,Uint16Array);gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,gl.createBuffer());gl.bufferData(gl.ELEMENT_ARRAY_BUFFER,indices,gl.STATIC_DRAW);buffers[id]={va,n:indices.length};
+ }
+}
+const colorRGB=c=>[0,2,4].map(i=>parseInt(c.slice(i,i+2),16)/255);
+
+const selector=el("view"), row=el("row"), angle=el("angle");
+for(const k of Object.keys(library.rows)){row.add(new Option(k,k))}
+const parts=library.parts.map(([id,c,g,role,p,r])=>({id,c:colorRGB(c),g,role,p,r}));
+const sections={
+ full:[[0,-125,-25],1450,"The complete LDraw assembly in its saved position."],
+ replay:[[0,-150,-25],1480,""],
+ lift:[[-270,-278,88],1100,"The horizontal slides set the state and symbol. Turn the shaft to lift the board and let its shoe settle on the chosen stair. The displayed lift follows the measured wheel and follower contacts."],
+ reader:[[115,-145,-84],465,"Two feelers approach opposite ends of the same tape peg. The opposing push rods set the next symbol."],
+ mover:[[350,-130,-35],435,"The eccentric crank and connecting rod provide the stroke for a one-cell shift."]
+};
+let yaw=.43,tilt=.40,zoom=1;
+function reset(){yaw=selector.value==="lift"?2.5:.43;tilt=.40;zoom=1;refresh()}
+function motion(i,radians,lift,dx,dz,study){
+ if(!study)return [i.p,i.r];
+ if(i.g==="selector.crank"||["drive.main_axle","drive.axle_coupling"].includes(i.role)){
+  const c=Math.cos(radians),s=Math.sin(radians),t=library.shaft,dy=i.p[1]-t[1],z=i.p[2]-t[2],m=i.r;
+  const r=[...m.slice(0,3),...m.slice(3,6).map((a,k)=>c*a-s*m[k+6]),...m.slice(6).map((a,k)=>s*m[k+3]+c*a)];
+  return [[i.p[0],t[1]+c*dy-s*z,t[2]+s*dy+c*z],r];
+ }
+ return [[i.p[0]+(["selector.state","selector.data"].includes(i.g)?dx:0),i.p[1]-(i.g==="board.moving"?lift:i.g==="selector.latch"?Math.max(0,lift-library.pickup):0),i.p[2]+(i.g==="selector.data"||i.role==="reader.selector_input_axle"?dz:0)],i.r];
+}
+const tapeData=library.tape, cells=tapeData.cells;
+const source=Object.fromEntries(Object.entries(library.board.rows).map(([key,entry])=>[key,Ridel.decode(Ridel.columns.map(col=>Object.hasOwn(entry.pinIndices,col)))]));
+const startTape=cells.map(c=>c.symbol).join("");
+let replay,timer=null;
+function rewind(){stopPlay();replay=new Ridel.Machine(source,startTape,tapeData.headIndex);refresh()}
+function stopPlay(){clearInterval(timer);timer=null;el("run").textContent="Play"}
+function nextPhase(){
+ if(Ridel.atReturn(replay)||replay.edge||replay.state===null){stopPlay();return}
+ replay.advance();if(Ridel.atReturn(replay))stopPlay();refresh();
+}
+function slot(n){
+ if(n>=0&&n<cells.length)return cells[n];
+ const left=n<0,c=left?cells[0]:cells[cells.length-1],end=left?0:1;
+ const angle=tapeData.endAngles?.[end]??c.angle,theta=angle*Math.PI/180;
+ const joint=c.hingeAxes[end],d=(n-c.cell+(left ? 0.5 : -0.5))*tapeData.pitch;
+ return {angle,center:[joint[0]+d*Math.cos(theta),joint[1]+d*Math.sin(theta),joint[2]]};
+}
+function tapePose(i,cell){
+ const dest=slot(cell.cell-(replay.head-tapeData.headIndex)),a=(dest.angle-cell.angle)*Math.PI/180,c=Math.cos(a),s=Math.sin(a);
+ const x=i.p[0]-cell.center[0],y=i.p[1]-cell.center[1],r=i.r;
+ const dz=/\.(peg|tip)$/.test(i.role)?tapeData.symbolOffsets[replay.tape[cell.cell]]-tapeData.symbolOffsets[cell.symbol]:0;
+ return [[dest.center[0]+c*x-s*y,dest.center[1]+s*x+c*y,i.p[2]+dz],
+  [...r.slice(0,3).map((v,k)=>c*v-s*r[k+3]),...r.slice(3,6).map((v,k)=>s*r[k]+c*v),...r.slice(6)]];
+}
+function hammerPose(i,contactAngle){
+ const pivot=library.hammers.pivot,r=i.r,theta=contactAngle*Math.PI/180,c=Math.cos(theta),s=Math.sin(theta);
+ const y=i.p[1]-pivot[1],z=i.p[2]-pivot[2];
+ return [[i.p[0],pivot[1]+c*y-s*z,pivot[2]+s*y+c*z],[...r.slice(0,3),...r.slice(3,6).map((v,k)=>c*v-s*r[k+6]),...r.slice(6).map((v,k)=>s*r[k+3]+c*v)]];
+}
+function playbackPose(i,addr,hit){
+ if(i.g.startsWith("tape.cell."))return tapePose(i,cells[Number(i.g.split(".").pop())]);
+ if(i.role.startsWith("hammers.lever.")&&replay.phase===2){
+  const col=i.role.slice("hammers.lever.".length);return hammerPose(i,hit.includes(col)?-library.hammerContact+.25:-library.hammerContact);
+ }
+ if(replay.phase===3&&i.role.startsWith("writer.")&&i.role.endsWith(".plunger")){
+  const cmd=library.writer[replay.pending.read+"→"+replay.tape[replay.head]];
+  if(cmd?.plunger&&i.role.split(".")[1]===cmd.plunger)return [[i.p[0],i.p[1],i.p[2]+(cmd.plunger==="front"?1:-1)*cmd.commanded_stroke_ldu],i.r];
+ }
+ const k=Object.keys(library.rows).indexOf(addr);
+ const lift=replay.phase===1?Math.max(...library.lift):library.rows[addr];
+ const a=replay.phase===1?180:0;
+ return motion(i,a*Math.PI/180,lift,-20*Math.floor(k/3),-20*(k%3),true);
+}
+function refresh(){
+ const mode=selector.value,study=mode==="lift";
+ document.querySelectorAll(".controls").forEach(label=>label.style.display=study?"flex":"none");
+ const playback=mode==="replay",addr=replay?.pending?.row||"A1",hit=Object.keys(library.board.rows[addr].pinIndices);
+ el("playbar").hidden=!playback;
+ el("desc").textContent=playback?(Ridel.atReturn(replay)?"Increment complete":Ridel.phases[replay.phase])+" · "+replay.cycles+" completed turns · row "+addr+" · tape "+replay.tape.join("").replace(/^b+|b+$/g,"")+". The replay supplies the commands to the selected assemblies.":sections[mode][2];el("deg").textContent=angle.value+"°";
+ if(!program)return;
+ const ratio=Math.min(2,devicePixelRatio),w=Math.round(canvas.clientWidth*ratio),h=Math.round(canvas.clientHeight*ratio);
+ if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h;gl.viewport(0,0,w,h)}
+ const cy=Math.cos(yaw),sy=Math.sin(yaw),st=Math.sin(tilt),ct=Math.cos(tilt);
+ const eye=[sy*ct,-st,-cy*ct],cam=[cy,0,sy,-sy*st,-ct,cy*st,...eye];
+ const [origin,span]=sections[mode],scale=Math.min(w/span,h/(span*.60))*zoom;
+ gl.clearColor(0,0,0,0);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+ gl.uniformMatrix3fv(uniforms.camera,false,transpose(cam));gl.uniform3fv(uniforms.eye,eye);
+ gl.uniform3fv(uniforms.origin,origin);gl.uniform3fv(uniforms.scale,[2*scale/w,2*scale/h,-1/2900]);
+ const a=Number(angle.value),q=a/library.step,j=Math.floor(q),u=q-j,wave=library.lift;
+ const lift=Math.max(library.rows[row.value],wave[j]+u*(wave[Math.min(j+1,wave.length-1)]-wave[j]));
+ const dx=-20*"ABC".indexOf(row.value[0]),dz=-20*"10b".indexOf(row.value[1]);
+ for(const i of parts){
+  if(study&&!(i.role.startsWith("selector.")||i.g==="board.moving"||i.role==="reader.selector_input_axle"||i.role==="drive.main_axle"&&i.p[0]<-100))continue;
+  const [p,r]=playback?playbackPose(i,addr,hit):motion(i,a*Math.PI/180,lift,dx,dz,study);
+  gl.bindVertexArray(buffers[i.id].va);gl.uniformMatrix3fv(uniforms.rotation,false,transpose(r));
+  gl.uniform3fv(uniforms.offset,p);const fired=playback&&replay.phase===2&&i.role.startsWith("hammers.lever.")&&hit.includes(i.role.split(".").pop());
+  gl.uniform3fv(uniforms.color,fired?[.88,.38,.075]:i.c);gl.drawElements(gl.TRIANGLES,buffers[i.id].n,gl.UNSIGNED_SHORT,0);
+ }
+}
+const pointers=new Map();
+canvas.onpointerdown=e=>{canvas.setPointerCapture(e.pointerId);pointers.set(e.pointerId,[e.clientX,e.clientY])};
+canvas.onlostpointercapture=e=>pointers.delete(e.pointerId);
+canvas.onpointermove=e=>{
+ const prev=pointers.get(e.pointerId);if(!prev)return;
+ const next=[e.clientX,e.clientY],other=[...pointers].find(([id])=>id!==e.pointerId);
+ if(other){const point=other[1],dist=p=>Math.hypot(p[0]-point[0],p[1]-point[1]);zoom=Math.max(.35,Math.min(4,zoom*dist(next)/Math.max(1,dist(prev))))}
+ else{yaw+=(next[0]-prev[0])*.008;tilt=Math.max(-1.25,Math.min(1.5,tilt+(next[1]-prev[1])*.008))}
+ pointers.set(e.pointerId,next);refresh();
+};
+canvas.onwheel=e=>{e.preventDefault();zoom=Math.max(.35,Math.min(4,zoom*Math.exp(-.0015*e.deltaY)));refresh()};
+el("phase").onclick=nextPhase;el("restart").onclick=rewind;
+el("run").onclick=()=>{if(timer){stopPlay();return}if(Ridel.atReturn(replay))rewind();el("run").textContent="Pause";timer=setInterval(nextPhase,360)};
+selector.onchange=()=>{stopPlay();reset()};row.onchange=refresh;angle.oninput=refresh;el("home").onclick=reset;
+try{setup()}catch(e){program=null;el("error").textContent=e.message}
+rewind();new ResizeObserver(refresh).observe(canvas);refresh();
+</script></body></html>

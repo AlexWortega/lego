@@ -1,0 +1,277 @@
+{
+  "filmed": {
+    "board": {
+      "column_pitch_ldu": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "decoded_pins": {
+        "A0": [
+          "A"
+        ],
+        "A1": [
+          "A"
+        ],
+        "Ab": [
+          "reverse",
+          "B"
+        ],
+        "B0": [
+          "1",
+          "reverse"
+        ],
+        "B1": [
+          "0",
+          "reverse",
+          "B"
+        ],
+        "Bb": [
+          "1",
+          "reverse"
+        ],
+        "C0": [],
+        "C1": [],
+        "Cb": []
+      },
+      "holes": 63,
+      "program_mismatches": [],
+      "row_pitch_ldu": [
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "rows": 9,
+      "seated_pins": 11
+    },
+    "initial_tape": "bbbbbbbbbbbb1011bbbbb",
+    "model_sha256": "cce66eeb30f30c74889d6978724a6aaae0bd29f94703a54e4921859427bd9afb",
+    "pieces": 938,
+    "preset": "filmed",
+    "tape_matches_preset": true,
+    "trace": [
+      {
+        "head": 12,
+        "next_head": 13,
+        "next_state": "A",
+        "row": "A1",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 13,
+        "next_head": 14,
+        "next_state": "A",
+        "row": "A0",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 14,
+        "next_head": 15,
+        "next_state": "A",
+        "row": "A1",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 15,
+        "next_head": 16,
+        "next_state": "A",
+        "row": "A1",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 16,
+        "next_head": 15,
+        "next_state": "B",
+        "row": "Ab",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 15,
+        "next_head": 14,
+        "next_state": "B",
+        "row": "B1",
+        "tape": "bbbbbbbbbbbb1010bbbbb",
+        "write": "0"
+      },
+      {
+        "head": 14,
+        "next_head": 13,
+        "next_state": "B",
+        "row": "B1",
+        "tape": "bbbbbbbbbbbb1000bbbbb",
+        "write": "0"
+      },
+      {
+        "head": 13,
+        "next_head": 12,
+        "next_state": null,
+        "row": "B0",
+        "tape": "bbbbbbbbbbbb1100bbbbb",
+        "write": "1"
+      }
+    ],
+    "turns": 8
+  },
+  "parity": {
+    "board": {
+      "column_pitch_ldu": [
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0,
+        20.0
+      ],
+      "decoded_pins": {
+        "A0": [
+          "A"
+        ],
+        "A1": [
+          "B"
+        ],
+        "Ab": [
+          "0",
+          "reverse",
+          "C"
+        ],
+        "B0": [
+          "B"
+        ],
+        "B1": [
+          "A"
+        ],
+        "Bb": [
+          "1",
+          "reverse",
+          "C"
+        ],
+        "C0": [
+          "reverse",
+          "C"
+        ],
+        "C1": [
+          "reverse",
+          "C"
+        ],
+        "Cb": [
+          "A"
+        ]
+      },
+      "holes": 63,
+      "program_mismatches": [],
+      "row_pitch_ldu": [
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0,
+        24.0
+      ],
+      "rows": 9,
+      "seated_pins": 15
+    },
+    "initial_tape": "bbbbbbbbbbbb1011bbbbb",
+    "model_sha256": "e52bbb9f439cc182f559a33668f2c89880a3feebe68c1f1f40fac7838002a299",
+    "pieces": 942,
+    "preset": "parity",
+    "tape_matches_preset": true,
+    "trace": [
+      {
+        "head": 12,
+        "next_head": 13,
+        "next_state": "B",
+        "row": "A1",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 13,
+        "next_head": 14,
+        "next_state": "B",
+        "row": "B0",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 14,
+        "next_head": 15,
+        "next_state": "A",
+        "row": "B1",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 15,
+        "next_head": 16,
+        "next_state": "B",
+        "row": "A1",
+        "tape": "bbbbbbbbbbbb1011bbbbb",
+        "write": "="
+      },
+      {
+        "head": 16,
+        "next_head": 15,
+        "next_state": "C",
+        "row": "Bb",
+        "tape": "bbbbbbbbbbbb10111bbbb",
+        "write": "1"
+      },
+      {
+        "head": 15,
+        "next_head": 14,
+        "next_state": "C",
+        "row": "C1",
+        "tape": "bbbbbbbbbbbb10111bbbb",
+        "write": "="
+      },
+      {
+        "head": 14,
+        "next_head": 13,
+        "next_state": "C",
+        "row": "C1",
+        "tape": "bbbbbbbbbbbb10111bbbb",
+        "write": "="
+      },
+      {
+        "head": 13,
+        "next_head": 12,
+        "next_state": "C",
+        "row": "C0",
+        "tape": "bbbbbbbbbbbb10111bbbb",
+        "write": "="
+      },
+      {
+        "head": 12,
+        "next_head": 11,
+        "next_state": "C",
+        "row": "C1",
+        "tape": "bbbbbbbbbbbb10111bbbb",
+        "write": "="
+      },
+      {
+        "head": 11,
+        "next_head": 12,
+        "next_state": "A",
+        "row": "Cb",
+        "tape": "bbbbbbbbbbbb10111bbbb",
+        "write": "="
+      }
+    ],
+    "turns": 10
+  }
+}

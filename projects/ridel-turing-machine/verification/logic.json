@@ -1,0 +1,80 @@
+{
+  "addresses": 9,
+  "fully_selected_rule_cases": 216,
+  "unselected_state_cases": 72,
+  "invalid_pin_patterns_detected": 96,
+  "paper_reader_symbols": 3,
+  "indexed_edges": 2,
+  "programs": {
+    "increment": {
+      "inputs_checked": 510,
+      "lengths": "1–8 bits, including leading zeros",
+      "demonstration": {
+        "input": "1011",
+        "result": "1100",
+        "turns": 10,
+        "final_head": 12,
+        "stop": "C-to-A breakpoint",
+        "addresses": [
+          "A1",
+          "A0",
+          "A1",
+          "A1",
+          "Ab",
+          "B1",
+          "B1",
+          "B0",
+          "C1",
+          "Cb"
+        ],
+        "directions": "RRRRLLLLLR"
+      }
+    },
+    "parity": {
+      "inputs_checked": 510,
+      "lengths": "1–8 bits, including leading zeros",
+      "demonstration": {
+        "input": "1011",
+        "result": "10111",
+        "turns": 10,
+        "final_head": 12,
+        "stop": "C-to-A breakpoint",
+        "addresses": [
+          "A1",
+          "B0",
+          "B1",
+          "A1",
+          "Bb",
+          "C1",
+          "C1",
+          "C0",
+          "C1",
+          "Cb"
+        ],
+        "directions": "RRRRLLLLLR"
+      }
+    },
+    "filmed": {
+      "inputs_checked": 510,
+      "lengths": "1–8 bits, including leading zeros",
+      "demonstration": {
+        "input": "1011",
+        "result": "1100",
+        "turns": 8,
+        "final_head": 12,
+        "stop": "unselected state",
+        "addresses": [
+          "A1",
+          "A0",
+          "A1",
+          "A1",
+          "Ab",
+          "B1",
+          "B1",
+          "B0"
+        ],
+        "directions": "RRRRLLLL"
+      }
+    }
+  }
+}

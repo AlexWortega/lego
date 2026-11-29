@@ -1,0 +1,19 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "mecabricks-workbench",
+  "version": "0.1.1",
+  "description": "Build and validate LEGO LDraw assemblies with the local Mecabricks catalog and Technic checks on eva01.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Mecabricks Workbench",
+        "shortDescription": "Build and check LEGO models",
+        "category": "Creativity",
+        "defaultPrompt": [
+          "Build and check a LEGO model from my description.",
+          "Inspect this Technic mechanism on eva01."
+        ]
+      }
+    }
+  }
+}

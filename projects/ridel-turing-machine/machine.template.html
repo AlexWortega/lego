@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ridel machine · program simulator</title>
+<style>
+:root{--paper:#f7f4ec;--pane:#fffdf7;--ink:#272a22;--muted:#62675c;--line:#d5d1c3;--dark:#243f35;--green:#276452;--lit:#dce9d7;--wood:#b3824c;--accent:#c8542f;--mono:"IBM Plex Mono",Menlo,Consolas,monospace}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.48 "Inter",-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}main{max-width:1260px;margin:auto;padding:clamp(16px,4vw,52px)}header{display:flex;align-items:flex-end;justify-content:space-between;gap:18px;padding-bottom:22px;border-bottom:1px solid var(--ink)}h1,h2,p{margin:0}h1,h2{font-family:"DM Serif Text",Georgia,serif;font-weight:normal}h1{font-size:clamp(34px,5vw,64px);line-height:1;letter-spacing:-.05em}h2{font-size:26px;letter-spacing:-.035em}a{color:var(--green);text-underline-offset:3px}.kicker{font:12px var(--mono);color:var(--green);letter-spacing:.065em;text-transform:uppercase;margin-bottom:8px}.jump{color:var(--dark);white-space:nowrap}.controls{display:flex;gap:10px;align-items:end;flex-wrap:wrap;margin:22px 0}.controls label,.choice label,.setup label{display:grid;gap:4px;color:var(--muted);font-size:12px}button,select,input{font:inherit;color:inherit}button,select,.field{min-height:40px;border:1px solid #acae9f;background:var(--pane);border-radius:5px;padding:7px 12px}button,select{cursor:pointer}button:disabled{opacity:.45;cursor:default}.primary{background:var(--dark);border-color:var(--dark);color:white}.controls .spacer{flex:1}.paper{background:var(--pane);border:1px solid var(--line);border-radius:8px}.tape-panel{padding:18px 22px 15px}.bar{display:flex;justify-content:space-between;align-items:baseline;gap:12px}.readout{font:13px var(--mono);color:var(--green)}.tape-scroll{overflow:auto;padding:14px 1px}.tape{display:flex;width:max-content;min-width:100%;align-items:stretch;border-top:4px solid #9e774d;border-bottom:4px solid #9e774d;background:#d6bd98;gap:2px;padding:3px}.cell{flex:1;position:relative;border-radius:1px;background:#f2dfbd;border:1px solid #c9aa80;color:#433021;font:700 21px var(--mono);display:grid;justify-items:center;align-content:center;gap:2px;min-width:38px;height:58px;padding:1px}.cell small{font:10px var(--mono);color:#735c3e}.cell.here{background:var(--lit);border:2px solid var(--green);color:#214738}.cell:disabled{opacity:1}.desc{color:var(--muted);font-size:13px}.layout{display:grid;grid-template-columns:minmax(320px,1fr) minmax(330px,1.13fr);gap:16px;margin-top:16px}.panel{padding:18px 22px}.matrix{width:100%;border-collapse:collapse;margin:10px 0}.matrix td,.matrix th{text-align:center;padding:2px 0}.matrix thead th{font:600 11px var(--mono);color:var(--muted)}.matrix tbody th{font:600 14px var(--mono);text-align:left}.matrix tr.group th,.matrix tr.group td{border-top:1px solid var(--line)}.matrix tr.current{background:var(--lit)}.matrix .pin{display:block;min-height:23px;width:100%;padding:0;border:0;background:transparent;border-radius:0;line-height:23px;color:#9b9b8a;font-size:17px}.matrix .pin.on{color:var(--dark)}.matrix .pin:disabled{opacity:1}.matrix .pin:enabled:hover{outline:1px solid var(--green)}.legend{border-top:1px solid var(--line);padding-top:9px}.phase-list{padding:0;list-style:none;display:grid;gap:0;margin:12px 0}.phase-list li{display:flex;gap:9px;align-items:baseline;padding:7px 8px;border-left:3px solid transparent}.phase-list li.active{border-color:var(--accent);background:#f7eadb}.phase-list b{min-width:110px}.phase-list span{color:var(--muted);font:12px var(--mono)}.choice,.setup{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.choice{margin-top:12px}.choice label{display:flex;align-items:center;font-size:13px}.setup{margin:10px 0 0}.setup input{width:58px}.reader{display:flex;gap:10px;align-items:center;flex-wrap:wrap;font:12px var(--mono);color:var(--muted)}.reader .contact{border:1px solid var(--line);padding:4px 6px;border-radius:3px}.reader .touch{color:var(--dark);background:var(--lit);border-color:#a6bfab}.status{color:var(--dark);font-weight:650;min-height:22px}.trace{margin-top:16px}.trace table{width:100%;border-collapse:collapse;font:13px var(--mono)}.trace th,.trace td{text-align:left;padding:5px 8px;border-bottom:1px solid var(--line);white-space:nowrap}.trace th{font-size:11px;color:var(--muted)}.tablewrap{overflow:auto;max-height:230px;margin-top:9px}.trace .empty{font:14px "Inter",sans-serif;color:var(--muted)}details{margin:16px 0 4px;font-size:13px;color:var(--muted)}summary{cursor:pointer;color:var(--dark)}details p{margin:8px 0}button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--accent);outline-offset:2px}.phase-list li.active b{color:#974326}
+@media(max-width:760px){.layout{grid-template-columns:1fr}main{padding:18px 12px}.panel,.tape-panel{padding:14px}.controls{margin:14px 0}.controls .spacer{display:none}h1{font-size:36px}header{align-items:start}.jump{font-size:12px}.phase-list b{min-width:95px}}
+</style>
+</head>
+<body><main>
+<header><div><p class="kicker">Mechanical Turing machine</p><h1>Ridel program simulator</h1></div><a class="jump" href="model.html">View 3D model ↗</a></header>
+<div class="controls"><label>Program board<select id="preset"></select></label><div class="spacer"></div><button class="primary" id="run">Run</button><button id="turn">One turn</button><button id="advance">Next phase</button><button id="reset">Reset</button></div>
+<section class="paper tape-panel"><div class="bar"><h2>Data tape</h2><span class="readout" id="position"></span></div><div class="tape-scroll"><div class="tape" id="tape"></div></div><p class="desc">Click a cell before running to cycle through blank (b), 0 and 1. The outlined cell is under the reader.</p>
+<div class="setup"><label>Start cell<input class="field" type="number" id="head" min="0" step="1"></label><label>Start state<select id="startState"><option>A</option><option>B</option><option>C</option></select></label></div></section>
+<div class="layout"><section class="paper panel"><div class="bar"><h2>Program board</h2><span class="readout">9 rows × 7 pins</span></div><table class="matrix" aria-label="Editable program board"><thead><tr><th scope="col">Row</th><th colspan="3">Write</th><th>Move</th><th colspan="3">Next state</th></tr><tr><th></th><th>1</th><th>0</th><th>b</th><th>Rev</th><th>A</th><th>B</th><th>C</th></tr></thead><tbody id="board"></tbody></table><p class="desc legend">Click a hole to change its pin. An empty write group preserves the symbol. Fit the reverse pin to move the head left, or leave it out to move right. A row with no next-state pin pauses the simulator after its write and move.</p></section>
+<section class="paper panel"><div class="bar"><h2>One shaft turn</h2><span class="readout" id="deg"></span></div><ol class="phase-list" id="phases"></ol><div class="reader"><span>Reader contacts</span><span class="contact" id="front">Front</span><span class="contact" id="rear">Rear</span></div><div class="choice"><label><input type="checkbox" id="breakpoint" checked>Pause when C returns to A</label></div><p class="status" id="status" role="status"></p><p class="desc" id="explanation"></p></section></div>
+<section class="paper panel trace"><div class="bar"><h2>Turn history</h2><span class="readout" id="total"></span></div><div class="tablewrap"><table><thead><tr><th>Turn</th><th>Cell</th><th>Row</th><th>Write</th><th>Move</th><th>Next</th><th>Tape after turn</th></tr></thead><tbody id="trace"></tbody></table></div></section>
+<details><summary>How the simulator relates to the mechanism</summary><p>The reader senses both ends of one sliding peg. Its symbol and the stored state select a board row. The hammers latch the outputs before the writer acts and the mover indexes the tape one cell. The shaft stops shown here mark the logical phases. Several actions overlap on the wooden machine.</p><p>Ridel demonstrated binary increment. The filmed increment preset follows the pegs visible at 0:52. Two further boards implement increment with a return pass and parity for this reconstruction. The optional C-to-A breakpoint, trace and guards for an unselected next state or the end of the strip are simulator controls. On the original, the operator watched the result and stopped cranking.</p><p><a href="https://gwern.net/doc/cs/hardware/2017-ridel.pdf">Ridel’s drawings and timing chart (pp. 9–13)</a> · <a href="https://www.youtube.com/watch?v=vo8izCKHiF0&amp;t=52s">Original increment demonstration</a></p></details>
+</main>
+<script>/*__RIDEL_ENGINE__*/</script>
+<script>
+const DATA=__RIDEL_PRESETS__;
+const $=id=>document.getElementById(id);
+const C=Ridel.columns;
+let setup, machine, pausedFor="", timer=null, custom=false;
+const traceRows=[];
+let lastVisibleHead=-1;
+function choose(){
+ const preset=DATA.presets[$("preset").value];
+ setup={tape:Ridel.wordSetup(preset.input,DATA.tape_cells,DATA.start_cell),head:DATA.start_cell,
+        state:"A",board:Object.fromEntries(Ridel.rows.map(k=>[k,Ridel.pins(preset.rules[k])]))};
+ custom=false; restart();
+}
+function stop(){if(timer!==null)clearInterval(timer);timer=null}
+function restart(){
+ stop();pausedFor="";traceRows.length=0;
+ machine=new Ridel.Machine(Object.fromEntries(Ridel.rows.map(k=>[k,Ridel.decode(setup.board[k])])),setup.tape,setup.head,setup.state);
+ render();
+}
+function ended(){return !!machine.edge || (machine.phase===4 && machine.state===null)}
+function step(){
+ if(ended())return;pausedFor="";machine.advance();
+ if(machine.phase===4){
+  traceRows.unshift(machine.last);if(traceRows.length>50)traceRows.pop();
+  if(machine.edge){stop();pausedFor="Tape boundary";}
+  else if(machine.state===null){stop();pausedFor="No next-state pin · observation stop"}
+  else if($("breakpoint").checked && Ridel.atReturn(machine)){stop();pausedFor="Observation breakpoint";}
+ }
+ render();
+}
+function oneTurn(){stop();if(ended())return;const before=machine.cycles;while(machine.cycles===before)step()}
+function startRun(){if(timer!==null){stop();pausedFor="Paused";render();return}
+ if(ended())return;pausedFor="";timer=setInterval(step,260);step();}
+function symbols(parent,tag,values){parent.replaceChildren();for(const value of values){const e=document.createElement(tag);e.textContent=value;parent.appendChild(e)}}
+function drawBoard(){
+ const body=$("board");body.replaceChildren();
+ for(let i=0;i<Ridel.rows.length;i++){
+  const key=Ridel.rows[i], row=body.insertRow();row.dataset.row=key;if(i%3===0)row.classList.add("group");
+  const h=document.createElement("th");h.scope="row";h.textContent=key;row.appendChild(h);
+  C.forEach((column,index)=>{const btn=document.createElement("button");btn.className="pin";btn.type="button";btn.setAttribute("aria-label",key+" "+column+" pin");row.insertCell().appendChild(btn);
+   btn.onclick=()=>{const p=setup.board[key];
+    if(index<3){const was=p[index];p.fill(false,0,3);p[index]=!was}
+    else if(index===3)p[index]=!p[index];
+    else{const was=p[index];p.fill(false,4);p[index]=!was}
+    custom=true;restart();document.querySelector('[aria-label="'+key+' '+column+' pin"]').focus()};
+  });
+ }
+}
+function render(){
+ const ready=machine.cycles===0&&machine.phase===0;
+ $("position").textContent="State "+(machine.state||"—")+" · cell "+machine.head;
+ $("total").textContent=machine.cycles+" completed";
+ $("deg").textContent=Ridel.degrees[machine.phase]+"°";
+ $("run").textContent=timer!==null?"Pause":"Run";
+ $("turn").disabled=$("advance").disabled=$("run").disabled=ended();
+ $("turn").disabled ||= timer!==null;$("advance").disabled ||= timer!==null;
+ $("head").max=machine.tape.length-1;$("head").value=setup.head;$("startState").value=setup.state;
+ $("head").disabled=$("startState").disabled=!ready;
+ $("explanation").textContent=custom?"Custom program board.":DATA.presets[$("preset").value].description;
+ $("status").textContent=machine.edge?"End of strip · attempted move "+machine.edge:pausedFor|| (timer!==null?"Running":ready?"Ready":"Paused at "+Ridel.phases[machine.phase].toLowerCase());
+ const active=machine.pending;
+ $("tape").replaceChildren();machine.tape.forEach((value,i)=>{const button=document.createElement("button");button.className="cell"+(i===machine.head?" here":"");button.disabled=!ready;
+  button.setAttribute("aria-label","Cell "+i+", "+value);symbols(button,"span",[value]);const n=document.createElement("small");n.textContent=i;button.appendChild(n);
+  button.onclick=()=>{const bits=setup.tape.split("");bits[i]=({b:"0","0":"1","1":"b"})[bits[i]];setup.tape=bits.join("");restart();$("tape").children[i].focus()};$("tape").appendChild(button)});
+ if(lastVisibleHead!==machine.head){
+  const frame=$("tape").parentElement, cell=$("tape").children[machine.head];
+  const center=cell.getBoundingClientRect().left-frame.getBoundingClientRect().left+frame.scrollLeft+cell.offsetWidth/2;
+  if(center<frame.scrollLeft+cell.offsetWidth || center>frame.scrollLeft+frame.clientWidth-cell.offsetWidth)
+    frame.scrollLeft=center-frame.clientWidth/2;
+  lastVisibleHead=machine.head;
+ }
+ const sensed=active&&machine.phase<=2?Ridel.contacts(active.read):{front:false,rear:false};
+ $("front").classList.toggle("touch",sensed.front);$("rear").classList.toggle("touch",sensed.rear);
+ for(const row of $("board").rows){const key=row.dataset.row;row.classList.toggle("current",!!active&&active.row===key);
+  row.querySelectorAll("button").forEach((btn,i)=>{const on=setup.board[key][i];btn.textContent=on?"●":"○";btn.classList.toggle("on",on);btn.disabled=!ready;btn.setAttribute("aria-pressed",String(on))})}
+ const values=[active?"cell "+active.head+" · "+active.read:"two feelers sample one peg",active&&"next" in active?active.row+" → "+(active.next||"no state"):"select by state and symbol",active&&active.write?active.write==="="?"preserve symbol":"set to "+active.write:"apply the selected writer",active&&active.move?"head "+(active.move==="R"?"right":"left"):"index one cell"];
+ const phaseBox=$("phases");phaseBox.replaceChildren();Ridel.phases.slice(1).forEach((phase,i)=>{const li=document.createElement("li");if(machine.phase===i+1)li.className="active";const b=document.createElement("b");b.textContent=phase;const s=document.createElement("span");s.textContent=values[i];li.append(b,s);phaseBox.appendChild(li)});
+ const history=$("trace");history.replaceChildren();for(const x of traceRows){symbols(history.insertRow(),"td",[x.cycle,x.head,x.row,x.write==="="?"keep":x.write,x.move,x.next||"—",x.tape])}
+ if(!traceRows.length){const td=history.insertRow().insertCell();td.colSpan=7;td.className="empty";td.textContent="Complete a shaft turn to record a transition."}
+}
+Object.entries(DATA.presets).forEach(([key,v])=>{const o=new Option(v.title,key);$("preset").add(o)});
+$("preset").onchange=choose;$("reset").onclick=restart;$("advance").onclick=step;$("turn").onclick=oneTurn;$("run").onclick=startRun;
+$("head").onchange=()=>{let n=Number($("head").value);if(Number.isInteger(n)&&n>=0&&n<setup.tape.length)setup.head=n;restart()};
+$("startState").onchange=()=>{setup.state=$("startState").value;restart()};
+drawBoard();choose();
+</script></body></html>

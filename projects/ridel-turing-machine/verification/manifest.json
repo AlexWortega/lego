@@ -1,0 +1,29 @@
+{
+  "model_sha256": "a68ce4e628e17a32c58dc2fedaa992a1af265614aa211eafcc77e0c49827e7ad",
+  "environment": "eva01",
+  "container_image": "sha256:fb62a9d3fc922bcf1a80528e85c1d565a4208dcb6ff62aaf0ca378c23a0196a3",
+  "inputs_sha256": {
+    "model.ldr": "a68ce4e628e17a32c58dc2fedaa992a1af265614aa211eafcc77e0c49827e7ad",
+    "roles.json": "946271ce8587feba29bf9f11b0c7edc1fcafc923cbc8631c1b98c225c177df29",
+    "programs.json": "740d9b5235de621fed011e59dd63cabaa36861b7804b81a6b5e8d04ad4a13437",
+    "verify_geometry.py": "ed957506132e338596601727d8d4a3fce26b5acb3bc018fda4beaec4a2496aec",
+    "verify_hammer.py": "f0614cc0a7d74f1702fcb9e3c52742a806b8d14f87ff917d7a9bbde321aaba3d",
+    "check_selector.py": "38b430332ec95e9f363c24d757a0cef31b500502a03c211deed09513af5ab416",
+    "engine.js": "ad3f47e4b863f99aa6b62cbb65ffea172cb1dfaa6c27bb7f6a16572f406ff3df",
+    "verify_logic.cjs": "81c739b380631af6a2f291812df2c2efbe50be8efd3d913b144bbce919a022d1"
+  },
+  "reports_sha256": {
+    "inspect.json": "8360bd3a31407586408c064228e51daa175cb4f1b496f4083cbecbab11b6f34c",
+    "connections.json": "d6c3a990665b7113dce8174392ad73932717043bb8b9fc220bb5fa8b736bb6b9",
+    "mechanism.json": "40c2256d69ef257777a5fc6a54e2538cd24cfb4fd944efbdbf20b7e1e5a67dc2",
+    "geometry.json": "d69bfa3948b1b75761a46986170aff8a9f22f09369ded1c51f920da5726bc00f",
+    "selector.json": "ddfdcfa06e9123d1ee4ffdb4378fed5e2d0bf301fe3055cc335d495d928bca22",
+    "hammer.json": "948a170161dc6b2ad6c8a22857369a9f2fe07c449ab13bf71ab602a29f776422",
+    "logic.json": "c77b1f9a57b0e0a65dc64e3e53d47eaaedebfb0a0ea647b3bfedf9fcc0104004",
+    "variant-boards.json": "4688a50f92a3077a178debbbaab85e0c0fa7d42b581c356b17e8ce03db295a33"
+  },
+  "variant_model_sha256": {
+    "filmed": "cce66eeb30f30c74889d6978724a6aaae0bd29f94703a54e4921859427bd9afb",
+    "parity": "e52bbb9f439cc182f559a33668f2c89880a3feebe68c1f1f40fac7838002a299"
+  }
+}

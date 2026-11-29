@@ -1,0 +1,38 @@
+{
+  "tape_cells": 21,
+  "start_cell": 12,
+  "rows": ["A1", "A0", "Ab", "B1", "B0", "Bb", "C1", "C0", "Cb"],
+  "columns": ["1", "0", "b", "reverse", "A", "B", "C"],
+  "presets": {
+    "increment": {
+      "title": "Binary increment",
+      "description": "Scan right to the end of a binary word, propagate the carry left, then return to its first digit.",
+      "input": "1011",
+      "rules": {
+        "A1": ["1", "R", "A"], "A0": ["0", "R", "A"], "Ab": ["b", "L", "B"],
+        "B1": ["0", "L", "B"], "B0": ["1", "L", "C"], "Bb": ["1", "L", "C"],
+        "C1": ["1", "L", "C"], "C0": ["0", "L", "C"], "Cb": ["b", "R", "A"]
+      }
+    },
+    "parity": {
+      "title": "Append a parity bit",
+      "description": "Track the parity of the input in states A (even) and B (odd). Append 1 for an odd count of ones or 0 for an even count, then return left.",
+      "input": "1011",
+      "rules": {
+        "A1": ["=", "R", "B"], "A0": ["=", "R", "A"], "Ab": ["0", "L", "C"],
+        "B1": ["=", "R", "A"], "B0": ["=", "R", "B"], "Bb": ["1", "L", "C"],
+        "C1": ["=", "L", "C"], "C0": ["=", "L", "C"], "Cb": ["=", "R", "A"]
+      }
+    },
+    "filmed": {
+      "title": "Ridel’s filmed increment",
+      "description": "The pins visible at 0:52 in Ridel’s film. After the carry resolves, the row has no next-state pin. The simulator pauses after moving the tape.",
+      "input": "1011",
+      "rules": {
+        "A1": ["=", "R", "A"], "A0": ["=", "R", "A"], "Ab": ["=", "L", "B"],
+        "B1": ["0", "L", "B"], "B0": ["1", "L", null], "Bb": ["1", "L", null],
+        "C1": ["=", "R", null], "C0": ["=", "R", null], "Cb": ["=", "R", null]
+      }
+    }
+  }
+}
